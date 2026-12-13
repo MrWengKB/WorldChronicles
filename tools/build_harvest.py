@@ -92,6 +92,16 @@ PLACE_ZH = re.compile(r'^[^。]{0,80}?(是[^。]{0,30}(国家|城市|首都|首�
 def is_place(ex, zx):
     return bool((ex and PLACE_EN.search(ex)) or (zx and PLACE_ZH.search(zx)))
 
+# Dynasty-table rows that only list an emperor's name -> accession events
+EMP = {}
+for ln in open('emperors.tsv', encoding='utf-8'):
+    if ln.startswith('#') or not ln.strip(): continue
+    y0, title, zh, en = ln.rstrip('\n').split('\t')
+    ny = None
+    if zh.startswith('@'): ny, zh = zh[1:].split('|', 1)
+    EMP[(int(y0), title)] = (int(ny) if ny else None, zh, en)
+EMP_RE = re.compile(r'^(?:[\d ]*)(?:[\u4e00-\u9fff]{2,4} )?([\u4e00-\u9fff·]{1,8}?(?:帝|宗|祖|王|主|汗|后|皇))\s*(?:[(（][^)）]*[)）])?\s*$')
+
 rows = []
 # ---- zh timelines
 E = R('raw/zh_entries.json'); L = R('raw/zh_links.json')
@@ -115,7 +125,12 @@ for e in E:
     dz = first_sents(o.get('zx', ''), 2, 110, True) if ok else ''
     de = first_sents(o.get('ex', ''), 2, 260, False) if ok and wen else ''
     if tr_en.get(e['i']) == '-': continue
-    rows.append([region, y, clean_zh(e['t']), tr_en.get(e['i'], ''), dz, de, wzh, wen, 'zh:' + e['src']])
+    nz, ne = clean_zh(e['t']), tr_en.get(e['i'], '')
+    m = EMP_RE.match(nz) if region == 'china' else None
+    if m and (y, m.group(1).lstrip('元')) in EMP:
+        ny, nz, ne = EMP[(y, m.group(1).lstrip('元'))]
+        if ny: y = ny
+    rows.append([region, y, nz, ne, dz, de, wzh, wen, 'zh:' + e['src']])
 
 # ---- en timelines
 EN = R('raw/en_clean.json'); LE = R('raw/en_links.json') if os.path.exists(f'{here}/raw/en_links.json') else {}
