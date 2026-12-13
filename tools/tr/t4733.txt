@@ -1,0 +1,200 @@
+4733|The soldier Maternus plots to attack Commodus and is executed
+4734|A riot forces Commodus to kill his minister Cleander
+4735|A great fire destroys many public buildings in Rome
+4736|Commodus is murdered at the instigation of his mistress Marcia and the praetorian prefect
+4739|Septimius Severus crosses the Euphrates
+4740|Septimius Severus's army takes Byzantium
+4741|Septimius Severus defeats Clodius Albinus at Lugdunum
+4742|Septimius Severus attacks Parthia
+4743|Septimius Severus besieges Hatra
+4744|The praetorian prefect Plautianus is killed on Caracalla's orders
+4745|Septimius Severus invades Caledonia
+4746|Septimius Severus makes his younger son Geta co-emperor
+4747|Septimius Severus dies at York
+4749|Caracalla campaigns against the Alamanni
+4750|The war against the Alamanni ends
+4751|Caracalla fights tribes near Dacia
+4752|Caracalla arrives in Antioch and invades Parthia
+4755|Elagabalus is killed by the Praetorian Guard; Severus Alexander succeeds
+4756|The Parthian Empire is overthrown by the Sasanians
+4757|The praetorian prefect Ulpian is killed by soldiers
+4758|The Sasanian king Ardashir I invades Roman Mesopotamia
+4759|Severus Alexander repels the Sasanians
+4760|Severus Alexander campaigns in Germania
+4761|Severus Alexander is assassinated at Mainz; the Crisis of the Third Century begins
+4764|The Sasanian king Shapur I invades the Roman Empire
+4765|Rome defeats the Sasanians at Rhesaina
+4766|Rome is defeated at Misiche
+4767|Philip the Arab celebrates Rome's thousandth anniversary
+4768|Decius suppresses revolts in Syria and Moesia
+4769|The Goths cross the Danube
+4772|The Sasanians sack Antioch
+4773|Valerian retakes Antioch
+4774|The Goths invade Asia Minor
+4775|Shapur I invades; Emperor Valerian is captured at Edessa
+4778|The Goths sack Aegean cities including Athens
+4779|Valerian dies in captivity
+4780|Odaenathus is assassinated; his widow Zenobia takes power in Palmyra
+4783|Claudius II dies of plague
+4786|Aurelian takes and sacks Palmyra
+4787|Aurelian defeats the Gallic Empire at Châlons
+4788|Aurelian is murdered
+4790|Probus defeats the Goths on the lower Danube
+4791|Probus defeats the Germans in Gaul
+4792|Probus campaigns in Illyricum
+4795|Carus and Numerian defeat the Sarmatians
+4796|Numerian dies suspiciously; the eastern army proclaims Diocletian
+4797|Diocletian wins the Battle of the Margus
+4799|Maximian suppresses the Bagaudae in Gaul
+4800|Diocletian and Maximian fail to defeat Carausius
+4802|Constantius I lands in Britain and ends the Carausian revolt
+4805|Diocletian issues the Edict on Maximum Prices
+4811|Maximian tries to overthrow Constantine I and dies
+4812|Death of Galerius; Licinius and Constantine ally
+4813|Constantine I defeats Maxentius at the Milvian Bridge
+4815|Constantine I defeats Licinius at Cibalae
+4816|Licinius kills Diocletian's wife and daughter
+4819|Constantine I repels invaders north of the Danube
+4820|Constantine I campaigns against the Sarmatians
+4823|Constantine executes his son Crispus and wife Fausta
+4825|Constantine I defeats the Goths
+4827|Constantine I convenes the Synod of Tyre
+4828|Arius dies after being recalled to Constantinople
+4830|Constantine II goes to war with the Alamanni
+4831|Constans refuses to submit to Constantine II, who is killed in battle
+4832|Constans and Constantius II ban pagan sacrifices
+4833|Rome and the Sasanians fight near Singara
+4834|The Sasanians attack Singara again
+4837|Constantius II defeats Magnentius at Mons Seleucus
+4838|Constantius Gallus is executed
+4840|Julian campaigns against the Alamanni
+4841|Constantius II visits Rome
+4843|Julian crosses the Rhine for a third time
+4848|Jovian dies; Valentinian I becomes emperor
+4851|Valentinian I makes his son Gratian co-emperor
+4853|Theodosius the Elder becomes master of cavalry
+4854|The Saxons attack northern Gaul
+4855|The Berber prince Firmus revolts against Rome
+4856|Theodosius the Elder captures Firmus
+4858|Theodosius the Elder is executed at Carthage
+4860|Gratian makes Theodosius I emperor in the east
+4861|Theodosius I issues the Edict of Thessalonica
+4862|The First Council of Constantinople
+4863|The Visigoths submit to Theodosius I
+4865|An Ostrogothic invasion across the Danube is repelled
+4867|Theodosius I defeats and beheads Magnus Maximus
+4869|Theodosius I bans pagan worship at Ambrose's request
+4870|Valentinian II dies, perhaps murdered by Arbogast
+4871|Theodosius I makes his son Honorius co-emperor
+4872|Theodosius I wins the Battle of the Frigidus
+4874|The Visigoths under Alaric I ravage Greece
+4875|Stilicho lands at Corinth and besieges Alaric
+4878|Gainas is refused entry to Constantinople
+4880|Alaric I tries to take Verona after retreating
+4881|Empress Aelia Eudoxia dies in childbirth
+4882|The Gothic chief Radagaisus invades Italy
+4893|Wallia makes peace with Honorius and returns Galla Placidia
+4894|Wallia destroys the Vandals and Alans in Spain
+4895|Maximus revolts again in Spain
+4897|Galla Placidia and her children flee to Constantinople
+4898|Honorius dies; Joannes is proclaimed emperor
+4899|Theodosius II invades Italy and kills Joannes
+4900|Aetius lifts Theodoric I's siege of Arles
+4903|Galla Placidia reconciles with Boniface
+4904|Genseric defeats Boniface and besieges Hippo
+4907|The Vandals and Romans sign a peace treaty
+4908|Aetius defeats the Burgundian king Gundahar
+4909|Aetius becomes consul again
+4910|The Theodosian Code is issued by both emperors
+4912|Attila the Hun first invades the Eastern Roman Empire
+4913|Rome makes peace with the Vandals again, dividing North Africa
+4914|Empress Aelia Eudocia leaves for Jerusalem
+4915|Majorian repels the Franks at Tours
+4916|Attila defeats the Romans at the Battle of the Utus
+4917|Aetius reaches an agreement with Attila
+4920|Attila demands Honoria again and invades Italy
+4921|Attila dies on his wedding night
+4922|Aetius is murdered by Valentinian III
+4924|Ricimer forces Avitus to abdicate
+4927|Majorian enters northwestern Spain to attack the Suebi
+4928|The Vandals destroy the Roman fleet off Cartagena
+4930|Death of Libius Severus
+4933|Ricimer leaves Rome; Aspar is killed in Constantinople
+4939|Zeno kills his treacherous general Illus's ally
+4940|Marcian, son of Anthemius, revolts against Zeno
+4941|Julius Nepos is murdered at his villa in Split
+4942|Zeno and Patriarch Acacius issue the Henotikon
+4943|Leontius revolts in Syria
+4945|Theodoric the Great marches on Italy
+4947|Odoacer counterattacks the Ostrogoths
+4948|Zeno dies; Anastasius I succeeds
+4950|Theodoric the Great completes the conquest of Italy
+4951|The Isaurian rebels under Longinus are crushed
+4952|The Sasanians invade the Roman Empire
+4953|Rome and the Sasanians make peace
+4954|Riots in Constantinople over the new patriarch
+4955|Anastasius I dies; Justin I becomes emperor
+4956|Pope Hormisdas sends envoys to Constantinople, ending the Acacian schism
+4957|Justin I's nephew Justinian becomes caesar
+4958|Justin I dies; Justinian I succeeds
+4960|Belisarius defeats the Sasanians at Dara
+4961|Justinian I appoints John the Cappadocian
+4963|The Vandalic War: Belisarius takes Carthage
+4964|Gelimer surrenders; the Vandal Kingdom ends
+4965|The pro-Roman Ostrogothic queen Amalasuntha is murdered
+4966|Belisarius lands in Italy and takes Naples
+4973|The Ostrogoths take Naples
+4975|Totila takes Rome
+4976|Pope Vigilius arrives in Constantinople
+4977|Pope Vigilius condemns the Three Chapters
+4978|Belisarius returns to Constantinople
+4980|Pope Vigilius is forced to flee over the Three Chapters
+4983|Pope Vigilius dies on his way home
+4984|Justinian I pays tribute to the Sasanians
+4985|The Kutrigur Huns invade Thrace
+4986|Belisarius is accused of plotting against the emperor
+4987|Belisarius's honour is restored
+4988|Belisarius and Justinian I die
+4991|The Lombards found the Duchy of Spoleto
+4992|The Lombards found the Duchy of Benevento
+4993|The Lombards take Pavia; war with the Sasanians resumes
+4994|Narses dies; Khosrow I takes Dara
+4995|Justin II goes mad; Empress Sophia takes control
+4996|Khosrow I's invasion of Asia Minor is repelled
+4997|Slavs pour into Thrace and Illyricum
+4998|Justin II dies; Tiberius II succeeds
+4999|Tiberius II confiscates much of Sophia's property
+5000|The Avars take Sirmium
+5001|Tiberius II dies; his son-in-law Maurice succeeds
+5002|Singidunum falls to the Avars and Slavs
+5003|Rome defeats the Sasanians south of Dara
+5006|Hormizd IV is overthrown; Khosrow II flees to Rome
+5008|Maurice retakes Singidunum from the Avars
+5009|Maurice defeats the Avars
+5010|Maurice breaks the treaty with the Avars
+5012|Khosrow II sends troops to support Narses
+5013|Phocas makes peace with the Avars and pays more tribute
+5014|Khosrow II defeats Phocas's army
+5015|Khosrow II reaches Chalcedon
+5016|The Sasanians conquer Mardin and Amida
+5017|Heraclius reaches Constantinople and overthrows Phocas
+5018|Heraclius is defeated by the Sasanians outside Antioch
+5019|The Sasanians take Jerusalem and seize the True Cross
+5020|The Sasanians take Chalcedon
+5022|The Sasanians take Alexandria
+5023|Heraclius counterattacks in Cappadocia
+5024|The Avars ambush Heraclius during talks
+5025|Heraclius invades Persia
+5026|Heraclius is attacked by Shahrbaraz while retreating
+5027|Heraclius allies with the Western Turkic khagan
+5028|Heraclius wins the Battle of Nineveh
+5030|Muslim forces under Khalid ibn al-Walid invade Syria
+5031|Rome is defeated by the Muslims at Yarmuk
+5032|Muslim forces conquer Jerusalem and Gaza
+5034|Amr ibn al-As invades Egypt
+5036|Muslim forces take Alexandria
+5037|The Romans retake Alexandria
+5038|Alexandria falls to the Muslims again
+5039|Abdallah ibn Sa'd invades North Africa
+5041|Mu'awiya raids Cyprus
+5042|Muslim forces raid Sicily

@@ -109,11 +109,15 @@ CAPTION = re.compile(r'^的(?!黎波里)|插图$|木版画|[（(][^）)]*绘[，
 FRAGMENT = re.compile(r'^(之后|之间|他|她|这将是|此举|此为|此次|此时|该|但|”|在承认上述条件后|与毛泽东|和约签订|与会的代表们|在此次战役中|美国在中东的盟国|中东多国警告)')
 def junk_zh(t):
     if CAPTION.search(t) or FRAGMENT.search(t): return True
-    if t.endswith('…') and len(t) < 22: return True
+    if not t or (t.endswith('…') and len(t) < 22): return True
     return False
 def tidy_zh(t):
     t = re.sub(r'\d\. \S+(?: \d\. \S+)*$', '', t)   # trailing map legend "1. 圣墓教堂 2. ..."
-    t = re.sub(r'^[，、；。]+', '', t)
+    t = re.sub(r'^[，、；。]+|^[－—]\s*', '', t)
+    if '◎' in t:   # Japanese Sengoku table: "◎event(3.18) ◎event(5.11)"
+        t = re.sub(r'\((?:闰)?\d{1,2}(?:\.\d{1,2})?\)|\(\d{1,2}月\)', '', t)
+        t = '；'.join(p.strip() for p in t.split('◎') if p.strip())
+    t = re.sub(r'^[（(][^）)]{0,30}年[^）)]{0,20}[）)][：:]\s*', '', t)   # leading era label "（清康熙32年）："
     return t.strip()
 junk_count = 0
 need_en = []
