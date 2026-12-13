@@ -29,5 +29,7 @@ WorldChronicles lays out world history from around 10,000 BCE to today as one la
 - **Pick any period** with the start and end year menus, 20 rows per page.
 - **Works on phones, tablets and desktops**, showing more regions on wider screens.
 
+有想要的新功能？欢迎提出：[功能建议 / Feature request](https://mrwengkb.github.io/FeatureReq/?app=WorldChronicles)
+
 事件介绍摘自维基百科，内容以维基百科原文为准。
 Descriptions are drawn from Wikipedia; see the linked articles for full details.

@@ -27,7 +27,7 @@
       page: (p, n) => `第 ${p} / ${n} 页`, empty: '这个年份范围内没有事件。',
       stats: (rows, ev) => `共 ${rows} 行 · 全库 ${ev} 个事件`, loading: '正在加载…',
       wiki: '在维基百科阅读 ↗', wikiOther: '在英文维基百科阅读 ↗', approx: '约',
-      foot: '点击事件查看简介。数据持续扩充中。', loadErr: '数据加载失败，请刷新重试。',
+      foot: '点击事件查看简介。数据持续扩充中。', req: '功能建议', loadErr: '数据加载失败，请刷新重试。',
     },
     en: {
       title: 'WorldChronicles', from: 'From', to: 'To', year: 'Year', more: 'More…',
@@ -36,7 +36,7 @@
       page: (p, n) => `Page ${p} of ${n}`, empty: 'No events in this range.',
       stats: (rows, ev) => `${rows} rows · ${ev} events in total`, loading: 'Loading…',
       wiki: 'Read on Wikipedia ↗', wikiOther: 'Read on Chinese Wikipedia ↗', approx: 'c.',
-      foot: 'Tap an event for a short summary. The dataset keeps growing.', loadErr: 'Could not load data. Please refresh.',
+      foot: 'Tap an event for a short summary. The dataset keeps growing.', req: 'Feature request', loadErr: 'Could not load data. Please refresh.',
     },
   };
 
