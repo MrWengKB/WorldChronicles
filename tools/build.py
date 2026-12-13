@@ -51,6 +51,19 @@ for r in rows:
     if not r[4]: r[4] = dz
     if not r[5]: r[5] = de
     ja_n += 1
+ja_desc2 = {}
+for line in open(f'{here}/ja_desc2.tsv', encoding='utf8'):
+    if line.startswith('#') or not line.strip(): continue
+    y, wz, dz, de = line.rstrip('\n').split('\t')
+    ja_desc2[(int(y), wz)] = (dz, de)
+d2 = 0
+for r in rows:
+    if r[0] != 'japan': continue
+    hit = ja_desc2.get((r[1], r[6]))
+    if not hit: continue
+    if not r[4] and hit[0]: r[4] = hit[0]; d2 += 1
+    if not r[5] and hit[1]: r[5] = hit[1]; d2 += 1
+print('Japan descriptions filled from ja_desc2.tsv:', d2)
 print('Japan events given ja.wikipedia-based links:', ja_n, 'of', len(ja_links))
 os.makedirs(f'{here}/../data', exist_ok=True)
 HEAD = ['region', 'year', 'name_zh', 'name_en', 'desc_zh', 'desc_en', 'wiki_zh', 'wiki_en', 'source', 'wiki_ja']
