@@ -102,6 +102,19 @@ for ln in open('emperors.tsv', encoding='utf-8'):
     EMP[(int(y0), title)] = (int(ny) if ny else None, zh, en)
 EMP_RE = re.compile(r'^(?:[\d ]*)(?:[\u4e00-\u9fff]{2,4} )?([\u4e00-\u9fff·]{1,8}?(?:帝|宗|祖|王|主|汗|后|皇))\s*(?:[(（][^)）]*[)）])?\s*$')
 
+# Non-event entries: image/map captions, and fragments that only make sense after the previous sentence
+CAPTION = re.compile(r'^的(?!黎波里)|插图$|木版画|[（(][^）)]*绘[，,][^）)]*[）)]|(疆域|形势|的十字军国家)$')
+FRAGMENT = re.compile(r'^(之后|之间|他|她|这将是|此举|此为|此次|此时|该|但|”|在承认上述条件后|与毛泽东|和约签订|与会的代表们|在此次战役中|美国在中东的盟国|中东多国警告)')
+def junk_zh(t):
+    if CAPTION.search(t) or FRAGMENT.search(t): return True
+    if t.endswith('…') and len(t) < 22: return True
+    return False
+def tidy_zh(t):
+    t = re.sub(r'\d\. \S+(?: \d\. \S+)*$', '', t)   # trailing map legend "1. 圣墓教堂 2. ..."
+    t = re.sub(r'^[，、；。]+', '', t)
+    return t.strip()
+junk_count = 0
+
 rows = []
 # ---- zh timelines
 E = R('raw/zh_entries.json'); L = R('raw/zh_links.json')
@@ -125,7 +138,9 @@ for e in E:
     dz = first_sents(o.get('zx', ''), 2, 110, True) if ok else ''
     de = first_sents(o.get('ex', ''), 2, 260, False) if ok and wen else ''
     if tr_en.get(e['i']) == '-': continue
-    nz, ne = clean_zh(e['t']), tr_en.get(e['i'], '')
+    nz, ne = tidy_zh(clean_zh(e['t'])), tr_en.get(e['i'], '')
+    if junk_zh(nz):
+        junk_count += 1; continue
     m = EMP_RE.match(nz) if region == 'china' else None
     if m and (y, m.group(1).lstrip('元')) in EMP:
         ny, nz, ne = EMP[(y, m.group(1).lstrip('元'))]
@@ -167,5 +182,5 @@ os.makedirs(f'{here}/harvest', exist_ok=True)
 with open(f'{here}/harvest/harvest.tsv', 'w', encoding='utf8') as fh:
     for r in rows:
         fh.write('\t'.join(str(x).replace('\t', ' ').replace('\n', ' ') for x in r) + '\n')
-print(len(rows), 'harvested rows', skipped, 'zh->en translated', sum(1 for r in rows if r[3] and r[8].startswith('zh')),
+print('junk zh rows dropped', junk_count); print(len(rows), 'harvested rows', skipped, 'zh->en translated', sum(1 for r in rows if r[3] and r[8].startswith('zh')),
       'en->zh translated', sum(1 for r in rows if r[2] and r[8].startswith('en')))
