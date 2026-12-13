@@ -136,11 +136,12 @@ def junk_zh(t):
     return False
 def tidy_zh(t):
     t = re.sub(r'\d\. \S+(?: \d\. \S+)*$', '', t)   # trailing map legend "1. 圣墓教堂 2. ..."
-    t = re.sub(r'^[，、；。]+|^[－—]\s*', '', t)
+    t = re.sub(r'^[，、；。]+|^[－—-]\s*', '', t)
     if '◎' in t:   # Japanese Sengoku table: "◎event(3.18) ◎event(5.11)"
         t = re.sub(r'\((?:闰)?\d{1,2}(?:\.\d{1,2})?\)|\(\d{1,2}月\)', '', t)
         t = '；'.join(p.strip() for p in t.split('◎') if p.strip())
     t = re.sub(r'^[（(][^）)]{0,30}年[^）)]{0,20}[）)][：:]\s*', '', t)   # leading era label "（清康熙32年）："
+    t = re.sub(r'^(?:至|起，?)?\d{1,2}(?:月\d{1,2})?日(?:至\d{1,2}日)?[，,：:、]\s*|^\d{1,2}时[，,]\s*', '', t)   # leading "至28日，" / "24时，" clause dates
     return t.strip()
 junk_count = 0
 broad_count = 0
