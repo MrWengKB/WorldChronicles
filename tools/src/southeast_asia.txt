@@ -1,0 +1,96 @@
+-10000|Hoabinhian|和平文化|Hunter-gatherer stone tool culture of mainland Southeast Asia.|东南亚大陆的狩猎采集石器文化。|Hoabinhian
+-3000|Austronesian expansion|南岛语族扩张|Austronesian seafarers spread from Taiwan into the Philippines and Indonesia.|南岛语族航海者从台湾扩散至菲律宾和印尼。|Austronesian peoples
+-2100|Ban Chiang|班清|Bronze Age culture in northeastern Thailand known for painted pottery.|泰国东北部以彩陶著称的青铜文化。|Ban Chiang
+-1000|Sa Huỳnh culture|沙萤文化|Iron Age culture on Vietnam's central coast.|越南中部沿海的铁器时代文化。|Sa Huỳnh culture
+-700|Đông Sơn culture|东山文化|Bronze Age culture of northern Vietnam famous for its bronze drums.|越南北部以铜鼓闻名的青铜文化。|Đông Sơn culture
+-500|Plain of Jars|石缸平原|Megalithic jars are placed across Laos.|老挝各地放置巨石缸。|Plain of Jars
+-257|Âu Lạc|瓯雒国|An Dương Vương founds the kingdom of Âu Lạc.|安阳王建立瓯雒国。|Âu Lạc
+-111|Han rule in Vietnam|汉朝统治越南北部|Han China conquers Nanyue, beginning a millennium of Chinese rule in northern Vietnam.|汉朝灭南越，越南北部开始千年北属时期。|First Chinese domination of Vietnam
+40|Trưng Sisters' rebellion|征氏姐妹起义|The Trưng sisters lead a revolt against Han rule.|征氏姐妹领导起义反抗汉朝统治。|Trưng sisters
+68|Funan|扶南|The kingdom of Funan rises in the Mekong Delta (1st century).|扶南王国在湄公河三角洲兴起。|Funan
+192|Champa|占婆|The Cham kingdom of Lâm Ấp (Champa) is founded.|占族建立林邑（占婆）。|Champa
+400|Kutai inscriptions|古戴碑铭|The oldest inscriptions in Indonesia are made in Borneo.|印尼最古老的碑铭在婆罗洲刻成。|Kutai Martadipura
+550|Chenla|真腊|Chenla replaces Funan in Cambodia.|真腊取代扶南统治柬埔寨。|Chenla
+650|Srivijaya|室利佛逝|The maritime empire of Srivijaya rises in Sumatra.|海上帝国室利佛逝在苏门答腊兴起。|Srivijaya
+671|Yijing in Srivijaya|义净访问室利佛逝|Chinese monk Yijing studies Buddhism in Srivijaya.|唐朝僧人义净在室利佛逝学习佛法。|Yijing (monk)
+800|Borobudur|婆罗浮屠|The great Buddhist monument is built in Java.|爪哇建造宏伟的佛教建筑。|Borobudur
+802|Khmer Empire|高棉帝国|Jayavarman II proclaims himself universal monarch.|阇耶跋摩二世自立为转轮王。|Khmer Empire
+850|Prambanan|普兰巴南|The Hindu temple complex is built in Java.|爪哇建造印度教神庙群。|Prambanan
+849|Pagan Kingdom|蒲甘王朝|Pagan becomes the first Burmese kingdom.|蒲甘成为第一个缅甸王国。|Pagan Kingdom
+938|Battle of Bạch Đằng|白藤江之战|Ngô Quyền defeats the Southern Han, ending Chinese rule in Vietnam.|吴权击败南汉，结束中国对越南的统治。|Battle of Bạch Đằng (938)
+1009|Lý dynasty|李朝|The Lý dynasty is founded in Vietnam.|越南李朝建立。|Lý dynasty
+1010|Thăng Long|升龙|Lý Thái Tổ moves the capital to Thăng Long (Hanoi).|李太祖迁都升龙（今河内）。|Imperial Citadel of Thăng Long
+1025|Chola raid on Srivijaya|朱罗王朝远征室利佛逝|The Chola Empire raids Srivijaya.|朱罗王朝袭击室利佛逝。|Chola invasion of Srivijaya
+1113|Angkor Wat|吴哥窟|Suryavarman II begins building Angkor Wat.|苏利耶跋摩二世开始建造吴哥窟。|Angkor Wat
+1181|Jayavarman VII|阇耶跋摩七世|Jayavarman VII builds Angkor Thom and the Bayon.|阇耶跋摩七世修建吴哥城和巴戎寺。|Jayavarman VII
+1238|Sukhothai Kingdom|素可泰王国|The first Thai kingdom is founded.|第一个泰族王国建立。|Sukhothai Kingdom
+1287|Mongol invasion of Pagan|蒙古入侵蒲甘|The Mongols invade Burma; the Pagan Kingdom collapses.|蒙古入侵缅甸，蒲甘王朝崩溃。|First Mongol invasion of Burma
+1288|Battle of Bạch Đằng (1288)|白藤江之战（1288年）|Trần Hưng Đạo defeats the Mongol fleet.|陈兴道击败元朝舰队。|Battle of Bạch Đằng (1288)
+1292|Ram Khamhaeng inscription|兰甘亨碑|The earliest known Thai inscription is attributed to King Ram Khamhaeng.|已知最早的泰文碑铭，传为兰甘亨国王所作。|Ram Khamhaeng Inscription
+1293|Majapahit Empire|满者伯夷|Majapahit is founded in Java after repelling a Mongol invasion.|满者伯夷在击退蒙古入侵后于爪哇建立。|Majapahit
+1351|Ayutthaya Kingdom|阿瑜陀耶王国|Ayutthaya is founded in Thailand.|泰国阿瑜陀耶王国建立。|Ayutthaya Kingdom
+1353|Lan Xang|澜沧王国|Fa Ngum founds the Lao kingdom of Lan Xang.|法昂建立老挝澜沧王国。|Lan Xang
+1400|Malacca Sultanate|马六甲苏丹国|Parameswara founds Malacca.|拜里米苏拉建立马六甲。|Malacca Sultanate
+1428|Lê dynasty|后黎朝|Lê Lợi expels the Ming and founds the Lê dynasty.|黎利驱逐明军，建立后黎朝。|Later Lê dynasty
+1431|Fall of Angkor|吴哥陷落|Ayutthaya sacks Angkor; the Khmer capital moves south.|阿瑜陀耶攻陷吴哥，高棉首都南迁。|Post-Angkor period
+1471|Fall of Vijaya|毗阇耶陷落|Vietnam conquers the Champa capital Vijaya.|越南攻陷占婆首都毗阇耶。|Cham–Vietnamese War (1471)
+1511|Portuguese capture Malacca|葡萄牙攻占马六甲|Afonso de Albuquerque takes Malacca.|阿方索·德·阿尔布克尔克攻占马六甲。|Capture of Malacca (1511)
+1521|Magellan in the Philippines|麦哲伦抵达菲律宾|Magellan is killed by Lapulapu at the Battle of Mactan.|麦哲伦在麦克坦战役中被拉普拉普杀死。|Battle of Mactan
+1565|Spanish Philippines|西属菲律宾|Miguel López de Legazpi establishes Spanish rule.|米格尔·洛佩斯·德·黎牙实比建立西班牙统治。|Captaincy General of the Philippines
+1571|Manila founded|马尼拉建城|The Spanish make Manila their capital.|西班牙人以马尼拉为首府。|Manila
+1619|Batavia|巴达维亚|The Dutch East India Company founds Batavia (Jakarta).|荷兰东印度公司建立巴达维亚（今雅加达）。|Batavia, Dutch East Indies
+1641|Dutch take Malacca|荷兰攻占马六甲|The Dutch capture Malacca from Portugal.|荷兰从葡萄牙手中夺取马六甲。|Siege of Malacca (1641)
+1767|Fall of Ayutthaya|阿瑜陀耶陷落|Burmese forces destroy Ayutthaya.|缅甸军队摧毁阿瑜陀耶。|Fall of Ayutthaya
+1767|Taksin|郑信|Taksin reunites Siam and founds the Thonburi Kingdom.|郑信重新统一暹罗，建立吞武里王朝。|Taksin
+1771|Tây Sơn rebellion|西山起义|The Tây Sơn brothers rise up in Vietnam.|西山阮氏兄弟在越南起义。|Tây Sơn dynasty
+1782|Chakri dynasty|曼谷王朝|Rama I founds the Chakri dynasty and makes Bangkok the capital.|拉玛一世建立却克里王朝，定都曼谷。|Chakri dynasty
+1802|Nguyễn dynasty|阮朝|Gia Long unifies Vietnam.|嘉隆帝统一越南。|Nguyễn dynasty
+1815|Mount Tambora eruption|坦博拉火山爆发|The largest eruption in recorded history causes a "year without a summer".|有记录以来最大的火山喷发导致“无夏之年”。|1815 eruption of Mount Tambora
+1819|Founding of modern Singapore|新加坡开埠|Stamford Raffles establishes a British trading post.|史丹福·莱佛士建立英国贸易站。|Founding of modern Singapore
+1824|First Anglo-Burmese War|第一次英缅战争|Britain begins conquering Burma.|英国开始征服缅甸。|First Anglo-Burmese War
+1825|Java War|爪哇战争|Prince Diponegoro rebels against the Dutch.|蒂博尼哥罗王子起兵反抗荷兰。|Java War
+1858|French conquest of Vietnam|法国入侵越南|France attacks Đà Nẵng, beginning colonisation.|法国进攻岘港，开始殖民。|Cochinchina campaign
+1863|French protectorate of Cambodia|法国保护柬埔寨|Cambodia becomes a French protectorate.|柬埔寨成为法国保护国。|French protectorate of Cambodia
+1883|Krakatoa eruption|喀拉喀托火山爆发|A catastrophic eruption kills over 36,000.|灾难性的火山喷发造成三万六千多人死亡。|1883 eruption of Krakatoa
+1885|Third Anglo-Burmese War|第三次英缅战争|Britain annexes all of Burma.|英国吞并整个缅甸。|Third Anglo-Burmese War
+1887|French Indochina|法属印度支那|France forms the Indochinese Union.|法国成立印度支那联邦。|French Indochina
+1896|Philippine Revolution|菲律宾革命|The Katipunan rises against Spain; José Rizal is executed.|卡蒂普南起义反抗西班牙，何塞·黎刹被处决。|Philippine Revolution
+1898|Philippine independence declared|菲律宾宣布独立|Emilio Aguinaldo declares independence; the US takes over.|埃米利奥·阿奎纳多宣布独立，随后美国接管。|Philippine Declaration of Independence
+1899|Philippine–American War|美菲战争|Filipinos fight American annexation.|菲律宾人反抗美国吞并。|Philippine–American War
+1932|Siamese revolution|暹罗革命|Siam becomes a constitutional monarchy.|暹罗成为君主立宪国。|Siamese revolution of 1932
+1941|Japanese invasion of Southeast Asia|日本入侵东南亚|Japan invades Malaya, the Philippines and the Dutch East Indies.|日本入侵马来亚、菲律宾和荷属东印度。|Malayan campaign
+1942|Fall of Singapore|新加坡沦陷|British forces surrender Singapore to Japan.|英军向日本交出新加坡。|Fall of Singapore
+1945|Indonesian independence|印尼独立|Sukarno proclaims Indonesia's independence.|苏加诺宣布印尼独立。|Proclamation of Indonesian Independence
+1945|August Revolution|越南八月革命|Ho Chi Minh declares Vietnam's independence.|胡志明宣布越南独立。|August Revolution
+1946|Philippine independence|菲律宾独立|The Philippines becomes independent from the US.|菲律宾脱离美国独立。|Treaty of Manila (1946)
+1946|First Indochina War|第一次印度支那战争|War between France and the Viet Minh begins.|法国与越盟之间的战争爆发。|First Indochina War
+1948|Burmese independence|缅甸独立|Burma gains independence from Britain.|缅甸脱离英国独立。|Burma
+1948|Malayan Emergency|马来亚紧急状态|British forces fight a communist insurgency.|英军与共产党游击队作战。|Malayan Emergency
+1954|Battle of Điện Biên Phủ|奠边府战役|The Viet Minh defeat France; Vietnam is divided.|越盟击败法国，越南被分割。|Battle of Dien Bien Phu
+1955|Bandung Conference|万隆会议|Asian and African nations meet in Indonesia.|亚非国家在印尼开会。|Bandung Conference
+1957|Malayan independence|马来亚独立|Malaya becomes independent.|马来亚独立。|Malayan Declaration of Independence
+1963|Malaysia formed|马来西亚成立|Malaya, Singapore, Sabah and Sarawak form Malaysia.|马来亚、新加坡、沙巴和砂拉越组成马来西亚。|Malaysia Agreement
+1965|Singapore independence|新加坡独立|Singapore separates from Malaysia.|新加坡脱离马来西亚。|Independence of Singapore Agreement 1965
+1965|Indonesian mass killings|印尼大屠杀|Hundreds of thousands of alleged communists are killed.|数十万被指为共产党的人遭杀害。|Indonesian mass killings of 1965–66
+1967|ASEAN|东盟成立|The Association of Southeast Asian Nations is founded.|东南亚国家联盟成立。|ASEAN
+1968|Tet Offensive|春节攻势|North Vietnam launches a major offensive.|北越发动大规模攻势。|Tet Offensive
+1972|Martial law in the Philippines|菲律宾戒严|Ferdinand Marcos declares martial law.|费迪南德·马科斯宣布戒严。|Martial law under Ferdinand Marcos
+1975|Fall of Saigon|西贡陷落|North Vietnam captures Saigon, ending the Vietnam War.|北越攻占西贡，越南战争结束。|Fall of Saigon
+1975|Khmer Rouge|红色高棉|The Khmer Rouge take power; about two million Cambodians die.|红色高棉掌权，约两百万柬埔寨人死亡。|Cambodian genocide
+1975|Indonesian invasion of East Timor|印尼入侵东帝汶|Indonesia invades East Timor.|印尼入侵东帝汶。|Indonesian invasion of East Timor
+1979|Cambodian–Vietnamese War|越柬战争|Vietnam topples the Khmer Rouge.|越南推翻红色高棉。|Cambodian–Vietnamese War
+1986|Đổi Mới|越南革新开放|Vietnam begins market reforms.|越南开始市场化改革。|Đổi Mới
+1986|People Power Revolution|人民力量革命|Marcos is ousted in the Philippines.|马科斯在菲律宾被推翻。|People Power Revolution
+1988|8888 Uprising|8888民主运动|Mass protests in Burma are crushed.|缅甸大规模抗议遭镇压。|8888 Uprising
+1997|Asian financial crisis|亚洲金融危机|A currency crisis starting in Thailand spreads across Asia.|始于泰国的货币危机蔓延亚洲。|1997 Asian financial crisis
+1998|Fall of Suharto|苏哈托下台|Suharto resigns after 31 years in power.|苏哈托执政31年后辞职。|Fall of Suharto
+2002|East Timor independence|东帝汶独立|Timor-Leste becomes independent.|东帝汶独立。|East Timor
+2004|Indian Ocean tsunami|印度洋海啸|A tsunami kills about 230,000 people, mostly in Indonesia.|海啸造成约23万人死亡，大部分在印尼。|2004 Indian Ocean earthquake and tsunami
+2008|Cyclone Nargis|纳尔吉斯气旋|A cyclone kills over 138,000 in Myanmar.|热带气旋在缅甸造成13.8万多人死亡。|Cyclone Nargis
+2014|Thai coup d'état|泰国政变|The Thai military seizes power.|泰国军方夺取政权。|2014 Thai coup d'état
+2014|Malaysia Airlines Flight 370|马航MH370失踪|A Malaysia Airlines flight disappears over the Indian Ocean.|马航航班在印度洋上空失踪。|Malaysia Airlines Flight 370
+2015|Myanmar general election|缅甸大选|Aung San Suu Kyi's NLD wins a landslide.|昂山素季领导的全国民主联盟大胜。|2015 Myanmar general election
+2017|Rohingya genocide|罗兴亚危机|Over 700,000 Rohingya flee Myanmar.|七十多万罗兴亚人逃离缅甸。|Rohingya genocide
+2021|Myanmar coup d'état|缅甸政变|The military seizes power and detains Aung San Suu Kyi.|军方夺权并拘押昂山素季。|2021 Myanmar coup d'état
+2024|Nusantara capital|努山塔拉新首都|Indonesia holds its first Independence Day ceremony in the new capital.|印尼首次在新首都举行独立日庆典。|Nusantara (city)
+2025|Timor-Leste joins ASEAN|东帝汶加入东盟|Timor-Leste becomes ASEAN's 11th member.|东帝汶成为东盟第11个成员国。|Timor-Leste and ASEAN

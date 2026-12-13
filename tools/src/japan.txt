@@ -1,0 +1,134 @@
+-10000|Jōmon period|绳文时代|Japan's hunter-gatherer culture, known for cord-marked pottery, flourishes (c. 14,000–300 BCE).|日本以绳纹陶器著称的狩猎采集文化（约前14000–前300年）。|Jōmon period
+-3900|Sannai-Maruyama site|三内丸山遗址|A large Jōmon settlement in Aomori with big pillared buildings (c. 3900–2200 BCE).|青森县大型绳文聚落遗址，有巨大柱状建筑。|Sannai-Maruyama site
+-2000|Jōmon Venus|绳文维纳斯|Clay dogū figurines such as the Jōmon Venus are made in the Middle Jōmon period.|绳文中期制作了“绳文维纳斯”等土偶。|Jōmon Venus
+-1000|Late Jōmon stone circles|绳文晚期环状列石|Stone circles such as Ōyu are built in northern Japan.|日本北部修建大汤等环状列石。|Ōyu Stone Circles
+-300|Yayoi period|弥生时代|Wet-rice farming and metalworking spread from the continent.|水稻种植和金属冶炼从大陆传入。|Yayoi period
+-200|Yoshinogari site|吉野里遗址|A large moated Yayoi settlement flourishes in Saga.|佐贺县环濠聚落吉野里繁荣发展。|Yoshinogari site
+57|King of Na gold seal|汉委奴国王金印|The Han emperor grants a gold seal to the King of Na.|东汉光武帝赐倭奴国王金印。|King of Na gold seal
+239|Himiko sends envoys to Wei|卑弥呼遣使曹魏|Queen Himiko of Yamatai sends envoys to Cao Wei and receives the title "Queen of Wa, Friend of Wei".|邪马台国女王卑弥呼遣使曹魏，受封“亲魏倭王”。|Himiko
+250|Kofun period|古坟时代|Large keyhole-shaped burial mounds mark the rise of the Yamato state.|大型前方后圆坟标志着大和政权的兴起。|Kofun period
+400|Daisenryō Kofun|大仙陵古坟|The huge Daisen Kofun, attributed to Emperor Nintoku, is built (5th century).|传为仁德天皇陵的大仙陵古坟建成（5世纪）。|Daisen Kofun
+538|Buddhism introduced|佛教传入日本|Baekje's king sends Buddhist images and sutras to the Yamato court.|百济圣明王向大和朝廷献佛像和佛经。|Buddhism in Japan
+587|Soga–Mononobe conflict|丁未之乱|The pro-Buddhist Soga clan defeats the Mononobe.|崇佛的苏我氏击败物部氏。|Mononobe no Moriya
+593|Prince Shōtoku regent|圣德太子摄政|Prince Shōtoku becomes regent for Empress Suiko.|圣德太子为推古天皇摄政。|Prince Shōtoku
+604|Seventeen-article constitution|十七条宪法|Prince Shōtoku issues the Seventeen-article constitution.|圣德太子颁布十七条宪法。|Seventeen-article constitution
+607|Hōryū-ji|法隆寺|Hōryū-ji temple is founded; its buildings are among the oldest wooden structures in the world.|法隆寺建立，其建筑是世界上现存最古老的木构建筑之一。|Hōryū-ji
+607|Envoys to Sui|遣隋使|Ono no Imoko leads an embassy to Sui China.|小野妹子出使隋朝。|Japanese missions to Sui China
+630|Envoys to Tang|遣唐使|The first official embassy to Tang China is sent.|第一次派遣遣唐使。|Japanese missions to Tang China
+645|Isshi Incident and Taika Reform|乙巳之变与大化改新|Prince Naka no Ōe and Nakatomi no Kamatari overthrow the Soga and launch the Taika reforms.|中大兄皇子与中臣镰足诛灭苏我氏，推行大化改新。|Taika Reform
+663|Battle of Baekgang|白村江之战|Tang and Silla defeat Japan and Baekje loyalists in Korea.|唐与新罗联军在白江口击败日本与百济残军。|Battle of Baekgang
+672|Jinshin War|壬申之乱|Prince Ōama wins a succession war and becomes Emperor Tenmu.|大海人皇子赢得皇位之争，即位为天武天皇。|Jinshin War
+694|Fujiwara-kyō|藤原京|Japan's first planned capital on the Chinese model is completed.|日本第一座仿中国式规划的都城藤原京建成。|Fujiwara-kyō
+701|Taihō Code|大宝律令|A legal code on the Tang model is enacted.|仿唐制定的大宝律令颁布。|Taihō Code
+710|Nara period|奈良时代|The capital moves to Heijō-kyō (Nara).|迁都平城京（奈良），奈良时代开始。|Nara period
+712|Kojiki|《古事记》|Japan's oldest surviving chronicle is completed.|日本现存最古老的史书《古事记》编成。|Kojiki
+720|Nihon Shoki|《日本书纪》|The official history Nihon Shoki is completed.|官修史书《日本书纪》完成。|Nihon Shoki
+752|Great Buddha of Tōdai-ji|东大寺大佛|The giant bronze Buddha at Tōdai-ji is consecrated.|东大寺大佛举行开光仪式。|Tōdai-ji
+753|Jianzhen arrives|鉴真东渡|Chinese monk Jianzhen reaches Japan after five failed attempts.|唐代高僧鉴真经五次失败后终于抵达日本。|Jianzhen
+759|Man'yōshū|《万叶集》|The oldest collection of Japanese poetry is compiled (after 759).|日本最古老的诗歌集《万叶集》编成（759年后）。|Man'yōshū
+794|Heian period|平安时代|Emperor Kanmu moves the capital to Heian-kyō (Kyoto).|桓武天皇迁都平安京（京都）。|Heian period
+805|Saichō founds Tendai|最澄开创天台宗|Saichō returns from China and founds the Tendai school.|最澄从唐朝归来，开创日本天台宗。|Saichō
+806|Kūkai founds Shingon|空海开创真言宗|Kūkai returns from China and founds Shingon Buddhism.|空海从唐朝归来，开创真言宗。|Kūkai
+858|Fujiwara regency|藤原氏摄关政治|Fujiwara no Yoshifusa becomes regent, starting Fujiwara dominance.|藤原良房担任摄政，藤原氏开始专权。|Fujiwara no Yoshifusa
+894|End of missions to Tang|停止遣唐使|Sugawara no Michizane recommends ending embassies to Tang.|菅原道真建议停派遣唐使。|Sugawara no Michizane
+935|Taira no Masakado's revolt|平将门之乱|Taira no Masakado rebels in the Kantō and proclaims himself the "New Emperor".|平将门在关东叛乱，自称“新皇”。|Taira no Masakado
+1002|The Pillow Book|《枕草子》|Sei Shōnagon completes The Pillow Book.|清少纳言完成《枕草子》。|The Pillow Book
+1008|The Tale of Genji|《源氏物语》|Murasaki Shikibu's Tale of Genji is being written and read at court.|紫式部的《源氏物语》在宫廷中写作与流传。|The Tale of Genji
+1016|Fujiwara no Michinaga|藤原道长|Fujiwara no Michinaga becomes regent at the height of Fujiwara power.|藤原道长任摄政，藤原氏权势达到顶峰。|Fujiwara no Michinaga
+1053|Byōdō-in Phoenix Hall|平等院凤凰堂|The Phoenix Hall of Byōdō-in is built at Uji.|宇治平等院凤凰堂建成。|Byōdō-in
+1086|Cloistered rule|院政|Emperor Shirakawa abdicates and rules as a cloistered emperor.|白河天皇退位后以上皇身份执政，开始院政。|Cloistered rule
+1156|Hōgen rebellion|保元之乱|A succession dispute brings samurai clans into court politics.|皇位之争使武士集团介入朝廷政治。|Hōgen rebellion
+1160|Heiji rebellion|平治之乱|Taira no Kiyomori defeats the Minamoto.|平清盛击败源氏。|Heiji rebellion
+1180|Genpei War|源平合战|War between the Minamoto and Taira clans begins.|源氏与平氏之间的战争爆发。|Genpei War
+1185|Battle of Dan-no-ura|坛之浦之战|The Minamoto destroy the Taira in a naval battle.|源氏在坛之浦海战中消灭平氏。|Battle of Dan-no-ura
+1192|Kamakura shogunate|镰仓幕府|Minamoto no Yoritomo is named shōgun.|源赖朝被任命为征夷大将军。|Kamakura shogunate
+1203|Hōjō regency|北条氏执权|The Hōjō clan becomes the real power as shogunal regents.|北条氏以执权身份掌握实权。|Shikken
+1221|Jōkyū War|承久之乱|Retired Emperor Go-Toba fails to overthrow the shogunate.|后鸟羽上皇讨幕失败。|Jōkyū War
+1232|Goseibai Shikimoku|御成败式目|The first samurai law code is issued.|第一部武家法典颁布。|Goseibai Shikimoku
+1253|Nichiren Buddhism|日莲宗|Nichiren begins preaching the Lotus Sutra.|日莲开始宣讲《法华经》。|Nichiren
+1274|First Mongol invasion|文永之役|Kublai Khan's first invasion of Japan is repulsed.|忽必烈第一次入侵日本被击退。|Mongol invasions of Japan
+1281|Second Mongol invasion|弘安之役|A typhoon (kamikaze) destroys the second Mongol fleet.|台风（神风）摧毁第二次来犯的蒙古舰队。|Mongol invasions of Japan
+1333|Fall of Kamakura|镰仓幕府灭亡|Emperor Go-Daigo's supporters destroy the Kamakura shogunate.|后醍醐天皇的支持者灭亡镰仓幕府。|Siege of Kamakura (1333)
+1336|Ashikaga shogunate and Nanboku-chō|室町幕府与南北朝|Ashikaga Takauji establishes a rival court; the Northern and Southern Courts period begins.|足利尊氏另立天皇，南北朝时代开始。|Nanboku-chō period
+1338|Muromachi period|室町时代|Ashikaga Takauji becomes shōgun.|足利尊氏成为征夷大将军。|Ashikaga shogunate
+1392|Reunification of the courts|南北朝统一|The Northern and Southern Courts are reunited.|南北两朝合一。|Nanboku-chō period
+1397|Kinkaku-ji|金阁寺|Ashikaga Yoshimitsu builds the Golden Pavilion.|足利义满建造金阁。|Kinkaku-ji
+1467|Ōnin War|应仁之乱|A civil war devastates Kyoto and begins the Sengoku period.|内战摧毁京都，战国时代开始。|Ōnin War
+1482|Ginkaku-ji|银阁寺|Ashikaga Yoshimasa begins building the Silver Pavilion.|足利义政开始建造银阁。|Ginkaku-ji
+1543|Portuguese arrive at Tanegashima|铁炮传入|Portuguese traders introduce firearms to Japan.|葡萄牙商人将火枪传入日本。|Tanegashima (Japanese matchlock)
+1549|Francis Xavier|沙勿略来日|Jesuit Francis Xavier brings Christianity to Japan.|耶稣会士沙勿略将基督教传入日本。|Francis Xavier
+1560|Battle of Okehazama|桶狭间之战|Oda Nobunaga defeats Imagawa Yoshimoto.|织田信长击败今川义元。|Battle of Okehazama
+1573|End of the Ashikaga shogunate|室町幕府灭亡|Oda Nobunaga expels the last Ashikaga shōgun.|织田信长放逐末代将军足利义昭。|Ashikaga Yoshiaki
+1575|Battle of Nagashino|长筱之战|Oda–Tokugawa musketeers defeat the Takeda cavalry.|织田、德川联军的火枪队击败武田骑兵。|Battle of Nagashino
+1582|Honnō-ji Incident|本能寺之变|Oda Nobunaga is forced to commit suicide after Akechi Mitsuhide's betrayal.|明智光秀叛变，织田信长自尽。|Honnō-ji Incident
+1588|Sword hunt|刀狩令|Toyotomi Hideyoshi orders peasants to surrender their weapons.|丰臣秀吉下令收缴农民的武器。|Sword hunt
+1590|Toyotomi unifies Japan|丰臣秀吉统一日本|Hideyoshi's victory at Odawara completes the unification of Japan.|丰臣秀吉攻下小田原，完成日本统一。|Siege of Odawara (1590)
+1592|Invasion of Korea|侵略朝鲜|Hideyoshi invades Korea; the war lasts until 1598.|丰臣秀吉侵略朝鲜，战争持续到1598年。|Japanese invasions of Korea (1592–1598)
+1600|Battle of Sekigahara|关原之战|Tokugawa Ieyasu wins control of Japan.|德川家康赢得对日本的控制。|Battle of Sekigahara
+1603|Tokugawa shogunate|江户幕府|Tokugawa Ieyasu becomes shōgun in Edo.|德川家康在江户开设幕府。|Tokugawa shogunate
+1615|Siege of Osaka|大坂之阵|The Tokugawa destroy the Toyotomi clan.|德川氏消灭丰臣氏。|Siege of Osaka
+1635|Sankin-kōtai|参勤交代|Daimyō are required to spend alternate years in Edo.|大名须隔年在江户居住。|Sankin-kōtai
+1637|Shimabara Rebellion|岛原之乱|A largely Christian peasant uprising is crushed.|以基督徒为主的农民起义被镇压。|Shimabara Rebellion
+1639|Sakoku|锁国|Japan expels the Portuguese and restricts foreign contact.|日本驱逐葡萄牙人，限制对外交往。|Sakoku
+1657|Great fire of Meireki|明历大火|A fire destroys much of Edo and kills over 100,000.|大火焚毁江户大部，死亡逾十万人。|Great fire of Meireki
+1689|Oku no Hosomichi|《奥之细道》|Matsuo Bashō begins his famous journey to the north.|松尾芭蕉开始北方之旅，后写成《奥之细道》。|Oku no Hosomichi
+1703|Forty-seven rōnin|赤穗四十七士|The 47 rōnin avenge their lord and are ordered to commit seppuku.|赤穗浪士为主君复仇后被命切腹。|Forty-seven rōnin
+1707|Hōei eruption of Mount Fuji|宝永大喷发|The last eruption of Mount Fuji.|富士山最后一次喷发。|Hōei eruption
+1716|Kyōhō Reforms|享保改革|Shōgun Tokugawa Yoshimune launches reforms.|将军德川吉宗推行改革。|Kyōhō Reforms
+1774|Kaitai Shinsho|《解体新书》|A translated Dutch anatomy text marks the rise of rangaku.|译自荷兰的解剖学著作出版，兰学兴起。|Kaitai Shinsho
+1787|Kansei Reforms|宽政改革|Matsudaira Sadanobu begins conservative reforms.|松平定信推行保守的改革。|Kansei Reforms
+1831|The Great Wave off Kanagawa|《神奈川冲浪里》|Hokusai publishes his famous woodblock print (c. 1831).|葛饰北斋发表著名浮世绘（约1831年）。|The Great Wave off Kanagawa
+1841|Tenpō Reforms|天保改革|Mizuno Tadakuni attempts reforms.|水野忠邦推行改革。|Tenpō Reforms
+1853|Perry Expedition|黑船来航|Commodore Perry's "black ships" arrive at Uraga.|美国佩里率“黑船”抵达浦贺。|Perry Expedition
+1854|Convention of Kanagawa|《日美和亲条约》|Japan opens ports to American ships.|日本向美国船只开放港口。|Convention of Kanagawa
+1858|Harris Treaty|《日美修好通商条约》|An unequal trade treaty with the United States.|与美国签订不平等通商条约。|Treaty of Amity and Commerce (United States–Japan)
+1860|Sakuradamon Incident|樱田门外之变|Chief minister Ii Naosuke is assassinated.|大老井伊直弼被刺杀。|Sakuradamon Incident
+1867|Restoration of imperial rule|大政奉还|Shōgun Tokugawa Yoshinobu returns power to the emperor.|将军德川庆喜将政权奉还天皇。|Taisei Hōkan
+1868|Meiji Restoration|明治维新|Imperial rule is restored; the capital moves to Tokyo.|天皇亲政，迁都东京。|Meiji Restoration
+1868|Boshin War|戊辰战争|Imperial forces defeat the shogunate's supporters.|新政府军击败旧幕府势力。|Boshin War
+1871|Abolition of the han system|废藩置县|Feudal domains are replaced by prefectures.|废除藩国，设置府县。|Abolition of the han system
+1872|First railway|日本第一条铁路|The first railway opens between Shimbashi and Yokohama.|新桥至横滨的第一条铁路开通。|Rail transport in Japan
+1877|Satsuma Rebellion|西南战争|Saigō Takamori's samurai uprising is crushed.|西乡隆盛领导的士族叛乱被镇压。|Satsuma Rebellion
+1879|Ryukyu annexed|琉球处分|Japan annexes the Ryukyu Kingdom as Okinawa Prefecture.|日本吞并琉球王国，设冲绳县。|Ryukyu Disposition
+1889|Meiji Constitution|《大日本帝国宪法》|Japan's first modern constitution is promulgated.|日本第一部近代宪法颁布。|Meiji Constitution
+1894|First Sino-Japanese War|甲午战争|Japan defeats Qing China.|日本击败清朝。|First Sino-Japanese War
+1902|Anglo-Japanese Alliance|英日同盟|Britain and Japan form an alliance.|英国与日本结成同盟。|Anglo-Japanese Alliance
+1904|Russo-Japanese War|日俄战争|Japan defeats Russia, the first modern Asian victory over a European power.|日本击败俄国，亚洲国家首次在近代战胜欧洲列强。|Russo-Japanese War
+1905|Battle of Tsushima|对马海战|The Japanese navy annihilates the Russian Baltic Fleet.|日本海军全歼俄国波罗的海舰队。|Battle of Tsushima
+1910|Annexation of Korea|日韩合并|Japan annexes Korea.|日本吞并朝鲜。|Japan–Korea Treaty of 1910
+1912|Taishō period|大正时代|Emperor Taishō accedes; the era of Taishō democracy.|大正天皇即位，大正民主时代。|Taishō era
+1923|Great Kantō earthquake|关东大地震|An earthquake and fires kill over 100,000 in Tokyo and Yokohama.|地震和火灾在东京和横滨造成十余万人死亡。|1923 Great Kantō earthquake
+1925|Universal male suffrage|普选法|All men over 25 gain the vote; the Peace Preservation Law is passed.|25岁以上男子获得选举权，同年通过治安维持法。|General Election Law
+1926|Shōwa period|昭和时代|Emperor Hirohito accedes to the throne.|裕仁天皇即位。|Shōwa era
+1931|Manchurian Incident|九一八事变|The Kwantung Army stages the Mukden Incident and invades Manchuria.|关东军制造九一八事变，侵占中国东北。|Mukden incident
+1932|Manchukuo|伪满洲国|Japan sets up the puppet state of Manchukuo.|日本扶植傀儡政权伪满洲国。|Manchukuo
+1936|February 26 Incident|二二六事件|Young army officers attempt a coup in Tokyo.|青年军官在东京发动政变。|February 26 incident
+1937|War with China|全面侵华战争|Japan launches full-scale war against China.|日本发动全面侵华战争。|Second Sino-Japanese War
+1940|Tripartite Pact|三国同盟|Japan allies with Germany and Italy.|日本与德国、意大利结盟。|Tripartite Pact
+1941|Attack on Pearl Harbor|偷袭珍珠港|Japan attacks the US fleet at Pearl Harbor.|日本偷袭美国珍珠港舰队。|Attack on Pearl Harbor
+1942|Battle of Midway|中途岛海战|The US Navy sinks four Japanese carriers.|美国海军击沉四艘日本航母。|Battle of Midway
+1945|Atomic bombings|广岛和长崎原子弹爆炸|The US drops atomic bombs on Hiroshima and Nagasaki.|美国在广岛和长崎投下原子弹。|Atomic bombings of Hiroshima and Nagasaki
+1945|Surrender of Japan|日本投降|Japan announces its surrender on 15 August.|日本于8月15日宣布投降。|Surrender of Japan
+1946|Tokyo Trials|东京审判|The International Military Tribunal for the Far East tries Japanese leaders.|远东国际军事法庭审判日本战犯。|International Military Tribunal for the Far East
+1947|Constitution of Japan|《日本国宪法》|The postwar constitution takes effect, renouncing war.|战后宪法生效，宣布放弃战争。|Constitution of Japan
+1951|Treaty of San Francisco|《旧金山和约》|Japan signs a peace treaty; the occupation ends in 1952.|日本签署和约，1952年占领结束。|Treaty of San Francisco
+1954|Godzilla|《哥斯拉》|The film Godzilla is released.|电影《哥斯拉》上映。|Godzilla (1954 film)
+1955|1955 System|五五年体制|The Liberal Democratic Party is formed and dominates politics for decades.|自由民主党成立，长期执政。|1955 System
+1956|Japan joins the UN|日本加入联合国|Japan becomes a member of the United Nations.|日本成为联合国会员国。|Japan and the United Nations
+1964|Tokyo Olympics and Shinkansen|东京奥运会与新干线|Tokyo hosts the Olympics; the Tōkaidō Shinkansen opens.|东京举办奥运会，东海道新干线开通。|1964 Summer Olympics
+1968|Second-largest economy|成为世界第二大经济体|Japan becomes the world's second-largest economy.|日本成为世界第二大经济体。|Japanese economic miracle
+1970|Expo '70|大阪世博会|Osaka hosts the World Exposition.|大阪举办世界博览会。|Expo '70
+1972|Okinawa returned|冲绳回归|The US returns Okinawa to Japan.|美国将冲绳归还日本。|Okinawa reversion agreement
+1972|China–Japan relations normalised|中日邦交正常化|Japan and the PRC establish diplomatic relations.|日本与中华人民共和国建交。|Japan–China Joint Communiqué
+1983|Famicom|任天堂红白机|Nintendo releases the Family Computer.|任天堂推出家用游戏机Family Computer。|Nintendo Entertainment System
+1989|Heisei period|平成时代|Emperor Akihito accedes; the asset bubble peaks.|明仁天皇即位，资产泡沫达到顶峰。|Heisei era
+1991|Bubble bursts|泡沫经济破裂|The collapse of asset prices begins the "Lost Decade".|资产价格崩溃，“失去的十年”开始。|Japanese asset price bubble
+1995|Great Hanshin earthquake|阪神大地震|An earthquake devastates Kobe, killing over 6,000.|地震重创神户，死亡六千余人。|Great Hanshin earthquake
+1995|Tokyo subway sarin attack|东京地铁沙林毒气事件|The Aum Shinrikyo cult releases sarin on the Tokyo subway.|奥姆真理教在东京地铁释放沙林毒气。|Tokyo subway sarin attack
+1997|Kyoto Protocol|《京都议定书》|The climate treaty is adopted in Kyoto.|气候条约在京都通过。|Kyoto Protocol
+2011|Tōhoku earthquake and tsunami|东日本大地震|A magnitude 9 earthquake and tsunami kill about 18,000 and cause the Fukushima nuclear disaster.|9级地震与海啸造成约1.8万人死亡，并引发福岛核事故。|2011 Tōhoku earthquake and tsunami
+2019|Reiwa period|令和时代|Emperor Naruhito accedes after Akihito's abdication.|明仁天皇退位，德仁天皇即位。|Reiwa era
+2021|Tokyo Olympics|东京奥运会|The postponed 2020 Summer Olympics are held without spectators.|推迟一年的2020年东京奥运会在无观众情况下举行。|2020 Summer Olympics
+2022|Assassination of Shinzo Abe|安倍晋三遇刺|Former prime minister Shinzo Abe is shot dead in Nara.|前首相安倍晋三在奈良遭枪击身亡。|Assassination of Shinzo Abe
+2025|Sanae Takaichi becomes prime minister|高市早苗就任首相|Sanae Takaichi becomes Japan's first female prime minister.|高市早苗成为日本首位女性首相。|Sanae Takaichi
+2025|Expo 2025 Osaka|2025年大阪世博会|Osaka hosts the World Expo.|大阪举办世界博览会。|Expo 2025

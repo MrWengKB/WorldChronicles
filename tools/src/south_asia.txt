@@ -1,0 +1,109 @@
+-10000|Bhimbetka rock shelters|比莫贝卡石窟|Rock shelters in central India are decorated with paintings over thousands of years.|印度中部的岩棚在数千年间绘有壁画。|Bhimbetka rock shelters
+-7000|Mehrgarh|梅赫尔格尔|One of the earliest farming sites in South Asia, in Balochistan.|南亚最早的农业遗址之一，位于俾路支。|Mehrgarh
+-3300|Early Harappan|早期哈拉帕文化|Early phase of the Indus Valley Civilisation.|印度河流域文明的早期阶段。|Indus Valley Civilisation
+-2600|Mature Harappan cities|哈拉帕城市文明|Mohenjo-daro and Harappa flourish with planned streets and drainage.|摩亨佐-达罗和哈拉帕繁荣，有规划的街道和排水系统。|Mohenjo-daro
+-2400|Dholavira|朵拉维拉|A Harappan city with sophisticated water management in Gujarat.|古吉拉特邦一座拥有精密水利系统的哈拉帕城市。|Dholavira
+-2400|Lothal|洛塔尔|A Harappan port town with a dockyard.|有船坞的哈拉帕港口城镇。|Lothal
+-1900|Decline of the Indus cities|印度河城市衰落|The Indus cities decline (c. 1900–1300 BCE).|印度河流域城市衰落。|Late Harappan
+-1500|Vedic period|吠陀时代|Indo-Aryan peoples compose the Rigveda.|印度-雅利安人创作《梨俱吠陀》。|Vedic period
+-1200|Rigveda|《梨俱吠陀》|The oldest Vedic hymns are composed (c. 1500–1200 BCE).|最古老的吠陀颂歌创作完成。|Rigveda
+-600|Mahajanapadas|十六大国|Sixteen great kingdoms dominate northern India.|十六大国主导北印度。|Mahajanapadas
+-563|Birth of the Buddha|佛陀诞生|Siddhartha Gautama is born in Lumbini (traditional date; c. 563 or 480 BCE).|悉达多·乔达摩生于蓝毗尼（传统年份）。|The Buddha
+-528|Buddha's enlightenment|佛陀成道|Gautama attains enlightenment at Bodh Gaya (traditional date).|乔达摩在菩提伽耶成道（传统年份）。|Mahabodhi Temple
+-527|Mahavira|大雄|The Jain teacher Mahavira dies (traditional date).|耆那教导师大雄去世（传统年份）。|Mahavira
+-500|Panini's grammar|波你尼语法|Pāṇini writes his Sanskrit grammar (c. 4th century BCE).|波你尼撰写梵语语法（约公元前4世纪）。|Pāṇini
+-483|First Buddhist council|第一次佛经结集|Buddhist monks gather at Rajagriha after the Buddha's death.|佛陀去世后僧侣在王舍城集会。|First Buddhist council
+-345|Nanda Empire|难陀王朝|The Nanda dynasty rules Magadha.|难陀王朝统治摩揭陀。|Nanda Empire
+-326|Alexander in India|亚历山大入侵印度|Alexander defeats Porus at the Battle of the Hydaspes.|亚历山大在希达斯皮斯河战役击败波鲁斯。|Battle of the Hydaspes
+-322|Maurya Empire|孔雀王朝|Chandragupta Maurya founds the Maurya Empire.|旃陀罗笈多建立孔雀王朝。|Maurya Empire
+-300|Arthashastra|《政事论》|Kautilya's treatise on statecraft (traditional attribution).|考底利耶的治国论著（传统说法）。|Arthashastra
+-261|Kalinga War|羯陵伽战争|Ashoka's bloody conquest of Kalinga leads him to embrace Buddhism.|阿育王血腥征服羯陵伽后皈依佛教。|Kalinga War
+-250|Edicts of Ashoka|阿育王石刻诏令|Ashoka inscribes edicts across his empire.|阿育王在全国刻立诏令。|Edicts of Ashoka
+-250|Buddhism reaches Sri Lanka|佛教传入斯里兰卡|Ashoka's son Mahinda brings Buddhism to Sri Lanka.|阿育王之子摩哂陀将佛教带到斯里兰卡。|Mahinda (Buddhist monk)
+-185|Shunga Empire|巽伽王朝|Pushyamitra Shunga overthrows the last Maurya king.|普士亚密多罗推翻孔雀王朝末代君主。|Shunga Empire
+-200|Sanchi Stupa|桑奇大塔|The Great Stupa at Sanchi is enlarged.|桑奇大塔扩建。|Sanchi
+-100|Ajanta Caves|阿旃陀石窟|The first Buddhist caves at Ajanta are carved.|阿旃陀第一批佛教石窟开凿。|Ajanta Caves
+-100|Bhagavad Gita|《薄伽梵歌》|The Bhagavad Gita, part of the Mahabharata, takes shape (date debated).|《摩诃婆罗多》中的《薄伽梵歌》成形（年代有争议）。|Bhagavad Gita
+-30|Satavahana dynasty|百乘王朝|The Satavahanas rule the Deccan.|百乘王朝统治德干高原。|Satavahana dynasty
+52|St. Thomas in India|圣多马来到印度|By tradition, Thomas the Apostle arrives in Kerala.|据传统，使徒多马抵达喀拉拉。|Thomas the Apostle
+78|Saka era|塞种纪元|The Saka era, used in India's national calendar, begins.|印度国历使用的塞种纪元开始。|Shaka era
+320|Gupta Empire|笈多王朝|Chandragupta I founds the Gupta Empire, India's classical age.|旃陀罗笈多一世建立笈多王朝，印度古典时代开始。|Gupta Empire
+400|Kalidasa|迦梨陀娑|The great Sanskrit poet and playwright flourishes.|伟大的梵语诗人和剧作家活跃。|Kālidāsa
+427|Nalanda|那烂陀寺|The great Buddhist university of Nalanda is founded.|伟大的佛教学府那烂陀寺建立。|Nalanda mahavihara
+499|Aryabhata|阿耶波多|Aryabhata writes the Aryabhatiya on mathematics and astronomy.|阿耶波多写成数学与天文学著作《阿耶波多历书》。|Aryabhata
+477|Sigiriya|狮子岩|King Kashyapa builds a fortress on the Sigiriya rock in Sri Lanka.|斯里兰卡国王迦叶波在狮子岩上修建要塞。|Sigiriya
+606|Harsha|戒日王|Harsha unites much of northern India.|戒日王统一北印度大部。|Harsha
+628|Brahmagupta|婆罗摩笈多|Brahmagupta writes rules for computing with zero.|婆罗摩笈多写下零的运算规则。|Brahmagupta
+712|Arab conquest of Sindh|阿拉伯征服信德|Muhammad ibn Qasim conquers Sindh.|穆罕默德·本·卡西姆征服信德。|Muhammad ibn Qasim
+750|Pala Empire|波罗王朝|The Buddhist Pala dynasty rules Bengal.|佛教波罗王朝统治孟加拉。|Pala Empire
+757|Kailasa Temple|凯拉萨神庙|The Rashtrakutas carve the Kailasa temple at Ellora from a single rock.|拉喜特拉库塔王朝在埃洛拉用整块岩石凿出凯拉萨神庙。|Kailasa temple, Ellora
+985|Chola Empire|朱罗王朝|Rajaraja I expands the Chola Empire.|罗茶罗乍一世扩张朱罗王朝。|Chola dynasty
+1010|Brihadeeswarar Temple|布里哈迪斯瓦拉神庙|Rajaraja I completes the great temple at Thanjavur.|罗茶罗乍一世在坦贾武尔建成大神庙。|Brihadisvara Temple, Thanjavur
+1025|Sack of Somnath|洗劫苏摩那他|Mahmud of Ghazni plunders the Somnath temple.|伽色尼的马哈茂德洗劫苏摩那他神庙。|Somnath temple
+1192|Second Battle of Tarain|第二次塔拉因战役|Muhammad of Ghor defeats Prithviraj Chauhan.|古尔的穆罕默德击败普里色毗罗阇·乔汉。|Second Battle of Tarain
+1193|Destruction of Nalanda|那烂陀寺被毁|Turkic invaders sack Nalanda (c. 1193–1200).|突厥入侵者洗劫那烂陀寺。|Bakhtiyar Khalji
+1206|Delhi Sultanate|德里苏丹国|Qutb ud-Din Aibak founds the Delhi Sultanate.|库特布丁·艾巴克建立德里苏丹国。|Delhi Sultanate
+1220|Qutb Minar|顾特卜塔|The Qutb Minar in Delhi is completed.|德里的顾特卜塔建成。|Qutb Minar
+1250|Konark Sun Temple|科纳克太阳神庙|The Sun Temple at Konark is built.|科纳克太阳神庙建成。|Konark Sun Temple
+1336|Vijayanagara Empire|毗奢耶那伽罗帝国|The Vijayanagara Empire is founded in southern India.|毗奢耶那伽罗帝国在南印度建立。|Vijayanagara Empire
+1398|Timur sacks Delhi|帖木儿洗劫德里|Timur's army sacks Delhi.|帖木儿军队洗劫德里。|Sack of Delhi (1398)
+1469|Guru Nanak|那纳克|Guru Nanak, founder of Sikhism, is born.|锡克教创始人那纳克出生。|Guru Nanak
+1498|Vasco da Gama reaches India|达·伽马抵达印度|Vasco da Gama lands at Calicut.|瓦斯科·达·伽马在卡利卡特登陆。|Vasco da Gama
+1510|Portuguese Goa|葡属果阿|Afonso de Albuquerque captures Goa.|阿方索·德·阿尔布克尔克攻占果阿。|Portuguese conquest of Goa
+1526|First Battle of Panipat|第一次帕尼帕特战役|Babur defeats the Delhi Sultanate and founds the Mughal Empire.|巴布尔击败德里苏丹国，建立莫卧儿帝国。|First Battle of Panipat
+1556|Akbar the Great|阿克巴大帝|Akbar becomes Mughal emperor after the Second Battle of Panipat.|第二次帕尼帕特战役后阿克巴成为莫卧儿皇帝。|Akbar
+1565|Battle of Talikota|塔利科塔战役|Deccan sultanates destroy Vijayanagara.|德干诸苏丹国摧毁毗奢耶那伽罗。|Battle of Talikota
+1600|East India Company|英国东印度公司|The English East India Company is chartered.|英国东印度公司获得特许状。|East India Company
+1604|Golden Temple and Adi Granth|金庙与《阿底格兰特》|The Adi Granth is installed at the Golden Temple in Amritsar.|《阿底格兰特》被安放在阿姆利则金庙。|Golden Temple
+1632|Taj Mahal|泰姬陵|Shah Jahan begins building the Taj Mahal.|沙贾汗开始建造泰姬陵。|Taj Mahal
+1674|Maratha Empire|马拉塔帝国|Shivaji is crowned Chhatrapati.|希瓦吉加冕为皇帝。|Maratha Empire
+1699|Khalsa|卡尔萨|Guru Gobind Singh founds the Khalsa.|戈宾德·辛格创立卡尔萨。|Khalsa
+1707|Death of Aurangzeb|奥朗则布去世|The Mughal Empire begins to decline.|莫卧儿帝国开始衰落。|Aurangzeb
+1739|Nader Shah sacks Delhi|纳迪尔沙洗劫德里|Nader Shah carries off the Peacock Throne.|纳迪尔沙掠走孔雀宝座。|Nader Shah's invasion of the Mughal Empire
+1757|Battle of Plassey|普拉西战役|Robert Clive's victory begins British rule in Bengal.|罗伯特·克莱武获胜，英国开始统治孟加拉。|Battle of Plassey
+1761|Third Battle of Panipat|第三次帕尼帕特战役|Afghan forces defeat the Marathas.|阿富汗军队击败马拉塔人。|Third Battle of Panipat
+1768|Unification of Nepal|尼泊尔统一|Prithvi Narayan Shah conquers the Kathmandu valley.|普里特维·纳拉扬·沙阿征服加德满都谷地。|Unification of Nepal
+1799|Fall of Tipu Sultan|蒂普苏丹之死|Tipu Sultan dies at Seringapatam.|蒂普苏丹在塞林伽巴丹战死。|Siege of Seringapatam (1799)
+1799|Sikh Empire|锡克帝国|Ranjit Singh takes Lahore.|兰吉特·辛格攻占拉合尔。|Sikh Empire
+1815|British Ceylon|英属锡兰|Britain conquers the Kandyan Kingdom.|英国征服康提王国。|Kandyan Convention
+1829|Abolition of sati|废除萨蒂|Bengal bans widow-burning.|孟加拉禁止寡妇殉夫。|Bengal Sati Regulation, 1829
+1853|First railway in India|印度第一条铁路|The first passenger train runs from Bombay to Thane.|第一列客运列车从孟买开往塔纳。|Rail transport in India
+1857|Indian Rebellion of 1857|1857年印度起义|A great uprising against Company rule.|反抗东印度公司统治的大起义。|Indian Rebellion of 1857
+1858|British Raj|英属印度|The British Crown takes direct control of India.|英国王室直接统治印度。|British Raj
+1877|Empress of India|印度女皇|Queen Victoria is proclaimed Empress of India.|维多利亚女王被宣布为印度女皇。|Delhi Durbar
+1885|Indian National Congress|印度国民大会党|The Congress party is founded.|国大党成立。|Indian National Congress
+1905|Partition of Bengal|孟加拉分治|Britain partitions Bengal; it is reversed in 1911.|英国分割孟加拉，1911年撤销。|Partition of Bengal (1905)
+1906|All-India Muslim League|全印穆斯林联盟|The Muslim League is founded.|穆斯林联盟成立。|All-India Muslim League
+1913|Tagore's Nobel Prize|泰戈尔获诺贝尔奖|Rabindranath Tagore wins the Nobel Prize in Literature.|罗宾德拉纳特·泰戈尔获诺贝尔文学奖。|Rabindranath Tagore
+1919|Jallianwala Bagh massacre|阿姆利则惨案|British troops kill hundreds in Amritsar.|英军在阿姆利则杀害数百人。|Jallianwala Bagh massacre
+1930|Salt March|食盐进军|Gandhi leads the Salt March against the salt tax.|甘地领导食盐进军反对盐税。|Salt March
+1942|Quit India Movement|退出印度运动|Congress demands an end to British rule.|国大党要求结束英国统治。|Quit India Movement
+1943|Bengal famine|孟加拉大饥荒|A famine kills about three million people.|饥荒造成约三百万人死亡。|Bengal famine of 1943
+1947|Partition of India|印巴分治|India and Pakistan become independent amid mass violence and migration.|印度和巴基斯坦在大规模暴力和迁徙中独立。|Partition of India
+1948|Assassination of Gandhi|甘地遇刺|Mahatma Gandhi is assassinated.|圣雄甘地遇刺身亡。|Assassination of Mahatma Gandhi
+1948|Sri Lankan independence|斯里兰卡独立|Ceylon gains independence.|锡兰获得独立。|Dominion of Ceylon
+1950|Constitution of India|印度宪法|India becomes a republic.|印度成为共和国。|Constitution of India
+1953|First ascent of Everest|首次登顶珠峰|Edmund Hillary and Tenzing Norgay reach the summit.|埃德蒙·希拉里和丹增·诺尔盖登顶。|1953 British Mount Everest expedition
+1962|Sino-Indian War|中印边境战争|China and India fight over their Himalayan border.|中印因喜马拉雅边界交战。|Sino-Indian War
+1965|Indo-Pakistani war of 1965|第二次印巴战争|India and Pakistan fight over Kashmir.|印巴因克什米尔交战。|Indo-Pakistani war of 1965
+1966|Indira Gandhi|英迪拉·甘地|Indira Gandhi becomes Prime Minister.|英迪拉·甘地成为总理。|Indira Gandhi
+1971|Bangladesh Liberation War|孟加拉国解放战争|Bangladesh wins independence from Pakistan.|孟加拉国脱离巴基斯坦独立。|Bangladesh Liberation War
+1974|Smiling Buddha|微笑的佛陀|India conducts its first nuclear test.|印度进行首次核试验。|Smiling Buddha
+1975|The Emergency|紧急状态|Indira Gandhi declares a state of emergency.|英迪拉·甘地宣布紧急状态。|The Emergency (India)
+1983|Sri Lankan Civil War|斯里兰卡内战|War between the government and the Tamil Tigers begins.|政府与泰米尔猛虎组织之间的战争爆发。|Sri Lankan Civil War
+1984|Bhopal disaster|博帕尔事件|A gas leak kills thousands in Bhopal.|毒气泄漏在博帕尔造成数千人死亡。|Bhopal disaster
+1984|Assassination of Indira Gandhi|英迪拉·甘地遇刺|Indira Gandhi is killed by her bodyguards.|英迪拉·甘地被保镖刺杀。|Assassination of Indira Gandhi
+1991|Indian economic liberalisation|印度经济自由化|India opens its economy.|印度开放经济。|Economic liberalisation in India
+1998|Pokhran-II|博克兰-II核试验|India, and then Pakistan, test nuclear weapons.|印度和巴基斯坦先后进行核试验。|Pokhran-II
+1999|Kargil War|卡吉尔战争|India and Pakistan fight in Kashmir.|印巴在克什米尔交战。|Kargil War
+2001|Nepalese royal massacre|尼泊尔王室惨案|Crown Prince Dipendra kills nine members of the royal family.|王储迪彭德拉杀害九名王室成员。|Nepalese royal massacre
+2008|Mumbai attacks|孟买恐怖袭击|Terrorists kill 166 people in Mumbai.|恐怖分子在孟买杀害166人。|2008 Mumbai attacks
+2008|Nepal becomes a republic|尼泊尔成为共和国|The Nepalese monarchy is abolished.|尼泊尔废除君主制。|Federal Democratic Republic of Nepal
+2009|End of Sri Lankan Civil War|斯里兰卡内战结束|The Tamil Tigers are defeated.|泰米尔猛虎组织被击败。|Sri Lankan Civil War
+2014|Mangalyaan|曼加里安号|India's Mars Orbiter Mission reaches Mars.|印度火星轨道探测器抵达火星。|Mars Orbiter Mission
+2015|Nepal earthquake|尼泊尔地震|An earthquake kills nearly 9,000 people.|地震造成近九千人死亡。|April 2015 Nepal earthquake
+2022|Sri Lankan protests|斯里兰卡危机|An economic crisis topples President Gotabaya Rajapaksa.|经济危机导致总统戈塔巴雅·拉贾帕克萨下台。|2022 Sri Lankan protests
+2023|Chandrayaan-3|月船3号|India lands near the Moon's south pole.|印度在月球南极附近着陆。|Chandrayaan-3
+2023|India most populous country|印度人口世界第一|India overtakes China as the world's most populous country.|印度超过中国成为世界人口最多的国家。|Demographics of India
+2024|Bangladesh quota reform protests|孟加拉国反配额抗议|Mass protests force Sheikh Hasina to resign and flee.|大规模抗议迫使谢赫·哈西娜辞职出逃。|July Revolution (Bangladesh)
+2025|India–Pakistan conflict|印巴冲突|India and Pakistan exchange strikes after the Pahalgam attack.|帕哈尔加姆袭击后印巴相互打击。|2025 India–Pakistan conflict

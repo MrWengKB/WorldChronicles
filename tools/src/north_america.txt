@@ -1,0 +1,137 @@
+-10000|Clovis culture|克洛维斯文化|Paleo-Indians hunt mammoths with distinctive fluted spear points (c. 11,000 BCE).|古印第安人用独特的凹槽矛头猎杀猛犸象（约前11000年）。|Clovis culture
+-9000|Folsom tradition|福尔瑟姆文化|Paleo-Indians hunt ancient bison on the Great Plains.|古印第安人在大平原上猎杀古野牛。|Folsom tradition
+-8000|Archaic period in North America|北美古代期|Peoples adapt to diverse environments after megafauna extinction.|巨型动物灭绝后，人们适应多样的环境。|Archaic period (North America)
+-3500|Watson Brake|沃森布雷克土墩|The oldest earthwork mound complex in North America is built in Louisiana.|路易斯安那建起北美最古老的土墩群。|Watson Brake
+-2500|Arctic Small Tool tradition|北极小工具传统|Paleo-Eskimo peoples spread across the Arctic.|古爱斯基摩人遍布北极地区。|Arctic small tool tradition
+-1700|Poverty Point|波弗蒂角|Large earthworks are built in Louisiana (c. 1700–1100 BCE).|路易斯安那建起大型土方工程。|Poverty Point
+-1000|Woodland period|林地时期|Pottery and early agriculture spread in eastern North America.|陶器和早期农业在北美东部传播。|Woodland period
+-800|Adena culture|阿迪纳文化|Mound-building culture in the Ohio Valley.|俄亥俄河谷的筑丘文化。|Adena culture
+-500|Dorset culture|多塞特文化|Paleo-Eskimo culture of the eastern Arctic.|北极东部的古爱斯基摩文化。|Dorset culture
+-100|Hopewell tradition|霍普韦尔文化|Hopewell peoples build earthworks and trade over vast distances.|霍普韦尔人修建土方工程并进行远距离贸易。|Hopewell tradition
+-300|Great Serpent Mound|大蛇丘|A huge serpent-shaped effigy mound is built in Ohio (date debated).|俄亥俄州建起巨大的蛇形土丘（年代有争议）。|Serpent Mound
+200|Ancestral Puebloans|古普韦布洛人|Basketmaker culture develops in the Four Corners region.|编篮者文化在四角地区发展。|Ancestral Puebloans
+500|Bow and arrow spread|弓箭传播|The bow and arrow spreads widely in North America.|弓箭在北美广泛传播。|Bow and arrow
+600|Hohokam|霍霍坎文化|The Hohokam build extensive irrigation canals in Arizona.|霍霍坎人在亚利桑那修建大规模灌渠。|Hohokam
+800|Mississippian culture|密西西比文化|Maize-farming chiefdoms build platform mounds.|种植玉米的酋邦修建平台土丘。|Mississippian culture
+850|Chaco Canyon|查科峡谷|Ancestral Puebloans build great houses at Chaco Canyon.|古普韦布洛人在查科峡谷修建大屋。|Chaco Culture National Historical Park
+1000|Thule people|图勒人|Ancestors of the Inuit spread east across the Arctic from Alaska.|因纽特人的祖先从阿拉斯加向东扩散至北极。|Thule people
+1000|L'Anse aux Meadows|兰塞奥兹牧草地|Norse explorers led by Leif Erikson settle briefly in Newfoundland.|莱夫·埃里克松率领的诺斯探险者短暂定居纽芬兰。|L'Anse aux Meadows
+1050|Cahokia|卡霍基亚|Cahokia becomes the largest city north of Mexico.|卡霍基亚成为墨西哥以北最大的城市。|Cahokia
+1190|Mesa Verde cliff dwellings|梅萨维德悬崖宫殿|Ancestral Puebloans build cliff dwellings at Mesa Verde.|古普韦布洛人在梅萨维德修建悬崖住所。|Mesa Verde National Park
+1276|Great Drought|大干旱|A long drought contributes to the abandonment of Four Corners sites.|长期干旱导致四角地区遗址被废弃。|Ancestral Puebloans
+1450|Haudenosaunee Confederacy|易洛魁联盟|Five nations form the Iroquois Confederacy (date debated).|五个民族组成易洛魁联盟（年代有争议）。|Iroquois
+1497|John Cabot|约翰·卡伯特|Cabot reaches Newfoundland for England.|卡伯特代表英格兰抵达纽芬兰。|John Cabot
+1513|Ponce de León in Florida|庞塞·德莱昂抵达佛罗里达|The Spanish reach Florida.|西班牙人抵达佛罗里达。|Juan Ponce de León
+1534|Jacques Cartier|雅克·卡蒂埃|Cartier explores the Gulf of St. Lawrence for France.|卡蒂埃代表法国探索圣劳伦斯湾。|Jacques Cartier
+1540|Coronado expedition|科罗纳多远征|Spanish explorers reach the American Southwest and the Grand Canyon.|西班牙探险者抵达美国西南部和大峡谷。|Francisco Vázquez de Coronado
+1565|St. Augustine|圣奥古斯丁|The Spanish found the oldest continuously inhabited European city in the US.|西班牙人建立美国境内持续有人居住的最古老欧洲城市。|St. Augustine, Florida
+1585|Roanoke Colony|罗阿诺克殖民地|England's first colony attempt later vanishes.|英格兰首次殖民尝试，后来神秘消失。|Roanoke Colony
+1607|Jamestown|詹姆斯敦|The first permanent English settlement in America.|英国在美洲的第一个永久定居点。|Jamestown, Virginia
+1608|Quebec City founded|魁北克城建立|Samuel de Champlain founds Quebec.|萨缪尔·德·尚普兰建立魁北克。|Quebec City
+1619|First enslaved Africans in Virginia|首批非洲奴隶抵达弗吉尼亚|Enslaved Africans are brought to Virginia.|被奴役的非洲人被运到弗吉尼亚。|1619 in the Colony of Virginia
+1620|Mayflower|五月花号|Pilgrims found Plymouth Colony after signing the Mayflower Compact.|清教徒签署《五月花号公约》后建立普利茅斯殖民地。|Mayflower
+1626|New Amsterdam|新阿姆斯特丹|The Dutch buy Manhattan; the town later becomes New York.|荷兰人购买曼哈顿，此地后来成为纽约。|New Amsterdam
+1636|Harvard College|哈佛学院|The oldest institution of higher learning in the US is founded.|美国最古老的高等学府创立。|Harvard University
+1664|English take New Amsterdam|英国夺取新阿姆斯特丹|New Amsterdam becomes New York.|新阿姆斯特丹更名为纽约。|New Netherland
+1670|Hudson's Bay Company|哈德逊湾公司|The fur-trading company is chartered.|皮毛贸易公司获得特许状。|Hudson's Bay Company
+1675|King Philip's War|菲利普王战争|A devastating war between New England colonists and Native peoples.|新英格兰殖民者与原住民之间的毁灭性战争。|King Philip's War
+1680|Pueblo Revolt|普韦布洛起义|Pueblo peoples expel the Spanish from New Mexico.|普韦布洛人将西班牙人逐出新墨西哥。|Pueblo Revolt
+1682|La Salle claims Louisiana|拉萨勒宣称占有路易斯安那|La Salle claims the Mississippi basin for France.|拉萨勒宣布密西西比河流域归法国所有。|René-Robert Cavelier, Sieur de La Salle
+1692|Salem witch trials|塞勒姆审巫案|Twenty people are executed for witchcraft in Massachusetts.|马萨诸塞州有二十人以巫术罪被处决。|Salem witch trials
+1754|French and Indian War|法国-印第安战争|Britain and France fight for North America.|英法争夺北美。|French and Indian War
+1759|Battle of the Plains of Abraham|亚伯拉罕平原战役|Britain captures Quebec.|英国攻占魁北克。|Battle of the Plains of Abraham
+1763|Treaty of Paris (1763)|1763年巴黎条约|France cedes Canada to Britain.|法国将加拿大割让给英国。|Treaty of Paris (1763)
+1765|Stamp Act|印花税法|British taxation provokes colonial protest.|英国征税引发殖民地抗议。|Stamp Act 1765
+1770|Boston Massacre|波士顿惨案|British soldiers kill five colonists.|英国士兵杀死五名殖民者。|Boston Massacre
+1773|Boston Tea Party|波士顿倾茶事件|Colonists dump British tea into Boston Harbor.|殖民者将英国茶叶倒入波士顿港。|Boston Tea Party
+1775|American Revolutionary War|美国独立战争|Fighting begins at Lexington and Concord.|列克星敦和康科德的战斗打响。|American Revolutionary War
+1776|Declaration of Independence|《独立宣言》|The thirteen colonies declare independence.|十三个殖民地宣布独立。|United States Declaration of Independence
+1777|Battles of Saratoga|萨拉托加战役|An American victory brings France into the war.|美军获胜，促使法国参战。|Battles of Saratoga
+1781|Siege of Yorktown|约克镇战役|The British army surrenders at Yorktown.|英军在约克镇投降。|Siege of Yorktown
+1783|Treaty of Paris (1783)|1783年巴黎条约|Britain recognises American independence.|英国承认美国独立。|Treaty of Paris (1783)
+1787|US Constitution|美国宪法|The Constitutional Convention drafts the Constitution.|制宪会议起草宪法。|Constitution of the United States
+1789|George Washington|乔治·华盛顿就任总统|Washington becomes the first US president.|华盛顿成为美国第一任总统。|Presidency of George Washington
+1791|Bill of Rights|权利法案|The first ten amendments are ratified.|宪法前十条修正案获批准。|United States Bill of Rights
+1793|Cotton gin|轧棉机|Eli Whitney invents the cotton gin.|伊莱·惠特尼发明轧棉机。|Cotton gin
+1803|Louisiana Purchase|路易斯安那购地|The US buys Louisiana from France.|美国从法国购买路易斯安那。|Louisiana Purchase
+1804|Lewis and Clark Expedition|刘易斯与克拉克远征|Explorers cross the continent to the Pacific.|探险队横穿大陆抵达太平洋。|Lewis and Clark Expedition
+1812|War of 1812|1812年战争|The US and Britain go to war; Washington is burned in 1814.|美英开战，1814年华盛顿被焚。|War of 1812
+1820|Missouri Compromise|密苏里妥协|Congress balances slave and free states.|国会平衡蓄奴州与自由州。|Missouri Compromise
+1823|Monroe Doctrine|门罗主义|The US warns Europe against new colonisation in the Americas.|美国警告欧洲不得在美洲进行新的殖民。|Monroe Doctrine
+1830|Indian Removal Act|印第安人迁移法|Native nations are forced west; the Trail of Tears follows.|原住民被迫西迁，随后发生“血泪之路”。|Indian Removal Act
+1836|Battle of the Alamo|阿拉莫之战|Texas fights for independence from Mexico.|得克萨斯为脱离墨西哥独立而战。|Battle of the Alamo
+1837|Rebellions of 1837|1837年加拿大起义|Uprisings in Upper and Lower Canada.|上加拿大和下加拿大发生起义。|Rebellions of 1837–1838
+1838|Trail of Tears|血泪之路|The Cherokee are forcibly removed west.|切罗基人被强制西迁。|Trail of Tears
+1844|Electric telegraph|电报|Samuel Morse sends the first long-distance telegraph message.|塞缪尔·莫尔斯发出第一封长途电报。|Samuel Morse
+1846|Mexican–American War|美墨战争|The US takes much of northern Mexico.|美国夺取墨西哥北部大片领土。|Mexican–American War
+1848|California Gold Rush|加州淘金热|Gold is discovered at Sutter's Mill.|在萨特磨坊发现黄金。|California gold rush
+1848|Seneca Falls Convention|塞尼卡福尔斯会议|The first women's rights convention is held.|第一次妇女权利大会召开。|Seneca Falls Convention
+1852|Uncle Tom's Cabin|《汤姆叔叔的小屋》|Harriet Beecher Stowe's anti-slavery novel is published.|斯托夫人的反奴隶制小说出版。|Uncle Tom's Cabin
+1857|Dred Scott v. Sandford|德雷德·斯科特案|The Supreme Court rules that Black people cannot be citizens.|最高法院裁定黑人不能成为公民。|Dred Scott v. Sandford
+1860|Abraham Lincoln elected|林肯当选总统|Lincoln's election leads Southern states to secede.|林肯当选导致南方各州脱离联邦。|1860 United States presidential election
+1861|American Civil War|美国内战|War between the Union and the Confederacy begins.|联邦与邦联之间的战争爆发。|American Civil War
+1863|Emancipation Proclamation|《解放黑人奴隶宣言》|Lincoln declares slaves in rebel states free.|林肯宣布叛乱州的奴隶获得自由。|Emancipation Proclamation
+1863|Battle of Gettysburg|葛底斯堡战役|The turning point of the Civil War; Lincoln gives the Gettysburg Address.|内战的转折点，林肯发表葛底斯堡演说。|Battle of Gettysburg
+1865|Assassination of Abraham Lincoln|林肯遇刺|Lincoln is shot days after the Confederacy surrenders.|邦联投降数日后林肯遇刺。|Assassination of Abraham Lincoln
+1865|Thirteenth Amendment|第十三条修正案|Slavery is abolished in the United States.|美国废除奴隶制。|Thirteenth Amendment to the United States Constitution
+1867|Canadian Confederation|加拿大联邦成立|The Dominion of Canada is created.|加拿大自治领成立。|Canadian Confederation
+1867|Alaska Purchase|阿拉斯加购地|The US buys Alaska from Russia.|美国从俄国购买阿拉斯加。|Alaska Purchase
+1869|Transcontinental railroad|第一条横贯大陆铁路|The first US transcontinental railroad is completed.|美国第一条横贯大陆铁路完工。|First transcontinental railroad
+1876|Telephone|电话|Alexander Graham Bell patents the telephone.|亚历山大·格拉汉姆·贝尔获得电话专利。|Invention of the telephone
+1876|Battle of the Little Bighorn|小大角战役|Lakota and Cheyenne warriors defeat Custer.|拉科塔和夏延战士击败卡斯特。|Battle of the Little Bighorn
+1879|Edison's light bulb|爱迪生电灯|Thomas Edison demonstrates a practical incandescent light bulb.|托马斯·爱迪生展示实用白炽灯泡。|Incandescent light bulb
+1885|Canadian Pacific Railway|加拿大太平洋铁路|Canada's transcontinental railway is completed.|加拿大横贯大陆铁路完工。|Canadian Pacific Railway
+1886|Statue of Liberty|自由女神像|The Statue of Liberty is dedicated in New York.|纽约自由女神像落成。|Statue of Liberty
+1890|Wounded Knee Massacre|伤膝河大屠杀|US troops kill some 250 Lakota.|美军杀害约250名拉科塔人。|Wounded Knee Massacre
+1892|Ellis Island|埃利斯岛|The immigration station opens in New York Harbor.|纽约港移民站开放。|Ellis Island
+1896|Klondike Gold Rush|克朗代克淘金热|Gold is found in the Yukon.|在育空发现黄金。|Klondike Gold Rush
+1898|Spanish–American War|美西战争|The US takes Puerto Rico, Guam and the Philippines.|美国夺取波多黎各、关岛和菲律宾。|Spanish–American War
+1903|Wright brothers' first flight|莱特兄弟首次飞行|The first powered aeroplane flight at Kitty Hawk.|在基蒂霍克完成首次动力飞行。|Wright Flyer
+1906|San Francisco earthquake|旧金山大地震|An earthquake and fire destroy much of San Francisco.|地震和火灾摧毁旧金山大部。|1906 San Francisco earthquake
+1908|Ford Model T|福特T型车|Henry Ford introduces the Model T; assembly lines follow in 1913.|亨利·福特推出T型车，1913年引入流水线。|Ford Model T
+1917|US enters World War I|美国参加一战|The United States declares war on Germany.|美国对德宣战。|American entry into World War I
+1920|Women's suffrage|女性选举权|The Nineteenth Amendment gives women the vote.|第十九条修正案赋予女性选举权。|Nineteenth Amendment to the United States Constitution
+1920|Prohibition|禁酒令|Alcohol is banned in the US until 1933.|美国禁酒直至1933年。|Prohibition in the United States
+1927|Lindbergh's transatlantic flight|林德伯格飞越大西洋|Charles Lindbergh flies solo nonstop from New York to Paris.|查尔斯·林德伯格从纽约单人不着陆飞抵巴黎。|Spirit of St. Louis
+1929|Wall Street Crash|华尔街股灾|The stock market crash begins the Great Depression.|股市崩盘，大萧条开始。|Wall Street crash of 1929
+1931|Empire State Building|帝国大厦|The world's tallest building opens in New York.|当时世界最高的建筑在纽约落成。|Empire State Building
+1933|New Deal|罗斯福新政|Franklin D. Roosevelt launches the New Deal.|富兰克林·罗斯福推行新政。|New Deal
+1941|Pearl Harbor|珍珠港事件|Japan attacks Pearl Harbor; the US enters World War II.|日本偷袭珍珠港，美国参加第二次世界大战。|Attack on Pearl Harbor
+1942|Manhattan Project|曼哈顿计划|The US begins building the atomic bomb.|美国开始研制原子弹。|Manhattan Project
+1945|Trinity test|三位一体核试验|The first nuclear explosion in New Mexico.|新墨西哥州进行第一次核爆炸。|Trinity (nuclear test)
+1945|United Nations|联合国成立|The UN Charter is signed in San Francisco.|《联合国宪章》在旧金山签署。|Charter of the United Nations
+1946|ENIAC|ENIAC计算机|One of the first general-purpose electronic computers is unveiled.|最早的通用电子计算机之一亮相。|ENIAC
+1947|Marshall Plan|马歇尔计划|The US funds European recovery.|美国资助欧洲复兴。|Marshall Plan
+1947|Transistor|晶体管|The transistor is invented at Bell Labs.|贝尔实验室发明晶体管。|Transistor
+1954|Brown v. Board of Education|布朗诉教育局案|The Supreme Court ends school segregation.|最高法院裁定学校种族隔离违宪。|Brown v. Board of Education
+1955|Montgomery bus boycott|蒙哥马利公车抵制运动|Rosa Parks's arrest sparks a boycott.|罗莎·帕克斯被捕引发抵制运动。|Montgomery bus boycott
+1958|NASA|美国国家航空航天局|NASA is established.|美国国家航空航天局成立。|NASA
+1962|Cuban Missile Crisis|古巴导弹危机|The US and USSR come to the brink of nuclear war.|美苏濒临核战争边缘。|Cuban Missile Crisis
+1963|I Have a Dream|《我有一个梦想》|Martin Luther King Jr. speaks at the March on Washington.|马丁·路德·金在向华盛顿进军集会上演讲。|I Have a Dream
+1963|Assassination of John F. Kennedy|肯尼迪遇刺|President Kennedy is killed in Dallas.|肯尼迪总统在达拉斯遇刺身亡。|Assassination of John F. Kennedy
+1964|Civil Rights Act|民权法案|Discrimination by race, colour, religion, sex or national origin is outlawed.|禁止基于种族、肤色、宗教、性别或国籍的歧视。|Civil Rights Act of 1964
+1965|Vietnam War escalation|越战升级|US combat troops are sent to Vietnam.|美国向越南派遣作战部队。|Vietnam War
+1968|Assassination of Martin Luther King Jr.|马丁·路德·金遇刺|King is killed in Memphis.|马丁·路德·金在孟菲斯遇刺。|Assassination of Martin Luther King Jr.
+1969|Apollo 11|阿波罗11号|Neil Armstrong and Buzz Aldrin walk on the Moon.|尼尔·阿姆斯特朗和巴兹·奥尔德林登上月球。|Apollo 11
+1969|ARPANET|阿帕网|The precursor of the Internet sends its first message.|互联网的前身发出第一条信息。|ARPANET
+1974|Watergate scandal|水门事件|President Nixon resigns.|尼克松总统辞职。|Watergate scandal
+1976|Apple Inc.|苹果公司|Steve Jobs and Steve Wozniak found Apple.|史蒂夫·乔布斯和史蒂夫·沃兹尼亚克创立苹果公司。|Apple Inc.
+1980|Mount St. Helens eruption|圣海伦斯火山爆发|A major volcanic eruption in Washington State.|华盛顿州发生大规模火山喷发。|1980 eruption of Mount St. Helens
+1981|First Space Shuttle|第一架航天飞机|Columbia makes the first Space Shuttle flight.|哥伦比亚号完成航天飞机首飞。|STS-1
+1982|Canadian Charter of Rights|加拿大权利与自由宪章|Canada patriates its constitution.|加拿大将宪法收归本国。|Constitution Act, 1982
+1986|Challenger disaster|挑战者号灾难|The Space Shuttle Challenger breaks up after launch.|挑战者号航天飞机发射后解体。|Space Shuttle Challenger disaster
+1994|NAFTA|北美自由贸易协定|The US, Canada and Mexico form a free-trade area.|美国、加拿大和墨西哥建立自由贸易区。|North American Free Trade Agreement
+1998|Google founded|谷歌成立|Larry Page and Sergey Brin found Google.|拉里·佩奇和谢尔盖·布林创立谷歌。|Google
+1999|Nunavut|努纳武特|Canada creates the Inuit territory of Nunavut.|加拿大设立因纽特人的努纳武特地区。|Nunavut
+2001|September 11 attacks|九一一事件|Al-Qaeda terrorists kill nearly 3,000 people.|基地组织恐怖分子造成近三千人死亡。|September 11 attacks
+2005|Hurricane Katrina|卡特里娜飓风|A hurricane floods New Orleans.|飓风淹没新奥尔良。|Hurricane Katrina
+2007|iPhone|iPhone发布|Apple releases the iPhone.|苹果发布iPhone。|IPhone (1st generation)
+2008|Financial crisis of 2008|2008年金融危机|The collapse of Lehman Brothers triggers a global financial crisis.|雷曼兄弟倒闭引发全球金融危机。|2008 financial crisis
+2008|Barack Obama elected|奥巴马当选总统|Obama becomes the first African-American president.|奥巴马成为第一位非裔美国总统。|2008 United States presidential election
+2015|Same-sex marriage legalised|同性婚姻合法化|Obergefell v. Hodges legalises same-sex marriage nationwide.|奥贝格费尔诉霍奇斯案使同性婚姻在全美合法化。|Obergefell v. Hodges
+2020|George Floyd protests|乔治·弗洛伊德抗议|The murder of George Floyd sparks nationwide protests.|乔治·弗洛伊德遇害引发全国性抗议。|George Floyd protests
+2021|January 6 Capitol attack|国会山骚乱|Supporters of Donald Trump storm the US Capitol.|唐纳德·特朗普的支持者冲击美国国会大厦。|January 6 United States Capitol attack
+2022|Overturning of Roe v. Wade|推翻罗诉韦德案|The Supreme Court ends the constitutional right to abortion.|最高法院终止堕胎的宪法权利。|Dobbs v. Jackson Women's Health Organization
+2022|ChatGPT|ChatGPT发布|OpenAI releases ChatGPT, sparking an AI boom.|OpenAI发布ChatGPT，引发人工智能热潮。|ChatGPT
+2024|Donald Trump re-elected|特朗普再次当选|Trump wins a second, non-consecutive term.|特朗普赢得第二个非连续任期。|2024 United States presidential election
+2025|Los Angeles wildfires|洛杉矶山火|Wildfires destroy thousands of homes in Los Angeles.|山火摧毁洛杉矶数千栋房屋。|January 2025 Southern California wildfires

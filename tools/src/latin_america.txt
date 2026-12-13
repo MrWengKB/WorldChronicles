@@ -1,0 +1,118 @@
+-10000|Monte Verde|蒙特维德|One of the oldest human settlements in the Americas, in southern Chile (c. 14,500 years ago).|美洲最古老的人类定居点之一，位于智利南部（约1.45万年前）。|Monte Verde
+-9500|Cueva de las Manos|手洞|Hunter-gatherers in Patagonia begin painting stencilled hands.|巴塔哥尼亚的狩猎采集者开始绘制手印岩画。|Cueva de las Manos
+-7000|Domestication of maize|玉米驯化|Maize is domesticated from teosinte in southern Mexico (c. 7000 BCE).|墨西哥南部从大刍草驯化出玉米。|Maize
+-5000|Chinchorro mummies|新克罗人木乃伊|The Chinchorro of Chile make the world's oldest artificial mummies.|智利的新克罗人制作了世界上最古老的人工木乃伊。|Chinchorro mummies
+-3500|Valdivia culture|巴尔迪维亚文化|One of the earliest pottery-making cultures in the Americas, in Ecuador.|厄瓜多尔的美洲最早制陶文化之一。|Valdivia culture
+-3000|Norte Chico civilisation|小北文明|The oldest known civilisation in the Americas builds cities in coastal Peru.|美洲已知最古老的文明在秘鲁沿海建城。|Norte Chico civilization
+-2600|Caral|卡拉尔|The monumental city of Caral flourishes in Peru.|秘鲁的卡拉尔古城繁荣。|Caral
+-1500|Olmec civilisation|奥尔梅克文明|The Olmec, Mesoamerica's first major civilisation, rise on the Gulf Coast.|中美洲第一个重要文明奥尔梅克在墨西哥湾沿岸兴起。|Olmecs
+-1200|San Lorenzo Tenochtitlán|圣洛伦索|The Olmec centre with colossal stone heads flourishes.|有巨石头像的奥尔梅克中心繁荣。|San Lorenzo Tenochtitlán
+-900|Chavín culture|查文文化|The Chavín culture spreads across the Andes.|查文文化在安第斯山脉传播。|Chavín culture
+-500|Monte Albán|阿尔班山|The Zapotecs found their capital Monte Albán.|萨巴特克人建立首都阿尔班山。|Monte Albán
+-400|El Mirador|埃尔米拉多尔|A huge Preclassic Maya city flourishes in Guatemala.|危地马拉的巨大前古典期玛雅城市繁荣。|El Mirador
+-200|Nazca Lines|纳斯卡线|The Nazca begin making giant geoglyphs in the Peruvian desert.|纳斯卡人开始在秘鲁沙漠绘制巨型地画。|Nazca Lines
+-100|Teotihuacan|特奥蒂瓦坎|Teotihuacan grows into one of the largest cities in the world.|特奥蒂瓦坎发展为世界最大的城市之一。|Teotihuacan
+100|Moche culture|莫切文化|The Moche build adobe pyramids on Peru's north coast.|莫切人在秘鲁北部海岸建造土坯金字塔。|Moche culture
+200|Pyramid of the Sun|太阳金字塔|The Pyramid of the Sun at Teotihuacan is completed.|特奥蒂瓦坎的太阳金字塔建成。|Pyramid of the Sun
+250|Classic Maya|古典期玛雅|The Classic Maya period begins, with cities like Tikal and Calakmul.|古典期玛雅开始，蒂卡尔和卡拉克穆尔等城市兴起。|Maya civilization
+378|Teotihuacan intervenes at Tikal|特奥蒂瓦坎介入蒂卡尔|A Teotihuacan-backed dynasty takes power in Tikal.|特奥蒂瓦坎支持的王朝在蒂卡尔掌权。|Siyaj K'ak'
+500|Tiwanaku|蒂瓦纳库|Tiwanaku near Lake Titicaca dominates the southern Andes.|的的喀喀湖畔的蒂瓦纳库称霸安第斯南部。|Tiwanaku
+600|Wari Empire|瓦里帝国|The Wari build an empire in the Peruvian highlands.|瓦里人在秘鲁高原建立帝国。|Wari culture
+615|Pakal the Great|巴加尔大帝|K'inich Janaab' Pakal begins his long reign at Palenque.|基尼奇·哈纳布·巴加尔开始在帕伦克长期统治。|K'inich Janaab' Pakal
+695|Tikal defeats Calakmul|蒂卡尔击败卡拉克穆尔|Tikal defeats its great rival Calakmul.|蒂卡尔击败宿敌卡拉克穆尔。|Jasaw Chan K'awiil I
+800|Classic Maya collapse|玛雅古典期崩溃|Many southern lowland Maya cities are abandoned (c. 800–950).|南部低地许多玛雅城市被废弃（约800–950年）。|Classic Maya collapse
+900|Chichen Itza|奇琴伊察|Chichen Itza becomes the leading Maya city in Yucatán.|奇琴伊察成为尤卡坦半岛首要的玛雅城市。|Chichen Itza
+900|Chimú culture|奇穆文化|The Chimú build their capital Chan Chan on Peru's coast.|奇穆人在秘鲁海岸修建首都昌昌。|Chimor
+950|Toltec empire|托尔特克|The Toltecs dominate central Mexico from Tula.|托尔特克人以图拉为中心统治墨西哥中部。|Toltec
+1000|Taíno chiefdoms|泰诺人|The Taíno flourish in the Greater Antilles.|泰诺人在大安的列斯群岛繁荣。|Taíno
+1200|Kingdom of Cusco|库斯科王国|The Inca establish a small kingdom at Cusco.|印加人在库斯科建立小王国。|Kingdom of Cusco
+1325|Tenochtitlan founded|特诺奇蒂特兰建城|The Mexica found Tenochtitlan on Lake Texcoco.|墨西加人在特斯科科湖上建立特诺奇蒂特兰。|Tenochtitlan
+1428|Aztec Triple Alliance|阿兹特克三国同盟|Tenochtitlan, Texcoco and Tlacopan form the Aztec Empire.|特诺奇蒂特兰、特斯科科和特拉科潘组成阿兹特克帝国。|Aztec Triple Alliance
+1438|Inca Empire|印加帝国|Pachacuti begins building the Inca Empire.|帕查库特克开始建立印加帝国。|Inca Empire
+1450|Machu Picchu|马丘比丘|The Inca build Machu Picchu (c. 1450).|印加人修建马丘比丘（约1450年）。|Machu Picchu
+1492|Columbus reaches the Americas|哥伦布抵达美洲|Christopher Columbus lands in the Bahamas.|克里斯托弗·哥伦布在巴哈马登陆。|Voyages of Christopher Columbus
+1494|Treaty of Tordesillas|托尔德西里亚斯条约|Spain and Portugal divide the newly found lands.|西班牙和葡萄牙瓜分新发现的土地。|Treaty of Tordesillas
+1500|Cabral reaches Brazil|卡布拉尔抵达巴西|Pedro Álvares Cabral claims Brazil for Portugal.|佩德罗·阿尔瓦雷斯·卡布拉尔宣布巴西归葡萄牙。|Pedro Álvares Cabral
+1502|Moctezuma II|蒙特祖马二世|Moctezuma II becomes ruler of the Aztecs.|蒙特祖马二世成为阿兹特克统治者。|Moctezuma II
+1513|Balboa sees the Pacific|巴尔沃亚发现太平洋|Vasco Núñez de Balboa crosses Panama to the Pacific.|巴斯克·努涅斯·德·巴尔沃亚穿越巴拿马到达太平洋。|Vasco Núñez de Balboa
+1519|Spanish conquest of the Aztec Empire|西班牙征服阿兹特克|Hernán Cortés lands in Mexico; Tenochtitlan falls in 1521.|埃尔南·科尔特斯登陆墨西哥，1521年特诺奇蒂特兰陷落。|Spanish conquest of the Aztec Empire
+1520|Magellan's strait|麦哲伦海峡|Magellan's fleet passes from the Atlantic to the Pacific.|麦哲伦船队从大西洋驶入太平洋。|Strait of Magellan
+1521|Fall of Tenochtitlan|特诺奇蒂特兰陷落|Cortés and his allies capture the Aztec capital.|科尔特斯及其盟友攻陷阿兹特克首都。|Fall of Tenochtitlan
+1531|Our Lady of Guadalupe|瓜达卢佩圣母|The Marian apparition central to Mexican Catholicism, by tradition.|据传统，这是墨西哥天主教的核心圣母显现。|Our Lady of Guadalupe
+1532|Spanish conquest of the Inca Empire|西班牙征服印加帝国|Francisco Pizarro captures Atahualpa at Cajamarca.|弗朗西斯科·皮萨罗在卡哈马卡俘虏阿塔瓦尔帕。|Spanish conquest of the Inca Empire
+1535|New Spain|新西班牙|The Viceroyalty of New Spain is established.|新西班牙总督辖区设立。|New Spain
+1535|Lima founded|利马建城|Pizarro founds Lima.|皮萨罗建立利马。|Lima
+1545|Potosí silver|波托西银矿|Silver is discovered at Potosí in Bolivia.|在玻利维亚波托西发现银矿。|Potosí
+1552|Las Casas' Short Account|拉斯·卡萨斯的控诉|Bartolomé de las Casas denounces Spanish atrocities.|巴托洛梅·德拉斯·卡萨斯谴责西班牙暴行。|A Short Account of the Destruction of the Indies
+1565|Manila galleons|马尼拉大帆船|Trans-Pacific trade between Acapulco and Manila begins.|阿卡普尔科与马尼拉之间的跨太平洋贸易开始。|Manila galleon
+1572|Túpac Amaru|图帕克·阿马鲁|The last Inca ruler is executed.|最后一位印加统治者被处决。|Túpac Amaru
+1630|Dutch Brazil|荷属巴西|The Dutch seize northeastern Brazil.|荷兰占领巴西东北部。|Dutch Brazil
+1655|English take Jamaica|英国占领牙买加|England captures Jamaica from Spain.|英格兰从西班牙手中夺取牙买加。|Invasion of Jamaica
+1695|Quilombo dos Palmares|帕尔马雷斯|Zumbi, leader of the escaped-slave community, is killed.|逃亡奴隶社区领袖尊比被杀。|Quilombo dos Palmares
+1697|Saint-Domingue|圣多明各|Spain cedes western Hispaniola to France.|西班牙将伊斯帕尼奥拉岛西部割让给法国。|Saint-Domingue
+1780|Rebellion of Túpac Amaru II|图帕克·阿马鲁二世起义|A major indigenous uprising in Peru.|秘鲁爆发大规模原住民起义。|Rebellion of Túpac Amaru II
+1791|Haitian Revolution|海地革命|Enslaved Africans rise in Saint-Domingue.|圣多明各的非洲奴隶起义。|Haitian Revolution
+1804|Independence of Haiti|海地独立|Haiti becomes the first Black republic.|海地成为第一个黑人共和国。|Haiti
+1808|Portuguese court in Brazil|葡萄牙王室迁往巴西|The Portuguese royal family flees to Rio de Janeiro.|葡萄牙王室逃往里约热内卢。|Transfer of the Portuguese court to Brazil
+1810|Cry of Dolores|多洛雷斯呼声|Miguel Hidalgo begins Mexico's war of independence.|米格尔·伊达尔戈发动墨西哥独立战争。|Cry of Dolores
+1810|May Revolution|五月革命|Buenos Aires begins Argentina's independence.|布宜诺斯艾利斯开启阿根廷独立进程。|May Revolution
+1816|Argentine Declaration of Independence|阿根廷独立宣言|Argentina declares independence.|阿根廷宣布独立。|Argentine Declaration of Independence
+1817|Crossing of the Andes|翻越安第斯山|José de San Martín leads an army across the Andes into Chile.|何塞·德·圣马丁率军翻越安第斯山进入智利。|Crossing of the Andes
+1819|Battle of Boyacá|博亚卡战役|Simón Bolívar liberates New Granada; Gran Colombia is founded.|西蒙·玻利瓦尔解放新格拉纳达，大哥伦比亚成立。|Battle of Boyacá
+1821|Mexican independence|墨西哥独立|The Treaty of Córdoba ends Mexico's war of independence.|《科尔多瓦条约》结束墨西哥独立战争。|Mexican War of Independence
+1821|Peruvian independence|秘鲁独立|San Martín proclaims Peru's independence.|圣马丁宣布秘鲁独立。|Peruvian War of Independence
+1822|Independence of Brazil|巴西独立|Pedro I declares Brazil's independence.|佩德罗一世宣布巴西独立。|Independence of Brazil
+1824|Battle of Ayacucho|阿亚库乔战役|The decisive defeat of Spain in South America.|西班牙在南美洲的决定性失败。|Battle of Ayacucho
+1825|Bolivia|玻利维亚独立|Bolivia becomes independent, named after Bolívar.|玻利维亚独立，以玻利瓦尔命名。|Bolivian War of Independence
+1835|Darwin in the Galápagos|达尔文到访加拉帕戈斯|Charles Darwin visits the Galápagos Islands on HMS Beagle.|查尔斯·达尔文乘小猎犬号到访加拉帕戈斯群岛。|Second voyage of HMS Beagle
+1848|Treaty of Guadalupe Hidalgo|瓜达卢佩-伊达尔戈条约|Mexico cedes half its territory to the United States.|墨西哥将一半领土割让给美国。|Treaty of Guadalupe Hidalgo
+1864|Paraguayan War|巴拉圭战争|Paraguay fights Brazil, Argentina and Uruguay, losing much of its population.|巴拉圭与巴西、阿根廷和乌拉圭交战，人口大量损失。|Paraguayan War
+1862|Battle of Puebla|普埃布拉战役|Mexico defeats French forces; celebrated as Cinco de Mayo.|墨西哥击败法军，即“五月五日节”的由来。|Battle of Puebla
+1864|Second Mexican Empire|墨西哥第二帝国|Maximilian of Habsburg becomes Emperor of Mexico.|哈布斯堡的马克西米利安成为墨西哥皇帝。|Second Mexican Empire
+1868|Ten Years' War|十年战争|Cuba's first war of independence against Spain.|古巴反抗西班牙的第一次独立战争。|Ten Years' War
+1879|War of the Pacific|南美太平洋战争|Chile defeats Peru and Bolivia; Bolivia loses its coast.|智利击败秘鲁和玻利维亚，玻利维亚失去海岸线。|War of the Pacific
+1888|Lei Áurea|黄金法|Brazil abolishes slavery, the last country in the Americas to do so.|巴西废除奴隶制，是美洲最后一个废奴的国家。|Lei Áurea
+1889|Republic of Brazil|巴西共和国|The Brazilian monarchy is overthrown.|巴西君主制被推翻。|Proclamation of the Republic (Brazil)
+1898|Cuban independence|古巴独立|Spain loses Cuba after the Spanish–American War.|美西战争后西班牙失去古巴。|Cuban War of Independence
+1903|Panama independence|巴拿马独立|Panama separates from Colombia with US support.|巴拿马在美国支持下脱离哥伦比亚。|Separation of Panama from Colombia
+1910|Mexican Revolution|墨西哥革命|A revolution overthrows Porfirio Díaz.|革命推翻波菲里奥·迪亚斯。|Mexican Revolution
+1914|Panama Canal|巴拿马运河|The Panama Canal opens.|巴拿马运河通航。|Panama Canal
+1917|Mexican Constitution|墨西哥1917年宪法|Mexico adopts its revolutionary constitution.|墨西哥通过革命宪法。|Constitution of Mexico
+1930|First FIFA World Cup|首届世界杯|Uruguay hosts and wins the first World Cup.|乌拉圭主办并赢得首届世界杯。|1930 FIFA World Cup
+1932|Chaco War|查科战争|Bolivia and Paraguay fight over the Gran Chaco.|玻利维亚与巴拉圭争夺大查科地区。|Chaco War
+1938|Mexican oil expropriation|墨西哥石油国有化|President Cárdenas nationalises the oil industry.|卡德纳斯总统将石油工业国有化。|Mexican oil expropriation
+1946|Juan Perón|胡安·庇隆|Perón becomes President of Argentina.|庇隆成为阿根廷总统。|Juan Perón
+1952|Bolivian National Revolution|玻利维亚革命|A revolution brings land reform and universal suffrage.|革命带来土地改革和普选权。|Bolivian National Revolution
+1954|Guatemalan coup|危地马拉政变|A CIA-backed coup overthrows Jacobo Árbenz.|中情局支持的政变推翻哈科沃·阿本斯。|1954 Guatemalan coup d'état
+1959|Cuban Revolution|古巴革命|Fidel Castro's forces take power in Cuba.|菲德尔·卡斯特罗的武装在古巴夺取政权。|Cuban Revolution
+1960|Brasília|巴西利亚|Brazil inaugurates its new planned capital.|巴西启用规划的新首都。|Brasília
+1960|Valdivia earthquake|瓦尔迪维亚大地震|The most powerful earthquake ever recorded (magnitude 9.5) strikes Chile.|有记录以来最强烈的地震（9.5级）袭击智利。|1960 Valdivia earthquake
+1961|Bay of Pigs Invasion|猪湾事件|A US-backed invasion of Cuba fails.|美国支持的入侵古巴行动失败。|Bay of Pigs Invasion
+1964|Brazilian military coup|巴西军事政变|The military seizes power in Brazil until 1985.|军方在巴西夺取政权，直至1985年。|1964 Brazilian coup d'état
+1967|Death of Che Guevara|切·格瓦拉之死|Che Guevara is executed in Bolivia.|切·格瓦拉在玻利维亚被处决。|Che Guevara
+1967|One Hundred Years of Solitude|《百年孤独》|Gabriel García Márquez publishes his masterpiece.|加夫列尔·加西亚·马尔克斯出版代表作。|One Hundred Years of Solitude
+1968|Tlatelolco massacre|特拉特洛尔科大屠杀|Mexican troops kill student protesters days before the Olympics.|奥运会前几天墨西哥军队屠杀学生抗议者。|Tlatelolco massacre
+1970|Pelé and Brazil win third World Cup|巴西第三次夺得世界杯|Brazil wins the World Cup in Mexico.|巴西在墨西哥赢得世界杯。|1970 FIFA World Cup
+1973|Chilean coup|智利政变|Augusto Pinochet overthrows Salvador Allende.|奥古斯托·皮诺切特推翻萨尔瓦多·阿连德。|1973 Chilean coup d'état
+1976|Argentine Dirty War|阿根廷肮脏战争|A military junta seizes power and "disappears" thousands.|军政府夺权并使数万人“失踪”。|Dirty War
+1979|Nicaraguan Revolution|尼加拉瓜革命|The Sandinistas overthrow Somoza.|桑地诺民族解放阵线推翻索摩查。|Nicaraguan Revolution
+1980|Salvadoran Civil War|萨尔瓦多内战|A civil war begins in El Salvador (until 1992).|萨尔瓦多爆发内战（至1992年）。|Salvadoran Civil War
+1982|Falklands War|马岛战争|Britain defeats Argentina over the Falkland Islands.|英国在马岛战争中击败阿根廷。|Falklands War
+1985|Mexico City earthquake|墨西哥城大地震|An earthquake kills thousands in Mexico City.|地震在墨西哥城造成数千人死亡。|1985 Mexico City earthquake
+1989|US invasion of Panama|美国入侵巴拿马|US forces remove Manuel Noriega.|美军推翻曼努埃尔·诺列加。|United States invasion of Panama
+1990|Chile returns to democracy|智利恢复民主|Pinochet hands power to an elected president.|皮诺切特将权力移交民选总统。|Chilean transition to democracy
+1994|Zapatista uprising|萨帕塔起义|The EZLN rises in Chiapas.|萨帕塔民族解放军在恰帕斯起义。|Zapatista uprising
+1999|Hugo Chávez|乌戈·查韦斯|Chávez becomes President of Venezuela.|查韦斯成为委内瑞拉总统。|Hugo Chávez
+1999|Panama Canal handover|巴拿马运河移交|The US hands the canal to Panama.|美国将运河移交巴拿马。|Torrijos–Carter Treaties
+2001|Argentine economic crisis|阿根廷经济危机|Argentina defaults on its debt.|阿根廷债务违约。|1998–2002 Argentine great depression
+2010|Haiti earthquake|海地地震|An earthquake devastates Port-au-Prince, killing over 100,000.|地震重创太子港，十余万人死亡。|2010 Haiti earthquake
+2010|Copiapó mining accident|智利矿难|33 Chilean miners are rescued after 69 days underground.|33名智利矿工在地下被困69天后获救。|2010 Copiapó mining accident
+2013|Pope Francis|教皇方济各|Argentine Jorge Bergoglio becomes the first pope from the Americas.|阿根廷人豪尔赫·贝尔格里奥成为第一位来自美洲的教皇。|Pope Francis
+2014|Brazil World Cup|巴西世界杯|Brazil hosts the FIFA World Cup.|巴西举办世界杯。|2014 FIFA World Cup
+2015|Cuba–United States thaw|美古关系正常化|Cuba and the US restore diplomatic relations.|古巴与美国恢复外交关系。|Cuban thaw
+2016|Colombian peace agreement|哥伦比亚和平协议|Colombia signs a peace deal with the FARC.|哥伦比亚与哥伦比亚革命武装力量签署和平协议。|Colombian peace process
+2016|Rio Olympics|里约奥运会|Rio de Janeiro hosts the first Olympics in South America.|里约热内卢举办南美洲首届奥运会。|2016 Summer Olympics
+2019|Venezuelan presidential crisis|委内瑞拉总统危机|Juan Guaidó challenges Nicolás Maduro.|胡安·瓜伊多挑战尼古拉斯·马杜罗。|Venezuelan presidential crisis
+2021|Assassination of Jovenel Moïse|海地总统遇刺|Haiti's president is assassinated.|海地总统遇刺身亡。|Assassination of Jovenel Moïse
+2022|Argentina wins the World Cup|阿根廷夺得世界杯|Messi's Argentina wins the World Cup in Qatar.|梅西领衔的阿根廷在卡塔尔夺得世界杯。|2022 FIFA World Cup final
+2024|Claudia Sheinbaum|克劳迪娅·辛鲍姆|Sheinbaum becomes Mexico's first female president.|辛鲍姆成为墨西哥首位女总统。|Claudia Sheinbaum

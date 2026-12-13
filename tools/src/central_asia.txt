@@ -1,0 +1,103 @@
+-9000|Mesolithic Central Asia|中亚中石器时代|Hunter-gatherers occupy the steppes and mountain valleys after the ice age.|冰期后狩猎采集者定居草原与山谷。|Mesolithic
+-7000|Jeitun|哲通文化|The earliest farming village in Central Asia, in Turkmenistan.|土库曼斯坦的中亚最早农业村落。|Jeitun
+-3700|Botai culture|博泰文化|Early evidence of horse use on the Kazakh steppe.|哈萨克草原上早期利用马匹的证据。|Botai culture
+-3300|Yamnaya culture|颜那亚文化|Steppe herders spread wheeled wagons and possibly Indo-European languages.|草原牧民传播轮式马车，可能还有印欧语。|Yamnaya culture
+-2900|Afanasievo culture|阿凡纳谢沃文化|Steppe culture in the Altai, possibly ancestors of the Tocharians.|阿尔泰地区的草原文化，可能是吐火罗人的祖先。|Afanasievo culture
+-2400|Oxus civilisation|阿姆河文明|The Bactria–Margiana Archaeological Complex flourishes in Turkmenistan and Afghanistan.|巴克特里亚-马尔吉阿纳文明在土库曼斯坦和阿富汗繁荣。|Bactria–Margiana Archaeological Complex
+-2100|Sintashta culture|辛塔什塔文化|Earliest known chariots are built on the southern Ural steppe.|乌拉尔南部草原制造已知最早的战车。|Sintashta culture
+-2000|Andronovo culture|安德罗诺沃文化|Bronze Age herders spread across the Central Asian steppe.|青铜时代牧民遍布中亚草原。|Andronovo culture
+-1800|Tarim mummies|塔里木木乃伊|Well-preserved mummies are buried in the Tarim Basin.|塔里木盆地埋葬了保存完好的干尸。|Tarim mummies
+-1000|Zoroaster|琐罗亚斯德|The prophet Zoroaster probably lives in eastern Iran or Central Asia (date uncertain).|先知琐罗亚斯德可能生活在伊朗东部或中亚（年代不确定）。|Zoroaster
+-900|Scythians|斯基泰人|Scythian nomads dominate the Eurasian steppe.|斯基泰游牧民族主宰欧亚草原。|Scythians
+-800|Arzhan kurgan|阿尔赞古墓|Early Scythian royal burial mounds are built in Tuva.|图瓦修建早期斯基泰王家墓冢。|Arzhan
+-550|Achaemenid Bactria and Sogdia|波斯统治巴克特里亚和粟特|Cyrus the Great conquers Bactria and Sogdia.|居鲁士大帝征服巴克特里亚和粟特。|Bactria
+-530|Death of Cyrus the Great|居鲁士大帝之死|Cyrus dies fighting the Massagetae, by tradition under Queen Tomyris.|据传居鲁士在与托米丽司女王的马萨革泰人作战时阵亡。|Tomyris
+-500|Pazyryk culture|巴泽雷克文化|Frozen tombs in the Altai preserve the world's oldest pile carpet.|阿尔泰冰冻墓葬保存了世界最古老的绒毛地毯。|Pazyryk culture
+-329|Alexander in Sogdia|亚历山大征服粟特|Alexander conquers Bactria and Sogdia and marries Roxana.|亚历山大征服巴克特里亚和粟特，娶罗克珊娜。|Roxana
+-329|Alexandria Eschate|极东亚历山大城|Alexander founds a city at Khujand.|亚历山大在苦盏建城。|Alexandria Eschate
+-256|Greco-Bactrian Kingdom|希腊-巴克特里亚王国|Diodotus I founds a Greek kingdom in Bactria.|狄奥多特一世在巴克特里亚建立希腊王国。|Greco-Bactrian Kingdom
+-209|Xiongnu Empire|匈奴帝国|Modu Chanyu unifies the Xiongnu tribes.|冒顿单于统一匈奴各部。|Xiongnu
+-176|Xiongnu drive out the Yuezhi|匈奴击败月氏|The Xiongnu defeat the Yuezhi, who migrate west.|匈奴击败月氏，月氏西迁。|Yuezhi
+-145|Ai-Khanoum destroyed|阿伊哈努姆被毁|The Greek city of Ai-Khanoum is sacked by nomads.|希腊城市阿伊哈努姆被游牧民族洗劫。|Ai-Khanoum
+-130|Silk Road|丝绸之路|Trade routes link China with Central Asia and the West.|贸易路线连接中国与中亚及西方。|Silk Road
+-102|War of the Heavenly Horses|汉伐大宛|Han armies besiege Dayuan in the Fergana Valley to obtain horses.|汉军围攻费尔干纳盆地的大宛以获取天马。|War of the Heavenly Horses
+-36|Battle of Zhizhi|郅支之战|Han forces kill the Xiongnu chanyu Zhizhi near Taraz.|汉军在塔拉斯附近击杀匈奴郅支单于。|Battle of Zhizhi
+30|Kushan Empire|贵霜帝国|Kujula Kadphises founds the Kushan Empire.|丘就却建立贵霜帝国。|Kushan Empire
+127|Kanishka|迦腻色伽|Kushan emperor Kanishka patronises Buddhism (c. 127–150).|贵霜皇帝迦腻色伽扶持佛教（约127–150年）。|Kanishka
+350|Hephthalites|嚈哒|The White Huns rise in Bactria.|白匈奴在巴克特里亚兴起。|Hephthalite Empire
+402|Rouran Khaganate|柔然汗国|The Rouran dominate the Mongolian steppe.|柔然称霸蒙古草原。|Rouran Khaganate
+552|First Turkic Khaganate|突厥汗国|Bumin Qaghan overthrows the Rouran and founds the Turkic Khaganate.|土门可汗推翻柔然，建立突厥汗国。|First Turkic Khaganate
+560|Hephthalites destroyed|嚈哒灭亡|Turks and Sasanians crush the Hephthalites.|突厥和萨珊联手击溃嚈哒。|Hephthalite Empire
+570|Bamiyan Buddhas|巴米扬大佛|The giant Buddhas of Bamiyan are carved (6th century).|巴米扬大佛被凿刻（6世纪）。|Buddhas of Bamiyan
+583|Turkic Khaganate splits|突厥分裂|The Turkic Khaganate divides into eastern and western halves.|突厥汗国分裂为东西两部。|Göktürk civil war
+600|Sogdian trade|粟特商人|Sogdian merchants dominate Silk Road commerce.|粟特商人主导丝绸之路贸易。|Sogdia
+682|Second Turkic Khaganate|后突厥汗国|Ilterish Qaghan revives Turkic power.|颉跌利施可汗复兴突厥。|Second Turkic Khaganate
+705|Arab conquest of Transoxiana|阿拉伯征服河中|Qutayba ibn Muslim begins conquering Bukhara and Samarkand.|屈底波开始征服布哈拉和撒马尔罕。|Muslim conquest of Transoxiana
+732|Orkhon inscriptions|鄂尔浑碑铭|The earliest Old Turkic texts are carved in Mongolia.|最早的古突厥文碑铭在蒙古刻成。|Orkhon inscriptions
+744|Uyghur Khaganate|回鹘汗国|The Uyghurs overthrow the Second Turkic Khaganate.|回鹘推翻后突厥汗国。|Uyghur Khaganate
+751|Battle of Talas|怛罗斯之战|Abbasid forces defeat the Tang near Talas.|阿拔斯军队在怛罗斯附近击败唐军。|Battle of Talas
+840|Fall of the Uyghur Khaganate|回鹘汗国崩溃|The Kyrgyz destroy the Uyghur Khaganate.|黠戛斯灭回鹘汗国。|Uyghur Khaganate
+819|Samanid Empire|萨曼王朝|The Persian Samanids rule from Bukhara.|波斯萨曼王朝以布哈拉为都。|Samanid Empire
+934|Kara-Khanid conversion|喀喇汗王朝皈依伊斯兰|The Kara-Khanids become the first Turkic dynasty to convert to Islam.|喀喇汗王朝成为第一个皈依伊斯兰的突厥王朝。|Kara-Khanid Khanate
+977|Ghaznavid Empire|伽色尼王朝|The Ghaznavids rise in Afghanistan.|伽色尼王朝在阿富汗兴起。|Ghaznavid dynasty
+1000|Al-Biruni|比鲁尼|The polymath al-Biruni works at Khwarezm and Ghazni.|博学家比鲁尼在花剌子模和伽色尼工作。|Al-Biruni
+1040|Battle of Dandanaqan|丹丹坎战役|The Seljuks defeat the Ghaznavids.|塞尔柱人击败伽色尼王朝。|Battle of Dandanaqan
+1077|Khwarazmian Empire|花剌子模|The Khwarazmian dynasty rises.|花剌子模王朝兴起。|Khwarazmian Empire
+1124|Qara Khitai|西辽|Yelü Dashi founds the Western Liao in Central Asia.|耶律大石在中亚建立西辽。|Qara Khitai
+1141|Battle of Qatwan|卡特万之战|Qara Khitai defeats the Seljuks near Samarkand.|西辽在撒马尔罕附近击败塞尔柱。|Battle of Qatwan
+1206|Mongol Empire|蒙古帝国|Temüjin is proclaimed Genghis Khan at a kurultai on the Onon.|铁木真在斡难河忽里勒台上被尊为成吉思汗。|Mongol Empire
+1219|Mongol invasion of Khwarazm|蒙古西征花剌子模|Genghis Khan destroys the Khwarazmian Empire.|成吉思汗摧毁花剌子模帝国。|Mongol invasion of the Khwarazmian Empire
+1220|Siege of Samarkand|撒马尔罕之围|The Mongols capture Samarkand and Bukhara.|蒙古攻陷撒马尔罕和布哈拉。|Siege of Samarkand (1220)
+1235|Karakorum|哈拉和林|Ögedei makes Karakorum the Mongol capital.|窝阔台定都哈拉和林。|Karakorum
+1240|Secret History of the Mongols|《蒙古秘史》|The oldest Mongolian literary work is written.|最古老的蒙古文学作品写成。|The Secret History of the Mongols
+1260|Toluid Civil War|阿里不哥之乱|Kublai and Ariq Böke fight for the throne; the empire fractures.|忽必烈与阿里不哥争夺汗位，帝国分裂。|Toluid Civil War
+1370|Timurid Empire|帖木儿帝国|Timur becomes ruler with his capital at Samarkand.|帖木儿成为统治者，定都撒马尔罕。|Timurid Empire
+1399|Bibi-Khanym Mosque|比比哈努姆清真寺|Timur begins a vast mosque in Samarkand.|帖木儿在撒马尔罕兴建巨大清真寺。|Bibi-Khanym Mosque
+1405|Death of Timur|帖木儿之死|Timur dies on his way to invade Ming China.|帖木儿在进攻明朝途中去世。|Timur
+1428|Ulugh Beg Observatory|兀鲁伯天文台|Ulugh Beg builds a great observatory in Samarkand.|兀鲁伯在撒马尔罕修建大型天文台。|Ulugh Beg Observatory
+1465|Kazakh Khanate|哈萨克汗国|Janibek and Kerei found the Kazakh Khanate.|贾尼别克和克烈建立哈萨克汗国。|Kazakh Khanate
+1500|Shaybanid conquest|昔班尼王朝|Muhammad Shaybani takes Samarkand, ending Timurid rule.|穆罕默德·昔班尼攻占撒马尔罕，帖木儿王朝结束。|Muhammad Shaybani
+1504|Babur takes Kabul|巴布尔占领喀布尔|Babur seizes Kabul, later founding the Mughal Empire.|巴布尔占领喀布尔，后来建立莫卧儿帝国。|Babur
+1578|Altan Khan and Tibetan Buddhism|俺答汗与藏传佛教|Altan Khan grants the title Dalai Lama to Sonam Gyatso.|俺答汗授予索南嘉措“达赖喇嘛”称号。|Altan Khan
+1585|Erdene Zuu Monastery|额尔德尼召|The first major Buddhist monastery in Mongolia is founded.|蒙古第一座大型佛寺建立。|Erdene Zuu Monastery
+1634|Dzungar Khanate|准噶尔汗国|The Oirat Dzungar Khanate rises.|卫拉特准噶尔汗国兴起。|Dzungar Khanate
+1709|Hotak dynasty|霍塔克王朝|Mirwais Hotak leads an Afghan revolt against the Safavids.|米尔维斯·霍塔克领导阿富汗人反抗萨法维。|Hotak dynasty
+1747|Durrani Empire|杜兰尼王朝|Ahmad Shah Durrani founds modern Afghanistan.|艾哈迈德沙·杜兰尼建立近代阿富汗。|Durrani Empire
+1755|Dzungar genocide|准噶尔灭亡|Qing campaigns destroy the Dzungars (1755–1758).|清朝征讨消灭准噶尔。|Dzungar genocide
+1785|Emirate of Bukhara|布哈拉埃米尔国|The Manghit dynasty founds the Emirate of Bukhara.|曼吉特王朝建立布哈拉埃米尔国。|Emirate of Bukhara
+1839|First Anglo-Afghan War|第一次英阿战争|Britain invades Afghanistan; its army is destroyed in 1842.|英国入侵阿富汗，1842年英军覆没。|First Anglo-Afghan War
+1865|Russian conquest of Tashkent|俄国攻占塔什干|Russia captures Tashkent.|俄国攻占塔什干。|Siege of Tashkent (1865)
+1867|Russian Turkestan|俄属突厥斯坦|Russia creates the Governorate-General of Turkestan.|俄国设立突厥斯坦总督区。|Russian Turkestan
+1873|Khiva conquered|希瓦汗国被征服|The Khanate of Khiva becomes a Russian protectorate.|希瓦汗国成为俄国保护国。|Khiva campaign of 1873
+1878|Second Anglo-Afghan War|第二次英阿战争|Britain fights Afghanistan again.|英国再次与阿富汗交战。|Second Anglo-Afghan War
+1881|Battle of Geok Tepe|格奥克捷佩战役|Russia conquers the Turkmen.|俄国征服土库曼人。|Battle of Geok Tepe (1881)
+1893|Durand Line|杜兰德线|The Afghanistan–British India border is drawn.|划定阿富汗与英属印度边界。|Durand Line
+1911|Mongolian independence|蒙古独立|Outer Mongolia declares independence from the Qing.|外蒙古宣布脱离清朝独立。|Mongolian Revolution of 1911
+1916|Central Asian revolt of 1916|1916年中亚起义|Kazakhs and Kyrgyz rise against Russian conscription.|哈萨克人和吉尔吉斯人起义反抗俄国征兵。|Central Asian revolt of 1916
+1919|Third Anglo-Afghan War|阿富汗独立|Afghanistan gains full independence from British influence.|阿富汗摆脱英国控制，完全独立。|Third Anglo-Afghan War
+1924|Mongolian People's Republic|蒙古人民共和国|Mongolia becomes a Soviet-aligned communist state.|蒙古成为亲苏的共产主义国家。|Mongolian People's Republic
+1924|National delimitation in Central Asia|中亚民族划界|The Soviets draw new borders creating Uzbek, Turkmen and other republics.|苏联划定新边界，设立乌兹别克、土库曼等共和国。|National delimitation in the Soviet Union
+1931|Kazakh famine|哈萨克大饥荒|Collectivisation causes a famine that kills over a million Kazakhs.|集体化导致饥荒，超过百万哈萨克人死亡。|Kazakh famine of 1930–1933
+1939|Battles of Khalkhin Gol|诺门罕战役|Soviet and Mongolian forces defeat Japan.|苏蒙联军击败日军。|Battles of Khalkhin Gol
+1949|Semipalatinsk Test Site|塞米巴拉金斯克核试验场|The Soviet Union's first atomic test takes place in Kazakhstan.|苏联首次核试验在哈萨克斯坦进行。|Semipalatinsk Test Site
+1954|Virgin Lands campaign|垦荒运动|Khrushchev launches massive farming of the Kazakh steppe.|赫鲁晓夫发起大规模开垦哈萨克草原运动。|Virgin Lands campaign
+1957|Baikonur Cosmodrome|拜科努尔航天发射场|Sputnik 1 is launched from Baikonur in Kazakhstan.|斯普特尼克1号从哈萨克斯坦拜科努尔发射。|Baikonur Cosmodrome
+1960|Aral Sea shrinks|咸海萎缩|Soviet irrigation begins draining the Aral Sea.|苏联灌溉工程开始使咸海干涸。|Aral Sea
+1966|Tashkent earthquake|塔什干地震|An earthquake destroys much of Tashkent.|地震摧毁塔什干大部。|1966 Tashkent earthquake
+1973|Afghan monarchy abolished|阿富汗君主制废除|Mohammed Daoud Khan overthrows King Zahir Shah.|穆罕默德·达乌德汗推翻国王查希尔沙。|1973 Afghan coup d'état
+1978|Saur Revolution|四月革命|Afghan communists seize power.|阿富汗共产党夺取政权。|Saur Revolution
+1979|Soviet–Afghan War|苏联-阿富汗战争|The Soviet Union invades Afghanistan; it withdraws in 1989.|苏联入侵阿富汗，1989年撤军。|Soviet–Afghan War
+1986|Jeltoqsan|1986年阿拉木图事件|Protests in Almaty against Moscow's choice of leader.|阿拉木图抗议莫斯科任命的领导人。|Jeltoqsan
+1990|Mongolian Revolution of 1990|1990年蒙古民主革命|Peaceful protests bring multi-party democracy to Mongolia.|和平抗议使蒙古实现多党民主。|1990 Mongolian Revolution
+1991|Central Asian independence|中亚各国独立|Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan become independent.|哈萨克斯坦、乌兹别克斯坦、土库曼斯坦、吉尔吉斯斯坦和塔吉克斯坦独立。|Dissolution of the Soviet Union
+1992|Tajikistani Civil War|塔吉克斯坦内战|A civil war kills tens of thousands (1992–1997).|内战造成数万人死亡（1992–1997年）。|Tajikistani Civil War
+1996|Taliban take Kabul|塔利班攻占喀布尔|The Taliban seize Kabul and rule most of Afghanistan.|塔利班攻占喀布尔并统治阿富汗大部。|Islamic Emirate of Afghanistan (1996–2001)
+1997|Astana becomes capital|阿斯塔纳成为首都|Kazakhstan moves its capital from Almaty to Astana.|哈萨克斯坦将首都从阿拉木图迁至阿斯塔纳。|Astana
+2001|Destruction of the Bamiyan Buddhas|巴米扬大佛被毁|The Taliban blow up the giant Buddhas.|塔利班炸毁巴米扬大佛。|Buddhas of Bamiyan
+2001|US invasion of Afghanistan|阿富汗战争|A US-led coalition topples the Taliban after 9/11.|九一一事件后美国领导的联军推翻塔利班。|War in Afghanistan (2001–2021)
+2001|Shanghai Cooperation Organisation|上海合作组织|China, Russia and four Central Asian states form the SCO.|中国、俄罗斯与四个中亚国家成立上合组织。|Shanghai Cooperation Organisation
+2005|Tulip Revolution|郁金香革命|Kyrgyz President Akayev is ousted.|吉尔吉斯总统阿卡耶夫被推翻。|Tulip Revolution
+2005|Andijan massacre|安集延事件|Uzbek troops fire on protesters in Andijan.|乌兹别克军队向安集延抗议者开枪。|2005 Andijan unrest
+2016|Death of Islam Karimov|卡里莫夫去世|Uzbekistan's first president dies; reforms follow.|乌兹别克斯坦首任总统去世，随后开始改革。|Islam Karimov
+2021|Taliban return to power|塔利班重新掌权|The Taliban retake Kabul as US forces withdraw.|美军撤离之际塔利班重新攻占喀布尔。|Fall of Kabul (2021)
+2022|Kazakh unrest|哈萨克斯坦骚乱|Fuel-price protests turn into deadly unrest in Kazakhstan.|燃油涨价引发的抗议演变为致命骚乱。|2022 Kazakh unrest

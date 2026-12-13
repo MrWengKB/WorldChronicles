@@ -124,7 +124,7 @@
 780|Two-tax system|两税法|Tang replaces the equal-field taxes with the two-tax system.|唐朝实行两税法，取代租庸调制。|Two-tax system
 845|Great Anti-Buddhist Persecution|会昌灭佛|Emperor Wuzong closes thousands of Buddhist monasteries.|唐武宗下令拆毁数千座佛寺。|Huichang persecution of Buddhism
 868|Diamond Sutra printed|《金刚经》刻印|The oldest dated printed book, a copy of the Diamond Sutra, is made.|现存最早有确切日期的印刷书籍《金刚经》刻成。|Diamond Sutra
-875|Huang Chao rebellion|黄巢起义|Huang Chao's rebellion sweeps across China and captures Chang'an.|黄巢起义席卷全国，攻占长安。|Huang Chao rebellion
+875|Huang Chao rebellion|黄巢起义|Huang Chao's rebellion sweeps across China and captures Chang'an.|黄巢起义席卷全国，攻占长安。|Huang Chao Rebellion
 907|End of Tang|唐朝灭亡|Zhu Wen deposes the last Tang emperor, starting the Five Dynasties period.|朱温废唐哀帝，五代十国开始。|Five Dynasties and Ten Kingdoms period
 916|Liao dynasty|辽朝建立|Abaoji founds the Khitan Liao dynasty.|耶律阿保机建立契丹国（辽朝）。|Liao dynasty
 936|Sixteen Prefectures ceded|割让燕云十六州|Shi Jingtang cedes the Sixteen Prefectures to the Khitans.|石敬瑭将燕云十六州割让给契丹。|Sixteen Prefectures
@@ -151,7 +151,7 @@
 1271|Yuan dynasty|元朝建立|Kublai Khan proclaims the Yuan dynasty.|忽必烈定国号为元。|Yuan dynasty
 1275|Marco Polo arrives|马可·波罗来华|Venetian Marco Polo reaches Kublai Khan's court, by his own account.|据其自述，威尼斯人马可·波罗抵达忽必烈宫廷。|Marco Polo
 1279|Battle of Yamen|崖山海战|The Yuan defeat the last Song forces, ending the Song dynasty.|元军在崖山击败南宋残余，宋朝灭亡。|Battle of Yamen
-1280|Shoushi calendar|授时历|Guo Shoujing produces the highly accurate Shoushi calendar.|郭守敬编制精确的授时历。|Shoushi calendar
+1280|Shoushi calendar|授时历|Guo Shoujing produces the highly accurate Shoushi calendar.|郭守敬编制精确的授时历。|Guo Shoujing
 1351|Red Turban Rebellion|红巾军起义|Rebels rise against Yuan rule.|红巾军起义反抗元朝统治。|Red Turban Rebellions
 1363|Battle of Lake Poyang|鄱阳湖之战|Zhu Yuanzhang defeats Chen Youliang in a huge naval battle.|朱元璋在鄱阳湖水战中击败陈友谅。|Battle of Lake Poyang
 1368|Ming dynasty founded|明朝建立|Zhu Yuanzhang founds the Ming and drives the Yuan from Beijing.|朱元璋建立明朝，元朝退出大都。|Ming dynasty

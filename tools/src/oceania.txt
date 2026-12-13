@@ -1,0 +1,70 @@
+-10000|Aboriginal Australia|澳大利亚原住民|Aboriginal peoples have lived in Australia for over 50,000 years.|澳大利亚原住民已在澳大利亚生活了五万多年。|Aboriginal Australians
+-8000|Torres Strait flooded|托雷斯海峡形成|Rising seas separate Australia from New Guinea (c. 8000–6000 BCE).|海平面上升使澳大利亚与新几内亚分离。|Torres Strait
+-7000|Kuk Swamp|库克早期农业遗址|Early agriculture develops in the New Guinea highlands.|新几内亚高原发展出早期农业。|Kuk Swamp
+-6000|Tasmania isolated|塔斯马尼亚隔离|Rising seas cut Tasmania off from mainland Australia.|海平面上升使塔斯马尼亚与澳大利亚大陆隔开。|Bass Strait
+-4500|Dingo arrives|澳洲野犬到来|The dingo is brought to Australia (c. 3500–1500 BCE; date debated).|澳洲野犬被带到澳大利亚（年代有争议）。|Dingo
+-1500|Lapita culture|拉皮塔文化|Austronesian seafarers spread into Melanesia and western Polynesia.|南岛语族航海者扩散至美拉尼西亚和西波利尼西亚。|Lapita culture
+-1100|Settlement of Fiji|斐济定居|Lapita people settle Fiji (c. 1000 BCE).|拉皮塔人定居斐济。|History of Fiji
+-800|Settlement of Tonga and Samoa|汤加与萨摩亚定居|Polynesian ancestors settle Tonga and Samoa.|波利尼西亚人的祖先定居汤加和萨摩亚。|Polynesians
+900|Settlement of Hawaii|夏威夷定居|Polynesian voyagers reach Hawaii (c. 900–1200).|波利尼西亚航海者抵达夏威夷。|Ancient Hawaii
+1000|Easter Island settled|复活节岛定居|Polynesians settle Rapa Nui (c. 1000–1200).|波利尼西亚人定居拉帕努伊岛。|Easter Island
+1200|Tu'i Tonga Empire|汤加帝国|Tonga's maritime chiefdom extends across western Polynesia.|汤加的海上酋邦扩展至西波利尼西亚。|Tuʻi Tonga Empire
+1250|Moai|摩艾石像|The giant moai statues of Easter Island are carved (c. 1250–1500).|复活节岛的巨型摩艾石像被雕刻。|Moai
+1280|Māori settle New Zealand|毛利人定居新西兰|Polynesians arrive in Aotearoa (c. 1250–1300).|波利尼西亚人抵达新西兰。|Māori people
+1180|Nan Madol|南马都尔|Stone city of the Saudeleur dynasty is built on Pohnpei.|绍德雷尔王朝在波纳佩岛修建石城。|Nan Madol
+1521|Magellan reaches Guam|麦哲伦抵达关岛|Magellan's expedition reaches the Mariana Islands.|麦哲伦船队抵达马里亚纳群岛。|Guam
+1606|Duyfken|杜伊夫根号|Willem Janszoon makes the first recorded European landing in Australia.|威廉·扬松首次有记录地在澳大利亚登陆。|Duyfken
+1642|Abel Tasman|阿贝尔·塔斯曼|Tasman reaches Tasmania and New Zealand.|塔斯曼抵达塔斯马尼亚和新西兰。|Abel Tasman
+1722|Roggeveen at Easter Island|罗赫芬抵达复活节岛|Jacob Roggeveen reaches Easter Island on Easter Sunday.|雅各布·罗赫芬在复活节抵达该岛。|Jacob Roggeveen
+1768|Voyages of James Cook|库克船长航海|Cook charts New Zealand and Australia's east coast (1768–1771).|库克绘制新西兰和澳大利亚东海岸的地图。|First voyage of James Cook
+1770|Cook at Botany Bay|库克抵达植物学湾|James Cook lands at Botany Bay and claims eastern Australia.|詹姆斯·库克在植物学湾登陆，宣布占有澳大利亚东部。|Botany Bay
+1779|Death of James Cook|库克之死|Cook is killed in Hawaii.|库克在夏威夷被杀。|James Cook
+1788|First Fleet|第一舰队|British convicts found Sydney, the first European settlement in Australia.|英国罪犯建立悉尼，澳大利亚第一个欧洲定居点。|First Fleet
+1789|Mutiny on the Bounty|邦蒂号叛变|Mutineers seize HMS Bounty and later settle Pitcairn.|叛变者夺取邦蒂号，后定居皮特凯恩岛。|Mutiny on the Bounty
+1795|Kingdom of Hawaii|夏威夷王国|Kamehameha I unifies Hawaii.|卡美哈梅哈一世统一夏威夷。|Kingdom of Hawaii
+1803|Settlement of Tasmania|塔斯马尼亚殖民|Britain founds a colony in Van Diemen's Land.|英国在范迪门之地建立殖民地。|History of Tasmania
+1807|Musket Wars|火枪战争|Inter-Māori wars with muskets devastate New Zealand.|毛利部落之间的火枪战争重创新西兰。|Musket Wars
+1828|Black War|黑色战争|Conflict devastates Tasmania's Aboriginal people.|冲突重创塔斯马尼亚原住民。|Black War
+1840|Treaty of Waitangi|怀唐伊条约|British and Māori chiefs sign New Zealand's founding document.|英国与毛利酋长签署新西兰建国文件。|Treaty of Waitangi
+1851|Australian gold rushes|澳大利亚淘金热|Gold rushes bring a wave of immigrants.|淘金热带来移民潮。|Australian gold rushes
+1845|New Zealand Wars|新西兰战争|Conflicts between the colonial government and Māori.|殖民政府与毛利人之间的冲突。|New Zealand Wars
+1854|Eureka Rebellion|尤里卡起义|Miners rebel at Ballarat.|矿工在巴拉腊特起义。|Eureka Rebellion
+1874|Fiji becomes British|斐济成为英国殖民地|Fiji is ceded to Britain.|斐济被割让给英国。|Colony of Fiji
+1880|Ned Kelly|奈德·凯利|The bushranger Ned Kelly is captured and hanged.|丛林大盗奈德·凯利被捕并被处以绞刑。|Ned Kelly
+1884|British New Guinea and German New Guinea|新几内亚被瓜分|Britain and Germany claim eastern New Guinea.|英国和德国瓜分新几内亚东部。|German New Guinea
+1893|Overthrow of the Hawaiian Kingdom|夏威夷王国被推翻|American businessmen depose Queen Liliʻuokalani.|美国商人推翻利留卡拉尼女王。|Overthrow of the Hawaiian Kingdom
+1893|Women's suffrage in New Zealand|新西兰女性选举权|New Zealand becomes the first country to give women the vote.|新西兰成为第一个赋予女性选举权的国家。|Women's suffrage in New Zealand
+1898|US annexes Hawaii|美国吞并夏威夷|The US annexes Hawaii.|美国吞并夏威夷。|Newlands Resolution
+1901|Federation of Australia|澳大利亚联邦成立|Six colonies federate as the Commonwealth of Australia.|六个殖民地联合组成澳大利亚联邦。|Federation of Australia
+1901|White Australia policy|白澳政策|The Immigration Restriction Act is passed.|《移民限制法》通过。|White Australia policy
+1907|Dominion of New Zealand|新西兰自治领|New Zealand becomes a dominion.|新西兰成为自治领。|Dominion of New Zealand
+1913|Canberra founded|堪培拉建立|Canberra is named as Australia's capital.|堪培拉被命名为澳大利亚首都。|Canberra
+1915|Anzacs at Gallipoli|澳新军团登陆加里波利|Australian and New Zealand troops land at Gallipoli.|澳大利亚和新西兰军队在加里波利登陆。|Anzac Day
+1932|Sydney Harbour Bridge|悉尼海港大桥|The Sydney Harbour Bridge opens.|悉尼海港大桥通车。|Sydney Harbour Bridge
+1942|Bombing of Darwin|轰炸达尔文|Japanese aircraft bomb Darwin.|日本飞机轰炸达尔文。|Bombing of Darwin
+1942|Battle of the Coral Sea|珊瑚海海战|The first aircraft carrier battle halts Japan's advance.|第一次航母对战阻止了日本的推进。|Battle of the Coral Sea
+1942|Guadalcanal campaign|瓜达尔卡纳尔岛战役|US forces fight Japan in the Solomon Islands.|美军在所罗门群岛与日军作战。|Guadalcanal campaign
+1946|Bikini Atoll nuclear tests|比基尼环礁核试验|The US begins nuclear testing in the Marshall Islands.|美国开始在马绍尔群岛进行核试验。|Nuclear testing at Bikini Atoll
+1951|ANZUS|澳新美同盟|Australia, New Zealand and the US form a security treaty.|澳大利亚、新西兰和美国签订安全条约。|ANZUS
+1956|Melbourne Olympics|墨尔本奥运会|The first Olympics in the Southern Hemisphere.|南半球首届奥运会。|1956 Summer Olympics
+1959|Hawaii statehood|夏威夷建州|Hawaii becomes the 50th US state.|夏威夷成为美国第50个州。|Admission of Hawaii to the Union
+1962|Samoan independence|萨摩亚独立|Western Samoa becomes the first independent Pacific Island nation.|西萨摩亚成为第一个独立的太平洋岛国。|Samoa
+1966|French nuclear tests at Moruroa|法国核试验|France begins nuclear testing in French Polynesia.|法国开始在法属波利尼西亚进行核试验。|Moruroa
+1967|Australian referendum|1967年澳大利亚公投|Australians vote to count Aboriginal people in the census.|澳大利亚人投票将原住民纳入人口普查。|1967 Australian referendum
+1970|Fiji independence|斐济独立|Fiji becomes independent.|斐济独立。|Fiji
+1973|Sydney Opera House|悉尼歌剧院|The Sydney Opera House opens.|悉尼歌剧院落成。|Sydney Opera House
+1975|Papua New Guinea independence|巴布亚新几内亚独立|PNG becomes independent from Australia.|巴新脱离澳大利亚独立。|Papua New Guinea
+1975|Australian constitutional crisis|1975年澳大利亚宪政危机|The Governor-General dismisses PM Gough Whitlam.|总督解除总理高夫·惠特拉姆的职务。|1975 Australian constitutional crisis
+1985|Sinking of the Rainbow Warrior|彩虹勇士号事件|French agents bomb the Greenpeace ship in Auckland.|法国特工在奥克兰炸沉绿色和平组织船只。|Sinking of the Rainbow Warrior
+1987|Fiji coups|斐济政变|Two military coups in Fiji.|斐济发生两次军事政变。|1987 Fijian coups d'état
+1987|Nuclear-free New Zealand|新西兰无核化|New Zealand bans nuclear weapons and ships.|新西兰禁止核武器和核动力船只。|New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987
+1992|Mabo decision|马博案|Australia's High Court recognises native title.|澳大利亚高等法院承认原住民土地所有权。|Mabo v Queensland (No 2)
+1996|Port Arthur massacre|阿瑟港大屠杀|A mass shooting leads to strict Australian gun laws.|大规模枪击事件促使澳大利亚实施严格枪支管制。|Port Arthur massacre
+2000|Sydney Olympics|悉尼奥运会|Sydney hosts the Summer Olympics.|悉尼举办夏季奥运会。|2000 Summer Olympics
+2008|Apology to the Stolen Generations|向被偷走的一代道歉|PM Kevin Rudd apologises to Indigenous Australians.|总理陆克文向澳大利亚原住民道歉。|Apology to Australia's Indigenous peoples
+2009|Black Saturday bushfires|黑色星期六山火|Bushfires in Victoria kill 173 people.|维多利亚州山火造成173人死亡。|Black Saturday bushfires
+2011|Christchurch earthquake|基督城地震|An earthquake kills 185 people.|地震造成185人死亡。|2011 Christchurch earthquake
+2019|Christchurch mosque shootings|基督城清真寺枪击案|A terrorist kills 51 people at two mosques.|恐怖分子在两座清真寺杀害51人。|Christchurch mosque shootings
+2019|Black Summer bushfires|黑色夏季山火|Catastrophic bushfires burn across Australia (2019–2020).|灾难性山火席卷澳大利亚（2019–2020年）。|2019–20 Australian bushfire season
+2022|Hunga Tonga eruption|洪阿哈阿帕伊火山爆发|A massive underwater eruption sends a tsunami across the Pacific.|巨大的海底火山喷发引发横跨太平洋的海啸。|2022 Hunga Tonga–Hunga Haʻapai eruption and tsunami
+2023|Indigenous Voice referendum|原住民之声公投|Australians reject an Indigenous Voice to Parliament.|澳大利亚人否决设立原住民议会之声。|2023 Australian Indigenous Voice referendum

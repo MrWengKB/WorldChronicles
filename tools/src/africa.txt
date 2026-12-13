@@ -1,0 +1,141 @@
+-10000|Green Sahara|绿色撒哈拉|The African Humid Period turns the Sahara into grassland and lakes.|非洲湿润期使撒哈拉变成草原和湖泊。|African humid period
+-9000|Tassili n'Ajjer rock art|阿杰尔高原岩画|Saharan peoples paint and engrave rock art in Algeria.|撒哈拉居民在阿尔及利亚绘制和刻画岩画。|Tassili n'Ajjer
+-7500|Nabta Playa|纳布塔干盆地|Cattle herders gather in the Egyptian Sahara; a stone circle is later built.|牧民在埃及撒哈拉聚集，后来修建了石圈。|Nabta Playa
+-5500|Nile valley farming|尼罗河谷农业|Farming communities settle along the Nile.|农业聚落沿尼罗河分布。|Merimde culture
+-4000|Naqada culture|涅伽达文化|Predynastic Egyptian culture develops in Upper Egypt.|上埃及发展出前王朝文化。|Naqada culture
+-3500|Desertification of the Sahara|撒哈拉沙漠化|The Sahara dries, pushing people into the Nile valley.|撒哈拉变干，人们迁入尼罗河谷。|Sahara
+-3200|Egyptian hieroglyphs|埃及象形文字|Writing appears in Egypt.|埃及出现文字。|Egyptian hieroglyphs
+-3100|Unification of Egypt|埃及统一|Narmer unites Upper and Lower Egypt; the First Dynasty begins.|那尔迈统一上下埃及，第一王朝开始。|Narmer
+-2670|Pyramid of Djoser|左塞尔金字塔|Imhotep builds the first pyramid at Saqqara.|伊姆霍特普在萨卡拉建造第一座金字塔。|Pyramid of Djoser
+-2560|Great Pyramid of Giza|胡夫金字塔|Pharaoh Khufu's Great Pyramid is completed.|法老胡夫的大金字塔建成。|Great Pyramid of Giza
+-2500|Great Sphinx of Giza|狮身人面像|The Great Sphinx is carved, probably for Khafre.|狮身人面像雕成，可能为哈夫拉所建。|Great Sphinx of Giza
+-2181|First Intermediate Period|第一中间期|The Old Kingdom collapses.|古王国崩溃。|First Intermediate Period of Egypt
+-2055|Middle Kingdom of Egypt|埃及中王国|Mentuhotep II reunites Egypt.|孟图霍特普二世重新统一埃及。|Middle Kingdom of Egypt
+-2500|Kerma|凯尔迈|The Nubian Kingdom of Kerma rises in Sudan.|努比亚的凯尔迈王国在苏丹兴起。|Kerma culture
+-1650|Hyksos rule|喜克索斯人统治|The Hyksos take control of Lower Egypt.|喜克索斯人控制下埃及。|Hyksos
+-1550|New Kingdom of Egypt|埃及新王国|Ahmose I expels the Hyksos.|雅赫摩斯一世驱逐喜克索斯人。|New Kingdom of Egypt
+-1479|Hatshepsut|哈特谢普苏特|The female pharaoh Hatshepsut rules Egypt.|女法老哈特谢普苏特统治埃及。|Hatshepsut
+-1457|Battle of Megiddo|米吉多战役|Thutmose III defeats a Canaanite coalition.|图特摩斯三世击败迦南联军。|Battle of Megiddo (15th century BC)
+-1353|Akhenaten|埃赫那吞|Akhenaten introduces the worship of the Aten.|埃赫那吞推行阿顿崇拜。|Akhenaten
+-1332|Tutankhamun|图坦卡蒙|The boy king Tutankhamun begins his reign.|少年法老图坦卡蒙开始统治。|Tutankhamun
+-1279|Ramesses II|拉美西斯二世|Ramesses the Great begins a 66-year reign.|拉美西斯大帝开始长达66年的统治。|Ramesses II
+-1177|Sea Peoples|海上民族|Ramesses III repels the Sea Peoples.|拉美西斯三世击退海上民族。|Sea Peoples
+-1500|Nok culture|诺克文化|The Nok culture of Nigeria makes terracotta figures (c. 1500 BCE – 500 CE).|尼日利亚的诺克文化制作陶俑。|Nok culture
+-1000|Bantu expansion|班图人扩张|Bantu-speaking peoples spread across central and southern Africa.|讲班图语的民族扩散至中部和南部非洲。|Bantu expansion
+-814|Founding of Carthage|迦太基建城|Phoenicians from Tyre found Carthage.|来自推罗的腓尼基人建立迦太基。|Carthage
+-744|Kushite rule of Egypt|库施统治埃及|Kushite kings of Nubia conquer Egypt as the 25th Dynasty.|努比亚的库施国王征服埃及，建立第二十五王朝。|Twenty-fifth Dynasty of Egypt
+-591|Meroë|麦罗埃|The Kushite capital moves to Meroë, known for its pyramids and iron.|库施首都迁至以金字塔和铁器闻名的麦罗埃。|Meroë
+-525|Persian conquest of Egypt|波斯征服埃及|Cambyses II conquers Egypt.|冈比西斯二世征服埃及。|Battle of Pelusium (525 BC)
+-332|Alexander in Egypt|亚历山大征服埃及|Alexander conquers Egypt and founds Alexandria.|亚历山大征服埃及并建立亚历山大城。|Alexandria
+-305|Ptolemaic Kingdom|托勒密王朝|Ptolemy I rules Egypt.|托勒密一世统治埃及。|Ptolemaic Kingdom
+-283|Library of Alexandria|亚历山大图书馆|The great library flourishes under the Ptolemies.|托勒密王朝时期亚历山大图书馆繁荣。|Library of Alexandria
+-196|Rosetta Stone|罗塞塔石碑|A decree is inscribed in three scripts.|一道法令用三种文字刻成。|Rosetta Stone
+-146|Roman Africa|罗马阿非利加行省|Rome destroys Carthage and creates the province of Africa.|罗马摧毁迦太基，设立阿非利加行省。|Africa (Roman province)
+-30|Death of Cleopatra|克娄巴特拉之死|Cleopatra VII dies; Egypt becomes a Roman province.|克娄巴特拉七世去世，埃及成为罗马行省。|Cleopatra
+100|Kingdom of Aksum|阿克苏姆王国|Aksum becomes a major trading power in Ethiopia.|阿克苏姆成为埃塞俄比亚重要的贸易强国。|Kingdom of Aksum
+330|Aksum adopts Christianity|阿克苏姆皈依基督教|King Ezana converts to Christianity.|埃扎纳国王皈依基督教。|Ezana of Axum
+354|Augustine of Hippo|希波的奥古斯丁|The great theologian is born in Roman Africa.|伟大的神学家在罗马非洲出生。|Augustine of Hippo
+429|Vandal Kingdom|汪达尔王国|The Vandals cross into Africa and take Carthage in 439.|汪达尔人进入非洲，439年攻占迦太基。|Vandal Kingdom
+533|Vandalic War|汪达尔战争|Byzantine general Belisarius reconquers North Africa.|拜占庭将军贝利撒留收复北非。|Vandalic War
+641|Arab conquest of Egypt|阿拉伯征服埃及|Arab armies conquer Byzantine Egypt.|阿拉伯军队征服拜占庭统治的埃及。|Muslim conquest of Egypt
+698|Arab conquest of Carthage|阿拉伯攻占迦太基|Muslim forces take Carthage.|穆斯林军队攻占迦太基。|Battle of Carthage (698)
+700|Ghana Empire|加纳帝国|The Ghana Empire grows rich on trans-Saharan gold trade.|加纳帝国因跨撒哈拉黄金贸易而富裕。|Ghana Empire
+800|Kanem Empire|加涅姆帝国|The Kanem Empire rises near Lake Chad.|加涅姆帝国在乍得湖附近兴起。|Kanem Empire
+859|University of al-Qarawiyyin|卡拉维因大学|Fatima al-Fihri founds a mosque-school in Fez, one of the oldest universities.|法蒂玛·菲赫里在非斯创立清真寺学校，是最古老的大学之一。|University of al-Qarawiyyin
+900|Igbo-Ukwu bronzes|伊博-乌库青铜器|Sophisticated bronzes are cast in Nigeria.|尼日利亚铸造精美的青铜器。|Igbo-Ukwu
+909|Fatimid Caliphate|法蒂玛王朝|The Shia Fatimid Caliphate is founded in Ifriqiya.|什叶派法蒂玛王朝在伊夫里基亚建立。|Fatimid Caliphate
+969|Cairo founded|开罗建城|The Fatimids conquer Egypt and found Cairo.|法蒂玛王朝征服埃及并建立开罗。|Cairo
+970|Al-Azhar University|爱资哈尔大学|Al-Azhar Mosque and university are founded in Cairo.|开罗爱资哈尔清真寺和大学建立。|Al-Azhar University
+1000|Ife bronze heads|伊费铜像|Yoruba Ife produces naturalistic bronze heads (12th–15th century).|约鲁巴的伊费制作写实铜像。|Ife Head
+1040|Almoravid dynasty|穆拉比特王朝|Berber Almoravids build an empire in northwest Africa and Spain.|柏柏尔人的穆拉比特王朝在西北非和西班牙建立帝国。|Almoravid dynasty
+1070|Marrakesh founded|马拉喀什建城|The Almoravids found Marrakesh.|穆拉比特王朝建立马拉喀什。|Marrakesh
+1121|Almohad Caliphate|穆瓦希德王朝|The Almohads rise in Morocco.|穆瓦希德王朝在摩洛哥兴起。|Almohad Caliphate
+1171|Saladin and the Ayyubids|萨拉丁与阿尤布王朝|Saladin ends the Fatimid Caliphate.|萨拉丁结束法蒂玛王朝。|Ayyubid dynasty
+1200|Lalibela churches|拉利贝拉岩石教堂|Rock-hewn churches are carved in Ethiopia.|埃塞俄比亚凿刻岩石教堂。|Rock-Hewn Churches, Lalibela
+1220|Kingdom of Mapungubwe|马蓬古布韦王国|Mapungubwe flourishes in southern Africa.|马蓬古布韦在南部非洲繁荣。|Kingdom of Mapungubwe
+1235|Mali Empire|马里帝国|Sundiata Keita founds the Mali Empire after the Battle of Kirina.|松迪亚塔·凯塔在基里纳战役后建立马里帝国。|Mali Empire
+1250|Mamluk Sultanate|马穆鲁克苏丹国|Mamluks seize power in Egypt.|马穆鲁克在埃及夺取政权。|Mamluk Sultanate
+1270|Solomonic dynasty|所罗门王朝|Yekuno Amlak founds Ethiopia's Solomonic dynasty.|耶库诺·阿姆拉克建立埃塞俄比亚所罗门王朝。|Solomonic dynasty
+1300|Great Zimbabwe|大津巴布韦|The stone city of Great Zimbabwe reaches its peak.|大津巴布韦石城达到鼎盛。|Great Zimbabwe
+1324|Mansa Musa's pilgrimage|曼萨·穆萨朝圣|Mali's ruler travels to Mecca with vast amounts of gold.|马里统治者携带大量黄金前往麦加。|Mansa Musa
+1327|Djinguereber Mosque|津加里贝尔清真寺|The great mud-brick mosque of Timbuktu is built.|廷巴克图的大型泥砖清真寺建成。|Djinguereber Mosque
+1352|Ibn Battuta in Mali|伊本·白图泰访问马里|The traveller Ibn Battuta visits the Mali Empire.|旅行家伊本·白图泰访问马里帝国。|Ibn Battuta
+1400|Kingdom of Kongo|刚果王国|The Kingdom of Kongo forms in central Africa (c. 1390).|刚果王国在中部非洲形成（约1390年）。|Kingdom of Kongo
+1415|Portuguese take Ceuta|葡萄牙攻占休达|Portugal's capture of Ceuta begins European expansion in Africa.|葡萄牙攻占休达，开启欧洲在非洲的扩张。|Conquest of Ceuta
+1418|Zheng He in East Africa|郑和到达东非|Zheng He's fleet reaches Malindi and Mogadishu.|郑和船队到达马林迪和摩加迪沙。|Zheng He
+1440|Benin Kingdom expansion|贝宁王国扩张|Oba Ewuare the Great expands the Kingdom of Benin.|奥巴埃瓦雷大帝扩张贝宁王国。|Ewuare
+1464|Songhai Empire|桑海帝国|Sunni Ali builds the Songhai Empire.|索尼·阿里建立桑海帝国。|Songhai Empire
+1482|Elmina Castle|埃尔米纳城堡|The Portuguese build a trading fort on the Gold Coast.|葡萄牙人在黄金海岸建立贸易堡垒。|Elmina Castle
+1488|Dias rounds the Cape|迪亚士绕过好望角|Bartolomeu Dias sails around the Cape of Good Hope.|巴尔托洛梅乌·迪亚士绕过好望角。|Bartolomeu Dias
+1498|Vasco da Gama in East Africa|达·伽马到达东非|Vasco da Gama visits Mombasa and Malindi on his way to India.|瓦斯科·达·伽马前往印度途中访问蒙巴萨和马林迪。|Vasco da Gama
+1526|Afonso I of Kongo protests slave trade|刚果国王抗议奴隶贸易|King Afonso I writes to Portugal protesting the slave trade.|阿方索一世致信葡萄牙抗议奴隶贸易。|Afonso I of Kongo
+1529|Ethiopian–Adal war|埃塞俄比亚-阿达尔战争|Ahmad ibn Ibrahim al-Ghazi invades Ethiopia.|艾哈迈德·伊本·易卜拉欣·加齐入侵埃塞俄比亚。|Ethiopian–Adal war
+1591|Battle of Tondibi|通迪比战役|Morocco defeats the Songhai Empire.|摩洛哥击败桑海帝国。|Battle of Tondibi
+1600|Atlantic slave trade|大西洋奴隶贸易|The transatlantic slave trade grows rapidly, eventually transporting about 12.5 million Africans.|跨大西洋奴隶贸易迅速扩大，最终约1250万非洲人被贩运。|Atlantic slave trade
+1624|Queen Nzinga|恩津加女王|Nzinga becomes ruler of Ndongo and resists the Portuguese.|恩津加成为恩东戈统治者，抵抗葡萄牙人。|Nzinga of Ndongo and Matamba
+1652|Cape Colony|开普殖民地|The Dutch East India Company founds Cape Town.|荷兰东印度公司建立开普敦。|Dutch Cape Colony
+1670|Ashanti Empire|阿散蒂帝国|Osei Tutu founds the Ashanti Empire.|奥塞·图图建立阿散蒂帝国。|Ashanti Empire
+1698|Omani Zanzibar|阿曼控制桑给巴尔|Oman expels the Portuguese from Mombasa and Zanzibar.|阿曼将葡萄牙人逐出蒙巴萨和桑给巴尔。|Fort Jesus
+1724|Kingdom of Dahomey conquers Allada|达荷美王国扩张|Dahomey expands and becomes a major slave-trading state.|达荷美扩张并成为主要奴隶贸易国。|Kingdom of Dahomey
+1798|French campaign in Egypt|拿破仑远征埃及|Napoleon invades Egypt; the Rosetta Stone is found.|拿破仑入侵埃及，发现罗塞塔石碑。|French campaign in Egypt and Syria
+1804|Sokoto Caliphate|索科托哈里发国|Usman dan Fodio launches a jihad and founds the Sokoto Caliphate.|奥斯曼·丹·福迪奥发动圣战，建立索科托哈里发国。|Sokoto Caliphate
+1805|Muhammad Ali of Egypt|穆罕默德·阿里|Muhammad Ali becomes ruler of Egypt and modernises it.|穆罕默德·阿里成为埃及统治者并推动现代化。|Muhammad Ali of Egypt
+1816|Shaka and the Zulu Kingdom|沙卡与祖鲁王国|Shaka builds the Zulu Kingdom.|沙卡建立祖鲁王国。|Shaka
+1822|Liberia founded|利比里亚建立|Freed American slaves settle in Liberia; it declares independence in 1847.|获释的美国奴隶定居利比里亚，1847年宣布独立。|Liberia
+1830|French conquest of Algeria|法国征服阿尔及利亚|France invades Algeria.|法国入侵阿尔及利亚。|French conquest of Algeria
+1835|Great Trek|大迁徙|Boer settlers move into the South African interior.|布尔人迁入南非内陆。|Great Trek
+1855|Livingstone at Victoria Falls|利文斯通到达维多利亚瀑布|David Livingstone reaches Victoria Falls.|大卫·利文斯通到达维多利亚瀑布。|David Livingstone
+1869|Suez Canal|苏伊士运河|The Suez Canal opens.|苏伊士运河通航。|Suez Canal
+1879|Anglo-Zulu War|英祖战争|The Zulu defeat the British at Isandlwana before losing the war.|祖鲁人在伊散德尔瓦纳击败英军，但最终战败。|Anglo-Zulu War
+1884|Berlin Conference|柏林会议|European powers set rules for partitioning Africa.|欧洲列强制定瓜分非洲的规则。|Berlin Conference
+1885|Congo Free State|刚果自由邦|Leopold II's brutal personal colony is created.|利奥波德二世建立残暴的私人殖民地。|Congo Free State
+1885|Mahdist capture of Khartoum|马赫迪攻陷喀土穆|Mahdist forces kill General Gordon.|马赫迪军队杀死戈登将军。|Siege of Khartoum
+1896|Battle of Adwa|阿杜瓦战役|Ethiopia defeats Italy and keeps its independence.|埃塞俄比亚击败意大利，保持独立。|Battle of Adwa
+1899|Second Boer War|第二次布尔战争|Britain fights the Boer republics.|英国与布尔共和国交战。|Second Boer War
+1904|Herero and Nama genocide|赫雷罗和纳马种族灭绝|German forces kill tens of thousands in Namibia.|德军在纳米比亚杀害数万人。|Herero and Nama genocide
+1910|Union of South Africa|南非联邦|The Union of South Africa is formed.|南非联邦成立。|Union of South Africa
+1912|African National Congress|非洲人国民大会|The ANC is founded.|非洲人国民大会成立。|African National Congress
+1922|Egyptian independence|埃及独立|Britain recognises Egypt's nominal independence.|英国承认埃及名义上独立。|Unilateral Declaration of Egyptian Independence
+1922|Tutankhamun's tomb|图坦卡蒙墓发现|Howard Carter discovers Tutankhamun's tomb.|霍华德·卡特发现图坦卡蒙墓。|Discovery of the tomb of Tutankhamun
+1935|Italian invasion of Ethiopia|意大利入侵埃塞俄比亚|Mussolini's Italy invades Ethiopia.|墨索里尼的意大利入侵埃塞俄比亚。|Second Italo-Ethiopian War
+1942|Battle of El Alamein|阿拉曼战役|British forces defeat Rommel in Egypt.|英军在埃及击败隆美尔。|Second Battle of El Alamein
+1948|Apartheid|种族隔离|South Africa's National Party introduces apartheid.|南非国民党推行种族隔离。|Apartheid
+1952|Egyptian revolution|埃及七月革命|Free Officers overthrow King Farouk.|自由军官组织推翻法鲁克国王。|Egyptian revolution of 1952
+1952|Mau Mau uprising|茅茅起义|Kenyans revolt against British rule.|肯尼亚人起义反抗英国统治。|Mau Mau rebellion
+1954|Algerian War|阿尔及利亚战争|Algeria's war of independence against France begins.|阿尔及利亚反抗法国的独立战争爆发。|Algerian War
+1956|Suez Crisis|苏伊士运河危机|Nasser nationalises the canal; Britain, France and Israel invade.|纳赛尔将运河国有化，英法以入侵。|Suez Crisis
+1957|Independence of Ghana|加纳独立|Ghana becomes the first sub-Saharan colony to gain independence.|加纳成为撒哈拉以南第一个独立的殖民地。|Ghana
+1960|Year of Africa|非洲独立年|Seventeen African countries become independent.|十七个非洲国家获得独立。|Year of Africa
+1960|Sharpeville massacre|沙佩维尔惨案|South African police kill 69 protesters.|南非警察杀害69名抗议者。|Sharpeville massacre
+1960|Congo Crisis|刚果危机|Turmoil follows Congo's independence; Lumumba is killed in 1961.|刚果独立后陷入动荡，卢蒙巴于1961年被杀。|Congo Crisis
+1962|Algerian independence|阿尔及利亚独立|Algeria becomes independent from France.|阿尔及利亚脱离法国独立。|Algerian independence referendum
+1963|Organisation of African Unity|非洲统一组织|The OAU is founded in Addis Ababa.|非洲统一组织在亚的斯亚贝巴成立。|Organisation of African Unity
+1964|Nelson Mandela imprisoned|曼德拉入狱|Mandela is sentenced to life imprisonment.|曼德拉被判终身监禁。|Rivonia Trial
+1967|Nigerian Civil War|尼日利亚内战|Biafra secedes; the war causes a devastating famine.|比夫拉宣布分离，战争导致严重饥荒。|Nigerian Civil War
+1970|Aswan High Dam|阿斯旺大坝|The Aswan High Dam is completed.|阿斯旺大坝建成。|Aswan Dam
+1974|Ethiopian Revolution|埃塞俄比亚革命|Haile Selassie is overthrown by the Derg.|海尔·塞拉西被德格推翻。|Ethiopian Revolution
+1975|Angolan Civil War|安哥拉内战|Angola and Mozambique become independent; Angola's civil war begins.|安哥拉和莫桑比克独立，安哥拉内战爆发。|Angolan Civil War
+1976|Soweto uprising|索韦托起义|South African students protest against apartheid education.|南非学生抗议种族隔离教育。|Soweto uprising
+1978|Camp David Accords|戴维营协议|Egypt and Israel agree to peace.|埃及与以色列达成和平。|Camp David Accords
+1980|Zimbabwe independence|津巴布韦独立|Rhodesia becomes Zimbabwe.|罗得西亚成为津巴布韦。|Zimbabwe
+1981|Assassination of Anwar Sadat|萨达特遇刺|Egyptian President Sadat is assassinated.|埃及总统萨达特遇刺。|Assassination of Anwar Sadat
+1983|Ethiopian famine|埃塞俄比亚大饥荒|A famine kills hundreds of thousands (1983–1985).|饥荒造成数十万人死亡（1983–1985年）。|1983–1985 famine in Ethiopia
+1990|Mandela released|曼德拉获释|Nelson Mandela is freed after 27 years.|纳尔逊·曼德拉在27年后获释。|Nelson Mandela
+1991|Somali Civil War|索马里内战|The Somali state collapses.|索马里国家崩溃。|Somali Civil War
+1993|Eritrean independence|厄立特里亚独立|Eritrea becomes independent from Ethiopia.|厄立特里亚脱离埃塞俄比亚独立。|Eritrea
+1994|Rwandan genocide|卢旺达种族灭绝|About 800,000 Tutsi and moderate Hutu are killed.|约80万图西族和温和派胡图族人被杀。|Rwandan genocide
+1994|End of apartheid|种族隔离结束|Mandela is elected president in South Africa's first free election.|曼德拉在南非首次自由选举中当选总统。|1994 South African general election
+1998|Second Congo War|第二次刚果战争|Africa's deadliest war since WWII begins.|二战以来非洲最致命的战争爆发。|Second Congo War
+2002|African Union|非洲联盟|The African Union replaces the OAU.|非洲联盟取代非洲统一组织。|African Union
+2003|War in Darfur|达尔富尔冲突|Conflict in Sudan's Darfur region kills hundreds of thousands.|苏丹达尔富尔冲突造成数十万人死亡。|War in Darfur
+2010|South Africa World Cup|南非世界杯|The first FIFA World Cup in Africa.|非洲首次举办世界杯。|2010 FIFA World Cup
+2010|Arab Spring begins|阿拉伯之春|Tunisia's revolution sparks uprisings across the Arab world.|突尼斯革命引发阿拉伯世界的起义浪潮。|Arab Spring
+2011|Egyptian revolution of 2011|2011年埃及革命|Hosni Mubarak is ousted.|胡斯尼·穆巴拉克被推翻。|Egyptian revolution of 2011
+2011|Libyan civil war|利比亚内战|Muammar Gaddafi is overthrown and killed.|穆阿迈尔·卡扎菲被推翻并被杀。|First Libyan Civil War
+2011|South Sudan independence|南苏丹独立|South Sudan becomes the world's newest country.|南苏丹成为世界上最新的国家。|South Sudan
+2014|Western African Ebola epidemic|西非埃博拉疫情|The largest Ebola outbreak kills over 11,000.|史上最大的埃博拉疫情造成一万一千多人死亡。|Western African Ebola epidemic
+2014|Chibok kidnapping|奇博克绑架事件|Boko Haram kidnaps 276 schoolgirls in Nigeria.|博科圣地在尼日利亚绑架276名女学生。|Chibok schoolgirls kidnapping
+2019|Sudanese revolution|苏丹革命|Omar al-Bashir is overthrown after mass protests.|大规模抗议后奥马尔·巴希尔被推翻。|Sudanese revolution
+2020|Tigray War|提格雷战争|War breaks out in Ethiopia's Tigray region.|埃塞俄比亚提格雷地区爆发战争。|Tigray war
+2023|Sudanese civil war|苏丹内战|Fighting erupts between the army and the Rapid Support Forces.|苏丹军队与快速支援部队爆发战斗。|Sudanese civil war (2023–present)
+2025|Grand Ethiopian Renaissance Dam inaugurated|复兴大坝启用|Africa's largest hydroelectric dam is inaugurated on the Blue Nile.|非洲最大的水电站在青尼罗河上落成启用。|Grand Ethiopian Renaissance Dam

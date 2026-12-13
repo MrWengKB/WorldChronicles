@@ -1,0 +1,318 @@
+-10000|End of the last ice age|末次冰期结束|Glaciers retreat from northern Europe; hunter-gatherers resettle the continent.|冰川从北欧退缩，狩猎采集者重新进入欧洲大陆。|Late Glacial Maximum
+-9600|Mesolithic Europe|欧洲中石器时代|Hunter-gatherers adapt to forests and coasts after the ice age.|冰期过后，狩猎采集者适应森林和海岸环境。|Mesolithic
+-7000|Neolithic farming reaches Europe|农业传入欧洲|Farming spreads from Anatolia into Greece and the Balkans.|农业从安纳托利亚传入希腊和巴尔干。|Neolithic Europe
+-6200|Lepenski Vir|莱彭斯基维尔|Mesolithic–Neolithic settlement on the Danube with unique fish-like sculptures.|多瑙河畔的中石器至新石器聚落，有独特的鱼形雕像。|Lepenski Vir
+-5500|Linear Pottery culture|线纹陶文化|The first farming culture of central Europe.|中欧第一个农业文化。|Linear Pottery culture
+-4500|Varna Necropolis|瓦尔纳墓地|Burials in Bulgaria contain the world's oldest worked gold.|保加利亚墓葬中出土世界上最古老的金器。|Varna Necropolis
+-4500|Cucuteni–Trypillia culture|库库特尼-特里波利文化|Large Neolithic settlements in Ukraine and Romania.|乌克兰和罗马尼亚的大型新石器聚落。|Cucuteni–Trypillia culture
+-3700|Knap of Howar and megaliths|欧洲巨石建筑|Megalithic tombs and monuments spread along Atlantic Europe.|巨石墓与巨石建筑在大西洋沿岸欧洲普及。|Megalith
+-3300|Ötzi the Iceman|冰人奥茨|A man dies in the Alps; his body is preserved in ice until 1991.|一名男子死于阿尔卑斯山，遗体保存在冰中直至1991年被发现。|Ötzi
+-3200|Newgrange|纽格兰奇|A passage tomb aligned with the winter solstice sunrise is built in Ireland.|爱尔兰建造与冬至日出对齐的通道墓。|Newgrange
+-3100|Skara Brae|斯卡拉布雷|A Neolithic village is built in Orkney, Scotland.|苏格兰奥克尼群岛建起新石器时代村落。|Skara Brae
+-3000|Stonehenge begun|巨石阵始建|Construction of Stonehenge begins in England.|英格兰开始建造巨石阵。|Stonehenge
+-2900|Corded Ware culture|绳纹陶文化|A culture linked to steppe migrations spreads across northern Europe.|与草原迁徙相关的文化遍布北欧。|Corded Ware culture
+-2700|Minoan civilisation|米诺斯文明|Bronze Age civilisation flourishes on Crete.|青铜时代文明在克里特岛繁荣。|Minoan civilization
+-2500|Stonehenge sarsens raised|巨石阵巨石竖立|The great sarsen stones of Stonehenge are erected.|巨石阵的大砂岩巨石被竖立起来。|Stonehenge
+-2800|Bell Beaker culture|钟杯文化|The Bell Beaker culture spreads across western Europe (c. 2800–1800 BCE).|钟杯文化遍及西欧。|Bell Beaker culture
+-1900|Palace of Knossos|克诺索斯王宫|The first palace at Knossos is built.|克诺索斯第一座王宫建成。|Knossos
+-1700|Únětice culture and Nebra sky disc|内布拉星盘|The Nebra sky disc, the oldest known depiction of the cosmos, is made in Germany (c. 1800–1600 BCE).|德国制成内布拉星盘，已知最早的天体图像。|Nebra sky disc
+-1600|Mycenaean Greece|迈锡尼文明|Mycenaean civilisation rises in mainland Greece.|迈锡尼文明在希腊本土兴起。|Mycenaean Greece
+-1600|Minoan eruption of Thera|锡拉火山爆发|A massive eruption devastates Santorini.|巨大的火山喷发摧毁圣托里尼岛。|Minoan eruption
+-1450|Linear B|线形文字B|Mycenaean Greeks write an early form of Greek in Linear B.|迈锡尼人用线形文字B书写早期希腊语。|Linear B
+-1250|Lion Gate of Mycenae|迈锡尼狮子门|The Lion Gate is built at Mycenae.|迈锡尼城修建狮子门。|Lion Gate
+-1250|Tollense valley battle|托伦瑟河谷战役|The earliest known large-scale battle in northern Europe takes place in Germany.|德国境内发生北欧已知最早的大规模战斗。|Tollense valley battlefield
+-1200|Late Bronze Age collapse|青铜时代晚期崩溃|Mycenaean palaces are destroyed; Greece enters a dark age.|迈锡尼宫殿被毁，希腊进入黑暗时代。|Late Bronze Age collapse
+-1200|Urnfield culture|骨灰瓮文化|Cremation in urns spreads across central Europe.|骨灰瓮葬俗遍及中欧。|Urnfield culture
+-1100|Greek Dark Ages|希腊黑暗时代|Writing disappears in Greece for several centuries.|文字在希腊消失数百年。|Greek Dark Ages
+-800|Hallstatt culture|哈尔施塔特文化|Early Iron Age Celtic culture centred in Austria.|以奥地利为中心的早期铁器时代凯尔特文化。|Hallstatt culture
+-776|First Olympic Games|第一届古代奥运会|The first recorded Olympic Games are held at Olympia.|奥林匹亚举行有记录的第一届奥运会。|Ancient Olympic Games
+-753|Founding of Rome|罗马建城|Traditional date of the founding of Rome by Romulus.|传说中罗慕路斯建立罗马城的年份。|Founding of Rome
+-750|Homer's epics|荷马史诗|The Iliad and the Odyssey are composed (8th century BCE).|《伊利亚特》和《奥德赛》成书（前8世纪）。|Homer
+-734|Greek colonisation|希腊殖民|Greeks found colonies across the Mediterranean, including Syracuse.|希腊人在地中海各地建立殖民地，包括叙拉古。|Greek colonisation
+-700|Etruscan civilisation|伊特鲁里亚文明|Etruscan city-states flourish in central Italy.|伊特鲁里亚城邦在意大利中部繁荣。|Etruscan civilization
+-621|Draco's laws|德拉古法典|Draco gives Athens its first written law code.|德拉古为雅典制定第一部成文法。|Draco (lawgiver)
+-594|Solon's reforms|梭伦改革|Solon reforms the Athenian constitution.|梭伦改革雅典政制。|Solon
+-585|Thales predicts an eclipse|泰勒斯预言日食|Thales of Miletus, the first Greek philosopher, reportedly predicts a solar eclipse.|首位希腊哲学家泰勒斯据说预言了一次日食。|Thales of Miletus
+-509|Roman Republic|罗马共和国建立|The Romans expel their last king and found the Republic.|罗马人驱逐末代国王，建立共和国。|Roman Republic
+-508|Cleisthenes' democracy|克里斯提尼改革|Cleisthenes introduces democracy in Athens.|克里斯提尼在雅典建立民主制度。|Cleisthenes
+-490|Battle of Marathon|马拉松战役|Athens defeats the Persian invasion at Marathon.|雅典在马拉松击败波斯入侵。|Battle of Marathon
+-480|Battles of Thermopylae and Salamis|温泉关与萨拉米斯海战|Spartans fall at Thermopylae; the Greek fleet defeats Persia at Salamis.|斯巴达人战死温泉关，希腊舰队在萨拉米斯击败波斯。|Battle of Salamis
+-479|Battle of Plataea|普拉提亚战役|The Greeks decisively defeat the Persian land army.|希腊联军决定性地击败波斯陆军。|Battle of Plataea
+-461|Age of Pericles|伯里克利时代|Pericles leads Athens in its golden age.|伯里克利领导雅典进入黄金时代。|Pericles
+-451|Twelve Tables|十二铜表法|Rome's first written law code is published.|罗马第一部成文法公布。|Twelve Tables
+-447|Parthenon|帕特农神庙|Construction of the Parthenon begins on the Acropolis.|雅典卫城开始建造帕特农神庙。|Parthenon
+-431|Peloponnesian War|伯罗奔尼撒战争|War between Athens and Sparta begins; Athens loses in 404 BCE.|雅典与斯巴达之间的战争爆发，前404年雅典战败。|Peloponnesian War
+-399|Trial of Socrates|苏格拉底受审|Socrates is condemned to death in Athens.|苏格拉底在雅典被判处死刑。|Trial of Socrates
+-390|Gauls sack Rome|高卢人洗劫罗马|Gauls under Brennus defeat the Romans and sack the city.|布伦努斯率领的高卢人击败罗马人并洗劫罗马城。|Battle of the Allia
+-387|Plato's Academy|柏拉图学园|Plato founds the Academy in Athens.|柏拉图在雅典创办学园。|Platonic Academy
+-338|Battle of Chaeronea|喀罗尼亚战役|Philip II of Macedon defeats Athens and Thebes.|马其顿腓力二世击败雅典和底比斯。|Battle of Chaeronea (338 BC)
+-336|Alexander the Great|亚历山大大帝即位|Alexander becomes king of Macedon.|亚历山大成为马其顿国王。|Alexander the Great
+-335|Aristotle's Lyceum|亚里士多德学园|Aristotle founds the Lyceum in Athens.|亚里士多德在雅典创立吕克昂学园。|Lyceum (classical)
+-312|Appian Way|阿庇亚大道|Construction of Rome's first great road begins.|罗马第一条大道开始修建。|Appian Way
+-300|Euclid's Elements|欧几里得《几何原本》|Euclid writes the Elements in Alexandria (c. 300 BCE).|欧几里得在亚历山大城写成《几何原本》。|Euclid's Elements
+-280|Pyrrhic War|皮洛士战争|Pyrrhus of Epirus wins costly victories over Rome.|伊庇鲁斯的皮洛士以惨重代价战胜罗马。|Pyrrhic War
+-264|First Punic War|第一次布匿战争|Rome and Carthage fight for Sicily.|罗马与迦太基争夺西西里。|First Punic War
+-218|Hannibal crosses the Alps|汉尼拔翻越阿尔卑斯山|Hannibal invades Italy with elephants in the Second Punic War.|第二次布匿战争中，汉尼拔率战象翻越阿尔卑斯山入侵意大利。|Hannibal's crossing of the Alps
+-216|Battle of Cannae|坎尼会战|Hannibal annihilates a Roman army.|汉尼拔歼灭一支罗马大军。|Battle of Cannae
+-212|Death of Archimedes|阿基米德之死|Archimedes is killed when Rome captures Syracuse.|罗马攻陷叙拉古，阿基米德遇害。|Archimedes
+-202|Battle of Zama|扎马战役|Scipio Africanus defeats Hannibal.|西庇阿击败汉尼拔。|Battle of Zama
+-146|Destruction of Carthage and Corinth|迦太基与科林斯被毁|Rome destroys Carthage and Corinth.|罗马摧毁迦太基和科林斯。|Third Punic War
+-133|Gracchi reforms|格拉古兄弟改革|Tiberius Gracchus proposes land reform and is killed.|提比略·格拉古提出土地改革后被杀。|Gracchi
+-100|Antikythera mechanism|安提基特拉机械|A Greek analogue computer for astronomy is made (c. 2nd–1st century BCE).|希腊人制作用于天文计算的模拟计算机。|Antikythera mechanism
+-73|Spartacus revolt|斯巴达克斯起义|The gladiator Spartacus leads a slave revolt.|角斗士斯巴达克斯领导奴隶起义。|Third Servile War
+-60|First Triumvirate|前三头同盟|Caesar, Pompey and Crassus form an alliance.|恺撒、庞培和克拉苏结成同盟。|First Triumvirate
+-58|Gallic Wars|高卢战争|Julius Caesar begins conquering Gaul.|尤利乌斯·恺撒开始征服高卢。|Gallic Wars
+-49|Caesar crosses the Rubicon|恺撒渡过卢比孔河|Caesar starts a civil war against Pompey.|恺撒发动对庞培的内战。|Crossing the Rubicon
+-46|Julian calendar|儒略历|Caesar introduces the Julian calendar.|恺撒颁行儒略历。|Julian calendar
+-44|Assassination of Julius Caesar|恺撒遇刺|Caesar is stabbed to death on the Ides of March.|恺撒在三月望日被刺身亡。|Assassination of Julius Caesar
+-31|Battle of Actium|亚克兴海战|Octavian defeats Antony and Cleopatra.|屋大维击败安东尼和克娄巴特拉。|Battle of Actium
+-27|Roman Empire|罗马帝国建立|Octavian becomes Augustus, the first Roman emperor.|屋大维获奥古斯都称号，成为第一位罗马皇帝。|Augustus
+9|Battle of the Teutoburg Forest|条顿堡森林战役|Germanic tribes destroy three Roman legions.|日耳曼部落歼灭三个罗马军团。|Battle of the Teutoburg Forest
+43|Roman conquest of Britain|罗马征服不列颠|Emperor Claudius invades Britain.|克劳狄乌斯皇帝入侵不列颠。|Roman conquest of Britain
+64|Great Fire of Rome|罗马大火|A fire destroys much of Rome under Nero.|尼禄统治时期大火烧毁罗马大部。|Great Fire of Rome
+79|Eruption of Vesuvius|维苏威火山爆发|Pompeii and Herculaneum are buried.|庞贝和赫库兰尼姆被掩埋。|Eruption of Mount Vesuvius in 79 AD
+80|Colosseum|罗马斗兽场|The Colosseum in Rome is completed.|罗马斗兽场建成。|Colosseum
+117|Greatest extent of Rome|罗马帝国疆域最大|Under Trajan the Roman Empire reaches its greatest size.|图拉真统治时期罗马帝国疆域达到最大。|Trajan
+122|Hadrian's Wall|哈德良长城|Construction of Hadrian's Wall in Britain begins.|不列颠开始修建哈德良长城。|Hadrian's Wall
+126|Pantheon|万神殿|Hadrian rebuilds the Pantheon in Rome.|哈德良重建罗马万神殿。|Pantheon, Rome
+165|Antonine Plague|安东尼瘟疫|A pandemic, possibly smallpox, ravages the empire.|可能是天花的大瘟疫席卷罗马帝国。|Antonine Plague
+180|Death of Marcus Aurelius|马可·奥勒留去世|The philosopher-emperor dies; the Pax Romana ends.|哲学家皇帝去世，罗马和平时代结束。|Marcus Aurelius
+212|Constitutio Antoniniana|安东尼努斯敕令|Caracalla grants citizenship to all free men in the empire.|卡拉卡拉授予帝国境内所有自由人公民权。|Constitutio Antoniniana
+235|Crisis of the Third Century|三世纪危机|Fifty years of civil war, invasion and economic collapse.|长达五十年的内战、入侵和经济崩溃。|Crisis of the Third Century
+284|Diocletian and the Tetrarchy|戴克里先与四帝共治|Diocletian reforms the empire and divides rule among four emperors.|戴克里先改革帝国，实行四帝共治。|Tetrarchy
+313|Edict of Milan|米兰敕令|Constantine and Licinius legalise Christianity.|君士坦丁与李锡尼承认基督教合法。|Edict of Milan
+325|First Council of Nicaea|第一次尼西亚公会议|The first ecumenical council defines Christian doctrine.|第一次大公会议确立基督教教义。|First Council of Nicaea
+330|Constantinople|君士坦丁堡|Constantine dedicates his new capital on the Bosporus.|君士坦丁在博斯普鲁斯海峡畔奠立新都。|Constantinople
+376|Goths cross the Danube|哥特人渡过多瑙河|Goths fleeing the Huns enter the Roman Empire.|躲避匈人的哥特人进入罗马帝国。|Gothic War (376–382)
+378|Battle of Adrianople|阿德里安堡战役|The Goths kill Emperor Valens.|哥特人杀死瓦伦斯皇帝。|Battle of Adrianople
+380|Christianity state religion|基督教成为国教|The Edict of Thessalonica makes Nicene Christianity the state religion.|帖撒罗尼迦敕令使尼西亚派基督教成为国教。|Edict of Thessalonica
+395|Division of the Roman Empire|罗马帝国分裂|The empire is permanently divided into East and West.|罗马帝国永久分为东西两部分。|Western Roman Empire
+410|Sack of Rome by the Visigoths|西哥特人洗劫罗马|Alaric's Visigoths sack Rome.|阿拉里克率领西哥特人洗劫罗马。|Sack of Rome (410)
+451|Battle of the Catalaunian Plains|沙隆战役|Romans and Visigoths halt Attila the Hun.|罗马人和西哥特人阻止匈人阿提拉。|Battle of the Catalaunian Plains
+476|Fall of the Western Roman Empire|西罗马帝国灭亡|Odoacer deposes Romulus Augustulus.|奥多亚塞废黜罗慕路斯·奥古斯都路斯。|Fall of the Western Roman Empire
+496|Baptism of Clovis|克洛维受洗|Frankish king Clovis I converts to Catholic Christianity.|法兰克国王克洛维一世皈依天主教。|Clovis I
+529|Benedictine Order|本笃会|Benedict of Nursia founds Monte Cassino.|努西亚的本笃创立卡西诺山修道院。|Benedict of Nursia
+529|Code of Justinian|查士丁尼法典|Justinian I issues the Corpus Juris Civilis.|查士丁尼一世颁布《民法大全》。|Corpus Juris Civilis
+537|Hagia Sophia|圣索菲亚大教堂|Justinian's great church in Constantinople is completed.|查士丁尼在君士坦丁堡修建的大教堂落成。|Hagia Sophia
+541|Plague of Justinian|查士丁尼瘟疫|The first known bubonic plague pandemic strikes the Mediterranean.|已知第一次鼠疫大流行袭击地中海。|Plague of Justinian
+568|Lombards invade Italy|伦巴第人入侵意大利|The Lombards conquer much of Italy.|伦巴第人征服意大利大部。|Lombards
+597|Augustine's mission to England|奥古斯丁传教英格兰|Augustine arrives in Kent to convert the Anglo-Saxons.|奥古斯丁抵达肯特向盎格鲁-撒克逊人传教。|Gregorian mission
+711|Umayyad conquest of Hispania|倭马亚征服西班牙|Muslim forces cross into Iberia and defeat the Visigoths.|穆斯林军队进入伊比利亚，击败西哥特人。|Umayyad conquest of Hispania
+718|Battle of Covadonga|科瓦东加战役|Asturian victory begins the Reconquista.|阿斯图里亚斯人获胜，收复失地运动开始。|Battle of Covadonga
+732|Battle of Tours|图尔战役|Charles Martel halts the Umayyad advance in France.|查理·马特在法国阻止倭马亚军队推进。|Battle of Tours
+751|Carolingian dynasty|加洛林王朝|Pepin the Short becomes king of the Franks.|矮子丕平成为法兰克国王。|Carolingian dynasty
+793|Viking raid on Lindisfarne|维京人袭击林迪斯法恩|The Viking Age begins with an attack on an English monastery.|维京人袭击英格兰修道院，维京时代开始。|Lindisfarne
+800|Charlemagne crowned emperor|查理曼加冕|Pope Leo III crowns Charlemagne emperor in Rome.|教皇利奥三世在罗马为查理曼加冕为皇帝。|Charlemagne
+843|Treaty of Verdun|凡尔登条约|The Carolingian Empire is divided into three kingdoms.|加洛林帝国一分为三。|Treaty of Verdun
+862|Rurik and the Rus'|留里克建立罗斯|Rurik founds the dynasty that rules the Rus'.|留里克建立统治罗斯的王朝。|Rurik
+863|Cyril and Methodius|西里尔与美多德|Missionaries bring Christianity and a Slavic alphabet to Moravia.|传教士将基督教和斯拉夫字母带到摩拉维亚。|Saints Cyril and Methodius
+874|Settlement of Iceland|冰岛定居|Norse settlers arrive in Iceland.|挪威人定居冰岛。|Settlement of Iceland
+911|Normandy founded|诺曼底建立|Rollo the Viking receives Normandy from the French king.|维京首领罗洛从法国国王处获得诺曼底。|Rollo
+930|Althing|冰岛议会|Iceland's parliament, one of the oldest, is founded.|冰岛议会成立，是最古老的议会之一。|Althing
+955|Battle of Lechfeld|莱希河战役|Otto I defeats the Magyars.|奥托一世击败马扎尔人。|Battle of Lechfeld
+962|Holy Roman Empire|神圣罗马帝国|Otto I is crowned emperor, founding the Holy Roman Empire.|奥托一世加冕为皇帝，神圣罗马帝国建立。|Holy Roman Empire
+966|Baptism of Poland|波兰受洗|Mieszko I converts to Christianity.|梅什科一世皈依基督教。|Baptism of Poland
+988|Christianisation of Kievan Rus'|罗斯受洗|Vladimir the Great converts Kievan Rus' to Christianity.|弗拉基米尔大公使基辅罗斯皈依基督教。|Christianization of Kievan Rus'
+1000|Kingdom of Hungary|匈牙利王国|Stephen I is crowned first king of Hungary.|斯蒂芬一世加冕为匈牙利第一位国王。|Stephen I of Hungary
+1054|East–West Schism|东西教会大分裂|The Catholic and Orthodox churches split.|天主教会与东正教会分裂。|East–West Schism
+1066|Battle of Hastings|黑斯廷斯战役|William of Normandy conquers England.|诺曼底公爵威廉征服英格兰。|Battle of Hastings
+1077|Walk to Canossa|卡诺莎之行|Emperor Henry IV submits to Pope Gregory VII.|皇帝亨利四世向教皇格列高利七世屈服。|Road to Canossa
+1086|Domesday Book|末日审判书|A great survey of England is completed.|英格兰土地大调查完成。|Domesday Book
+1088|University of Bologna|博洛尼亚大学|The oldest university in continuous operation is founded.|最古老的持续运作的大学创立。|University of Bologna
+1095|First Crusade called|第一次十字军东征|Pope Urban II calls for a crusade at Clermont.|教皇乌尔班二世在克莱蒙号召十字军东征。|First Crusade
+1163|Notre-Dame de Paris|巴黎圣母院|Construction of Notre-Dame Cathedral begins.|巴黎圣母院开始建造。|Notre-Dame de Paris
+1204|Sack of Constantinople|第四次十字军攻陷君士坦丁堡|The Fourth Crusade sacks Constantinople.|第四次十字军洗劫君士坦丁堡。|Sack of Constantinople
+1215|Magna Carta|大宪章|King John agrees to the Magna Carta.|约翰王签署大宪章。|Magna Carta
+1240|Mongols sack Kyiv|蒙古攻陷基辅|The Mongol invasion destroys Kyiv.|蒙古入侵摧毁基辅。|Siege of Kyiv (1240)
+1241|Battle of Mohi|蒂萨河之战|Mongols crush the Hungarian army.|蒙古军队击溃匈牙利军队。|Battle of Mohi
+1242|Battle on the Ice|冰湖之战|Alexander Nevsky defeats the Teutonic Knights.|亚历山大·涅夫斯基击败条顿骑士团。|Battle on the Ice
+1265|Summa Theologica|《神学大全》|Thomas Aquinas begins writing his masterwork.|托马斯·阿奎那开始撰写《神学大全》。|Summa Theologica
+1291|Swiss Confederacy|瑞士邦联|Three cantons form the Old Swiss Confederacy.|三个州结成旧瑞士邦联。|Federal Charter of 1291
+1320|Divine Comedy|《神曲》|Dante completes the Divine Comedy.|但丁完成《神曲》。|Divine Comedy
+1337|Hundred Years' War|英法百年战争|War between England and France begins.|英法之间的战争爆发。|Hundred Years' War
+1346|Battle of Crécy|克雷西会战|English longbowmen defeat the French.|英格兰长弓手击败法军。|Battle of Crécy
+1347|Black Death|黑死病|Plague arrives in Europe and kills a third or more of the population.|鼠疫传入欧洲，造成三分之一以上人口死亡。|Black Death
+1358|Hanseatic League|汉萨同盟|The Hanseatic League dominates northern European trade.|汉萨同盟主导北欧贸易。|Hanseatic League
+1378|Western Schism|天主教会大分裂|Rival popes claim the papacy.|多位教皇同时争夺教皇之位。|Western Schism
+1381|Peasants' Revolt|英格兰农民起义|English peasants rise against the poll tax.|英格兰农民起义反对人头税。|Peasants' Revolt
+1389|Battle of Kosovo|科索沃战役|Ottomans fight Serbs in a battle central to Serbian identity.|奥斯曼人与塞尔维亚人交战，成为塞尔维亚民族记忆的核心。|Battle of Kosovo
+1397|Kalmar Union|卡尔马联合|Denmark, Norway and Sweden unite under one monarch.|丹麦、挪威和瑞典在一位君主下联合。|Kalmar Union
+1410|Battle of Grunwald|格伦瓦尔德之战|Poland-Lithuania defeats the Teutonic Order.|波兰立陶宛联军击败条顿骑士团。|Battle of Grunwald
+1415|Battle of Agincourt|阿金库尔战役|Henry V defeats the French.|亨利五世击败法军。|Battle of Agincourt
+1429|Joan of Arc relieves Orléans|贞德解奥尔良之围|Joan of Arc leads the French to victory.|圣女贞德率法军获胜。|Joan of Arc
+1436|Florence Cathedral dome|佛罗伦萨大教堂穹顶|Brunelleschi's dome is completed.|布鲁内莱斯基设计的穹顶完工。|Florence Cathedral
+1440|Printing press|古腾堡印刷机|Johannes Gutenberg develops the movable-type printing press (c. 1440).|约翰内斯·古腾堡发明活字印刷机（约1440年）。|Printing press
+1453|Fall of Constantinople|君士坦丁堡陷落|The Ottomans capture Constantinople, ending the Byzantine Empire.|奥斯曼帝国攻陷君士坦丁堡，拜占庭帝国灭亡。|Fall of Constantinople
+1455|Wars of the Roses|玫瑰战争|English civil wars between York and Lancaster begin.|约克家族与兰开斯特家族之间的内战爆发。|Wars of the Roses
+1455|Gutenberg Bible|古腾堡圣经|The first major book printed in Europe.|欧洲印刷的第一部重要书籍。|Gutenberg Bible
+1478|Spanish Inquisition|西班牙宗教裁判所|Ferdinand and Isabella establish the Inquisition.|费尔南多和伊莎贝拉设立宗教裁判所。|Spanish Inquisition
+1480|Great Stand on the Ugra River|乌格拉河对峙|Muscovy throws off Mongol rule.|莫斯科公国摆脱蒙古统治。|Great Stand on the Ugra River
+1492|Fall of Granada|格拉纳达陷落|Spain conquers the last Muslim kingdom in Iberia.|西班牙征服伊比利亚最后一个穆斯林王国。|Fall of Granada
+1498|The Last Supper|《最后的晚餐》|Leonardo da Vinci completes The Last Supper.|达·芬奇完成《最后的晚餐》。|The Last Supper (Leonardo)
+1503|Mona Lisa|《蒙娜丽莎》|Leonardo begins painting the Mona Lisa.|达·芬奇开始创作《蒙娜丽莎》。|Mona Lisa
+1512|Sistine Chapel ceiling|西斯廷礼拜堂天顶画|Michelangelo completes the Sistine Chapel ceiling.|米开朗基罗完成西斯廷礼拜堂天顶画。|Sistine Chapel ceiling
+1513|The Prince|《君主论》|Machiavelli writes The Prince.|马基雅维利写成《君主论》。|The Prince
+1516|Utopia|《乌托邦》|Thomas More publishes Utopia.|托马斯·莫尔出版《乌托邦》。|Utopia (book)
+1517|Ninety-five Theses|九十五条论纲|Martin Luther starts the Protestant Reformation.|马丁·路德发起宗教改革。|Ninety-five Theses
+1521|Diet of Worms|沃尔姆斯会议|Luther refuses to recant and is declared an outlaw.|路德拒绝认错，被宣布为法外之人。|Diet of Worms
+1526|Battle of Mohács|莫哈奇战役|The Ottomans crush Hungary.|奥斯曼帝国击溃匈牙利。|Battle of Mohács
+1527|Sack of Rome|罗马之劫|Imperial troops of Charles V sack Rome.|查理五世的军队洗劫罗马。|Sack of Rome (1527)
+1529|Siege of Vienna|维也纳之围|The Ottomans fail to take Vienna.|奥斯曼帝国围攻维也纳失败。|Siege of Vienna
+1534|Act of Supremacy|至尊法案|Henry VIII breaks with Rome and heads the Church of England.|亨利八世与罗马决裂，成为英格兰教会领袖。|Acts of Supremacy
+1543|Copernican heliocentrism|哥白尼日心说|Copernicus publishes On the Revolutions of the Heavenly Spheres.|哥白尼出版《天体运行论》。|De revolutionibus orbium coelestium
+1545|Council of Trent|特伦托会议|The Catholic Counter-Reformation begins.|天主教反宗教改革开始。|Council of Trent
+1547|Ivan the Terrible crowned tsar|伊凡雷帝加冕沙皇|Ivan IV becomes the first Tsar of all Russia.|伊凡四世成为第一位全俄罗斯沙皇。|Ivan the Terrible
+1555|Peace of Augsburg|奥格斯堡和约|Lutheranism is recognised in the Holy Roman Empire.|路德宗在神圣罗马帝国获得承认。|Peace of Augsburg
+1558|Elizabeth I|伊丽莎白一世即位|Elizabeth I becomes Queen of England.|伊丽莎白一世成为英格兰女王。|Elizabeth I
+1569|Polish–Lithuanian Commonwealth|波兰立陶宛联邦|The Union of Lublin creates the Commonwealth.|卢布林联合建立波兰立陶宛联邦。|Union of Lublin
+1571|Battle of Lepanto|勒班陀战役|A Holy League fleet defeats the Ottoman navy.|神圣同盟舰队击败奥斯曼海军。|Battle of Lepanto
+1572|St. Bartholomew's Day massacre|圣巴托洛缪大屠杀|Thousands of French Huguenots are killed.|数千名法国胡格诺派教徒被杀。|St. Bartholomew's Day massacre
+1581|Dutch independence|荷兰独立|The Act of Abjuration declares Dutch independence from Spain.|《誓绝法案》宣布荷兰脱离西班牙独立。|Act of Abjuration
+1582|Gregorian calendar|格里高利历|Pope Gregory XIII introduces the Gregorian calendar.|教皇格列高利十三世颁行格里高利历。|Gregorian calendar
+1588|Spanish Armada|西班牙无敌舰队|England defeats the Spanish Armada.|英格兰击败西班牙无敌舰队。|Spanish Armada
+1598|Edict of Nantes|南特敕令|Henry IV grants toleration to Huguenots.|亨利四世给予胡格诺派宗教宽容。|Edict of Nantes
+1600|Hamlet|《哈姆雷特》|Shakespeare writes Hamlet (c. 1600).|莎士比亚写成《哈姆雷特》（约1600年）。|Hamlet
+1602|Dutch East India Company|荷兰东印度公司|The VOC, the first publicly traded company, is founded.|第一家公开上市的公司荷兰东印度公司成立。|Dutch East India Company
+1605|Don Quixote|《堂吉诃德》|Cervantes publishes Don Quixote.|塞万提斯出版《堂吉诃德》。|Don Quixote
+1609|Galileo's telescope|伽利略的望远镜|Galileo turns a telescope to the sky.|伽利略用望远镜观测天空。|Galileo Galilei
+1613|Romanov dynasty|罗曼诺夫王朝|Michael Romanov becomes tsar, ending the Time of Troubles.|米哈伊尔·罗曼诺夫成为沙皇，结束混乱时期。|House of Romanov
+1618|Thirty Years' War|三十年战争|The Defenestration of Prague starts a devastating war.|布拉格掷窗事件引发一场毁灭性战争。|Thirty Years' War
+1628|Harvey and blood circulation|哈维发现血液循环|William Harvey describes the circulation of blood.|威廉·哈维描述血液循环。|William Harvey
+1642|English Civil War|英国内战|War breaks out between King Charles I and Parliament.|国王查理一世与议会之间爆发战争。|English Civil War
+1648|Peace of Westphalia|威斯特伐利亚和约|The Thirty Years' War ends; the modern state system emerges.|三十年战争结束，近代国家体系形成。|Peace of Westphalia
+1649|Execution of Charles I|查理一世被处决|England becomes a republic under Cromwell.|英格兰在克伦威尔领导下成为共和国。|Execution of Charles I
+1660|Restoration|斯图亚特王朝复辟|Charles II restores the English monarchy.|查理二世恢复英格兰君主制。|Stuart Restoration
+1665|Great Plague of London|伦敦大瘟疫|Plague kills about a quarter of London's population.|鼠疫造成伦敦约四分之一人口死亡。|Great Plague of London
+1666|Great Fire of London|伦敦大火|A fire destroys much of the City of London.|大火烧毁伦敦城大部。|Great Fire of London
+1682|Peter the Great|彼得大帝|Peter I becomes tsar and later modernises Russia.|彼得一世成为沙皇，后来推动俄国现代化。|Peter the Great
+1682|Palace of Versailles|凡尔赛宫|Louis XIV moves his court to Versailles.|路易十四将宫廷迁往凡尔赛。|Palace of Versailles
+1683|Battle of Vienna|维也纳之战|Jan III Sobieski relieves Vienna from the Ottomans.|扬三世·索别斯基解维也纳之围。|Battle of Vienna
+1687|Newton's Principia|牛顿《原理》|Isaac Newton publishes his laws of motion and gravitation.|艾萨克·牛顿发表运动定律和万有引力定律。|Philosophiæ Naturalis Principia Mathematica
+1688|Glorious Revolution|光荣革命|William III and Mary II replace James II.|威廉三世和玛丽二世取代詹姆斯二世。|Glorious Revolution
+1689|Bill of Rights|权利法案|Parliament limits the powers of the English monarch.|议会限制英国君主的权力。|Bill of Rights 1689
+1701|War of the Spanish Succession|西班牙王位继承战争|European powers fight over the Spanish throne.|欧洲列强争夺西班牙王位。|War of the Spanish Succession
+1703|Saint Petersburg founded|圣彼得堡建城|Peter the Great founds his new capital.|彼得大帝建立新都。|Saint Petersburg
+1707|Acts of Union|联合法案|England and Scotland unite as Great Britain.|英格兰与苏格兰合并为大不列颠。|Acts of Union 1707
+1709|Battle of Poltava|波尔塔瓦战役|Russia defeats Sweden.|俄国击败瑞典。|Battle of Poltava
+1712|Newcomen steam engine|纽科门蒸汽机|Thomas Newcomen builds the first practical steam engine.|托马斯·纽科门制造第一台实用蒸汽机。|Newcomen atmospheric engine
+1740|War of the Austrian Succession|奥地利王位继承战争|Frederick the Great seizes Silesia.|腓特烈大帝夺取西里西亚。|War of the Austrian Succession
+1751|Encyclopédie|《百科全书》|Diderot and d'Alembert begin publishing the Encyclopédie.|狄德罗和达朗贝尔开始出版《百科全书》。|Encyclopédie
+1755|Lisbon earthquake|里斯本大地震|An earthquake and tsunami destroy Lisbon.|地震和海啸摧毁里斯本。|1755 Lisbon earthquake
+1756|Seven Years' War|七年战争|A global war among the great powers begins.|列强之间的全球性战争爆发。|Seven Years' War
+1762|Catherine the Great|叶卡捷琳娜大帝|Catherine II becomes Empress of Russia.|叶卡捷琳娜二世成为俄国女皇。|Catherine the Great
+1762|The Social Contract|《社会契约论》|Rousseau publishes The Social Contract.|卢梭出版《社会契约论》。|The Social Contract
+1769|Watt's steam engine|瓦特改良蒸汽机|James Watt patents his improved steam engine.|詹姆斯·瓦特为改良的蒸汽机申请专利。|Watt steam engine
+1772|First Partition of Poland|第一次瓜分波兰|Russia, Prussia and Austria seize Polish territory.|俄国、普鲁士和奥地利瓜分波兰领土。|First Partition of Poland
+1776|The Wealth of Nations|《国富论》|Adam Smith publishes The Wealth of Nations.|亚当·斯密出版《国富论》。|The Wealth of Nations
+1789|French Revolution|法国大革命|The storming of the Bastille begins the French Revolution.|攻占巴士底狱，法国大革命开始。|French Revolution
+1789|Declaration of the Rights of Man|《人权宣言》|The National Assembly adopts the Declaration.|国民议会通过《人权和公民权宣言》。|Declaration of the Rights of Man and of the Citizen
+1793|Execution of Louis XVI|路易十六被处决|Louis XVI is guillotined; the Reign of Terror follows.|路易十六被送上断头台，随后恐怖统治开始。|Execution of Louis XVI
+1795|Third Partition of Poland|第三次瓜分波兰|Poland disappears from the map.|波兰从地图上消失。|Third Partition of Poland
+1796|Smallpox vaccine|天花疫苗|Edward Jenner develops the smallpox vaccine.|爱德华·詹纳研制出天花疫苗。|Edward Jenner
+1799|Coup of 18 Brumaire|雾月政变|Napoleon Bonaparte seizes power.|拿破仑·波拿巴夺取政权。|Coup of 18 Brumaire
+1804|Napoleonic Code|拿破仑法典|Napoleon crowns himself emperor and issues the Civil Code.|拿破仑加冕为皇帝并颁布民法典。|Napoleonic Code
+1805|Battle of Trafalgar|特拉法加海战|Nelson's fleet defeats France and Spain.|纳尔逊舰队击败法西联合舰队。|Battle of Trafalgar
+1805|Battle of Austerlitz|奥斯特里茨战役|Napoleon defeats Austria and Russia.|拿破仑击败奥俄联军。|Battle of Austerlitz
+1806|End of the Holy Roman Empire|神圣罗马帝国解体|Francis II dissolves the Holy Roman Empire.|弗朗茨二世解散神圣罗马帝国。|Dissolution of the Holy Roman Empire
+1812|French invasion of Russia|拿破仑侵俄|Napoleon's Grande Armée is destroyed in Russia.|拿破仑大军在俄国覆灭。|French invasion of Russia
+1814|Congress of Vienna|维也纳会议|European powers redraw the map after Napoleon.|欧洲列强在拿破仑战败后重划版图。|Congress of Vienna
+1815|Battle of Waterloo|滑铁卢战役|Napoleon is finally defeated.|拿破仑最终战败。|Battle of Waterloo
+1821|Greek War of Independence|希腊独立战争|Greeks revolt against Ottoman rule.|希腊人起义反抗奥斯曼统治。|Greek War of Independence
+1825|Stockton and Darlington Railway|斯托克顿-达灵顿铁路|The first public steam railway opens.|第一条公共蒸汽铁路开通。|Stockton and Darlington Railway
+1830|July Revolution|七月革命|The French overthrow Charles X.|法国人推翻查理十世。|July Revolution
+1830|Belgian Revolution|比利时革命|Belgium gains independence from the Netherlands.|比利时脱离荷兰独立。|Belgian Revolution
+1833|Slavery Abolition Act|废奴法案|Britain abolishes slavery in most of its empire.|英国在其大部分殖民地废除奴隶制。|Slavery Abolition Act 1833
+1837|Victorian era|维多利亚时代|Victoria becomes Queen of the United Kingdom.|维多利亚成为英国女王。|Queen Victoria
+1845|Great Famine in Ireland|爱尔兰大饥荒|Potato blight causes mass starvation and emigration.|马铃薯枯萎病导致大规模饥荒和移民。|Great Famine (Ireland)
+1848|Revolutions of 1848|1848年革命|Revolutions sweep across Europe.|革命席卷欧洲。|Revolutions of 1848
+1848|The Communist Manifesto|《共产党宣言》|Marx and Engels publish the Manifesto.|马克思和恩格斯发表《共产党宣言》。|The Communist Manifesto
+1851|Great Exhibition|万国工业博览会|London hosts the first world's fair in the Crystal Palace.|伦敦水晶宫举办第一届世界博览会。|Great Exhibition
+1853|Crimean War|克里米亚战争|Britain, France and the Ottomans fight Russia.|英国、法国和奥斯曼帝国对俄国作战。|Crimean War
+1859|On the Origin of Species|《物种起源》|Charles Darwin publishes his theory of evolution.|查尔斯·达尔文发表进化论。|On the Origin of Species
+1861|Unification of Italy|意大利统一|The Kingdom of Italy is proclaimed.|意大利王国宣告成立。|Italian unification
+1861|Emancipation of the serfs|俄国农奴制改革|Alexander II abolishes serfdom in Russia.|亚历山大二世废除俄国农奴制。|Emancipation reform of 1861
+1863|London Underground|伦敦地铁|The world's first underground railway opens.|世界第一条地下铁路开通。|London Underground
+1864|International Committee of the Red Cross|红十字会|The first Geneva Convention is signed.|第一部日内瓦公约签署。|First Geneva Convention
+1867|Das Kapital|《资本论》|Karl Marx publishes the first volume of Capital.|卡尔·马克思出版《资本论》第一卷。|Das Kapital
+1867|Austria-Hungary|奥匈帝国|The Austro-Hungarian Compromise creates a dual monarchy.|奥匈协议建立二元君主国。|Austro-Hungarian Compromise of 1867
+1869|Periodic table|元素周期表|Dmitri Mendeleev publishes the periodic table.|德米特里·门捷列夫发表元素周期表。|Periodic table
+1870|Franco-Prussian War|普法战争|Prussia defeats France.|普鲁士击败法国。|Franco-Prussian War
+1871|German Empire|德意志帝国|Germany is unified under Wilhelm I.|德国在威廉一世统治下统一。|Unification of Germany
+1871|Paris Commune|巴黎公社|A revolutionary government briefly rules Paris.|革命政府短暂统治巴黎。|Paris Commune
+1878|Congress of Berlin|柏林会议|Serbia, Montenegro and Romania gain independence.|塞尔维亚、黑山和罗马尼亚获得独立。|Congress of Berlin
+1885|Benz Patent-Motorwagen|奔驰汽车|Karl Benz builds the first practical automobile.|卡尔·本茨制造第一辆实用汽车。|Benz Patent-Motorwagen
+1889|Eiffel Tower|埃菲尔铁塔|The Eiffel Tower opens for the Paris World's Fair.|埃菲尔铁塔为巴黎世博会落成。|Eiffel Tower
+1895|Discovery of X-rays|发现X射线|Wilhelm Röntgen discovers X-rays.|威廉·伦琴发现X射线。|X-ray
+1896|First modern Olympics|第一届现代奥运会|The first modern Olympics are held in Athens.|第一届现代奥运会在雅典举行。|1896 Summer Olympics
+1898|Discovery of radium|发现镭|Marie and Pierre Curie discover radium and polonium.|玛丽·居里和皮埃尔·居里发现镭和钋。|Marie Curie
+1901|First Nobel Prizes|首届诺贝尔奖|The first Nobel Prizes are awarded.|首届诺贝尔奖颁发。|Nobel Prize
+1905|Russian Revolution of 1905|1905年俄国革命|Bloody Sunday sparks revolution in Russia.|流血星期日引发俄国革命。|Russian Revolution of 1905
+1905|Special relativity|狭义相对论|Albert Einstein publishes special relativity.|阿尔伯特·爱因斯坦发表狭义相对论。|Special relativity
+1912|Sinking of the Titanic|泰坦尼克号沉没|The RMS Titanic sinks on its maiden voyage.|泰坦尼克号在首航中沉没。|Titanic
+1912|Balkan Wars|巴尔干战争|Balkan states fight the Ottoman Empire and each other.|巴尔干国家与奥斯曼帝国及相互之间交战。|Balkan Wars
+1914|World War I|第一次世界大战|The assassination of Archduke Franz Ferdinand leads to world war.|斐迪南大公遇刺引发世界大战。|World War I
+1916|Battle of the Somme|索姆河战役|One of the bloodiest battles of World War I.|第一次世界大战中最血腥的战役之一。|Battle of the Somme
+1916|Easter Rising|复活节起义|Irish republicans rise in Dublin.|爱尔兰共和派在都柏林起义。|Easter Rising
+1917|Russian Revolution|俄国革命|The tsar abdicates; the Bolsheviks seize power in October.|沙皇退位，布尔什维克在十月夺取政权。|Russian Revolution
+1918|Armistice of 11 November 1918|一战停战|Fighting on the Western Front ends.|西线战斗结束。|Armistice of 11 November 1918
+1918|Spanish flu|西班牙流感|A flu pandemic kills tens of millions worldwide.|流感大流行在全球造成数千万人死亡。|Spanish flu
+1919|Treaty of Versailles|《凡尔赛和约》|The peace treaty with Germany is signed.|对德和约签署。|Treaty of Versailles
+1920|League of Nations|国际联盟|The League of Nations is founded.|国际联盟成立。|League of Nations
+1922|Soviet Union|苏联成立|The Union of Soviet Socialist Republics is formed.|苏维埃社会主义共和国联盟成立。|Soviet Union
+1922|March on Rome|向罗马进军|Mussolini comes to power in Italy.|墨索里尼在意大利掌权。|March on Rome
+1922|Irish Free State|爱尔兰自由邦|Most of Ireland becomes self-governing.|爱尔兰大部分地区实现自治。|Irish Free State
+1928|Discovery of penicillin|发现青霉素|Alexander Fleming discovers penicillin.|亚历山大·弗莱明发现青霉素。|Penicillin
+1932|Holodomor|乌克兰大饥荒|A man-made famine kills millions in Soviet Ukraine.|人为饥荒在苏联乌克兰造成数百万人死亡。|Holodomor
+1933|Hitler comes to power|希特勒上台|Adolf Hitler becomes Chancellor of Germany.|阿道夫·希特勒成为德国总理。|Adolf Hitler's rise to power
+1936|Spanish Civil War|西班牙内战|Franco's nationalists rebel against the Republic.|佛朗哥的国民军起兵反对共和国。|Spanish Civil War
+1937|Great Purge|大清洗|Stalin's terror peaks.|斯大林的恐怖统治达到顶峰。|Great Purge
+1938|Munich Agreement|慕尼黑协定|Britain and France allow Germany to annex the Sudetenland.|英法允许德国吞并苏台德地区。|Munich Agreement
+1938|Kristallnacht|水晶之夜|A Nazi pogrom against Jews across Germany.|纳粹在德国各地对犹太人发动迫害。|Kristallnacht
+1939|Invasion of Poland|入侵波兰|Germany invades Poland, starting World War II in Europe.|德国入侵波兰，欧洲第二次世界大战爆发。|Invasion of Poland
+1940|Fall of France|法国沦陷|Germany conquers France; the Battle of Britain follows.|德国征服法国，随后爆发不列颠之战。|Battle of France
+1941|Operation Barbarossa|巴巴罗萨行动|Germany invades the Soviet Union.|德国入侵苏联。|Operation Barbarossa
+1942|The Holocaust|纳粹大屠杀|The Nazis implement the "Final Solution", murdering six million Jews.|纳粹实施“最终解决方案”，屠杀六百万犹太人。|The Holocaust
+1942|Battle of Stalingrad|斯大林格勒战役|The Soviet victory turns the tide of the war.|苏军胜利扭转战局。|Battle of Stalingrad
+1944|D-Day|诺曼底登陆|Allied forces land in Normandy.|盟军在诺曼底登陆。|Normandy landings
+1945|End of World War II in Europe|欧战胜利|Germany surrenders on 8 May.|德国于5月8日投降。|Victory in Europe Day
+1945|Yalta Conference|雅尔塔会议|Churchill, Roosevelt and Stalin plan postwar Europe.|丘吉尔、罗斯福和斯大林规划战后欧洲。|Yalta Conference
+1946|Iron Curtain speech|铁幕演说|Churchill describes the division of Europe.|丘吉尔描述欧洲的分裂。|Iron Curtain
+1948|Berlin Blockade|柏林封锁|The Soviets blockade West Berlin; the Allies respond with an airlift.|苏联封锁西柏林，盟国以空运回应。|Berlin Blockade
+1949|NATO founded|北约成立|The North Atlantic Treaty Organization is formed.|北大西洋公约组织成立。|NATO
+1949|Division of Germany|德国分裂|West and East Germany are founded.|西德和东德成立。|West Germany
+1953|Discovery of DNA structure|DNA双螺旋结构|Watson and Crick describe the double helix.|沃森和克里克描述双螺旋结构。|Molecular structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid
+1955|Warsaw Pact|华沙条约组织|The Soviet bloc forms a military alliance.|苏联集团组建军事同盟。|Warsaw Pact
+1956|Hungarian Revolution|匈牙利革命|A Hungarian uprising is crushed by Soviet tanks.|匈牙利起义被苏联坦克镇压。|Hungarian Revolution of 1956
+1957|Treaty of Rome|罗马条约|The European Economic Community is founded.|欧洲经济共同体成立。|Treaty of Rome
+1957|Sputnik 1|斯普特尼克1号|The Soviet Union launches the first artificial satellite.|苏联发射第一颗人造卫星。|Sputnik 1
+1961|Yuri Gagarin|加加林进入太空|Gagarin becomes the first human in space.|加加林成为进入太空的第一人。|Yuri Gagarin
+1961|Berlin Wall|柏林墙|East Germany builds the Berlin Wall.|东德修建柏林墙。|Berlin Wall
+1968|Prague Spring|布拉格之春|Warsaw Pact forces crush Czechoslovak reforms.|华约军队镇压捷克斯洛伐克改革。|Prague Spring
+1968|May 68|五月风暴|Student and worker protests paralyse France.|学生和工人抗议使法国陷入瘫痪。|May 68
+1975|Death of Franco|佛朗哥去世|Spain begins its transition to democracy.|西班牙开始向民主过渡。|Spanish transition to democracy
+1980|Solidarity|团结工会|Polish workers form the Solidarity trade union.|波兰工人成立团结工会。|Solidarity (Polish trade union)
+1986|Chernobyl disaster|切尔诺贝利核事故|A nuclear reactor explodes in Soviet Ukraine.|苏联乌克兰的核反应堆爆炸。|Chernobyl disaster
+1989|Fall of the Berlin Wall|柏林墙倒塌|The Berlin Wall falls; communist regimes collapse across Eastern Europe.|柏林墙倒塌，东欧共产党政权纷纷垮台。|Fall of the Berlin Wall
+1989|World Wide Web|万维网|Tim Berners-Lee proposes the World Wide Web at CERN.|蒂姆·伯纳斯-李在欧洲核子研究中心提出万维网。|World Wide Web
+1990|German reunification|两德统一|East and West Germany reunite.|东德与西德统一。|German reunification
+1991|Dissolution of the Soviet Union|苏联解体|The Soviet Union breaks up into 15 states.|苏联解体为15个国家。|Dissolution of the Soviet Union
+1991|Yugoslav Wars|南斯拉夫战争|Yugoslavia breaks up amid war.|南斯拉夫在战争中解体。|Yugoslav Wars
+1993|European Union|欧盟成立|The Maastricht Treaty creates the European Union.|《马斯特里赫特条约》建立欧洲联盟。|Maastricht Treaty
+1995|Srebrenica massacre|斯雷布雷尼察屠杀|Bosnian Serb forces kill about 8,000 Bosniak men and boys.|波黑塞族武装杀害约八千名波什尼亚克男性。|Srebrenica massacre
+1998|Good Friday Agreement|贝尔法斯特协议|Peace agreement ends the Troubles in Northern Ireland.|和平协议结束北爱尔兰冲突。|Good Friday Agreement
+1999|Euro introduced|欧元诞生|The euro is introduced as an accounting currency; notes follow in 2002.|欧元作为记账货币推出，2002年发行纸币。|Euro
+2004|EU enlargement|欧盟东扩|Ten countries, mostly in Central and Eastern Europe, join the EU.|十个国家（主要来自中东欧）加入欧盟。|2004 enlargement of the European Union
+2008|Large Hadron Collider|大型强子对撞机|The world's largest particle accelerator starts up at CERN.|世界最大的粒子加速器在欧洲核子研究中心启动。|Large Hadron Collider
+2010|European debt crisis|欧债危机|Greece receives the first bailout of the eurozone crisis.|希腊获得欧元区危机中的第一笔救助。|Euro area crisis
+2012|Higgs boson discovered|发现希格斯玻色子|CERN announces the discovery of the Higgs boson.|欧洲核子研究中心宣布发现希格斯玻色子。|Higgs boson
+2014|Annexation of Crimea|克里米亚危机|Russia annexes Crimea from Ukraine.|俄罗斯吞并乌克兰的克里米亚。|Annexation of Crimea by the Russian Federation
+2015|European migrant crisis|欧洲难民危机|Over a million refugees and migrants reach Europe.|逾百万难民和移民抵达欧洲。|2015 European migrant crisis
+2016|Brexit referendum|英国脱欧公投|The UK votes to leave the EU; it leaves in 2020.|英国公投决定脱离欧盟，2020年正式脱欧。|2016 United Kingdom European Union membership referendum
+2019|Notre-Dame fire|巴黎圣母院大火|A fire destroys the cathedral's roof and spire.|大火烧毁大教堂的屋顶和尖塔。|Notre-Dame de Paris fire
+2020|Brexit|英国脱欧|The United Kingdom leaves the European Union.|英国正式脱离欧盟。|Brexit
+2022|Russian invasion of Ukraine|俄罗斯入侵乌克兰|Russia launches a full-scale invasion of Ukraine.|俄罗斯全面入侵乌克兰。|Russian invasion of Ukraine
+2022|Death of Elizabeth II|伊丽莎白二世去世|Queen Elizabeth II dies after 70 years on the throne.|伊丽莎白二世在位70年后去世。|Death and state funeral of Elizabeth II
+2023|Finland joins NATO|芬兰加入北约|Finland becomes NATO's 31st member; Sweden follows in 2024.|芬兰成为北约第31个成员国，瑞典于2024年加入。|Finland–NATO relations
+2024|Paris Olympics|巴黎奥运会|Paris hosts the Summer Olympic Games.|巴黎举办夏季奥运会。|2024 Summer Olympics
+2024|Notre-Dame reopens|巴黎圣母院重新开放|Notre-Dame de Paris reopens after restoration.|巴黎圣母院修复后重新开放。|Restoration of Notre-Dame de Paris
+2025|Pope Leo XIV|教皇利奥十四世|Robert Prevost is elected the first American pope, taking the name Leo XIV.|罗伯特·普雷沃斯特当选首位美国籍教皇，名号利奥十四世。|Pope Leo XIV
