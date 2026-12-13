@@ -34,7 +34,7 @@ def write(path, rs):
 # master copy (used by build_harvest.py for dedupe; not loaded by the site)
 write(f'{here}/events_all.csv', rows)
 
-# ---- the site loads one file per 500 years (per 100 years from 1500 on): data/events/<start>.csv
+# ---- the site loads one file per 500 years (per 100 years from 1500, per 50 years from 1900): data/events/<start>.csv
 # Row keys follow js/app.js: before 3000 BCE 500-year bands, 3000-1001 BCE 100-year bands, then single years.
 def band(y):
     if y < -3000: return (y // 500) * 500
@@ -46,7 +46,7 @@ for f in glob.glob(f'{out}/*.csv'): os.remove(f)
 chunks = {}
 for r in rows:
     if r[1] == 0: continue
-    chunks.setdefault((r[1] // 100) * 100 if r[1] >= 1500 else (r[1] // 500) * 500, []).append(r)
+    chunks.setdefault((r[1] // 50) * 50 if r[1] >= 1900 else (r[1] // 100) * 100 if r[1] >= 1500 else (r[1] // 500) * 500, []).append(r)
 for c, rs in chunks.items(): write(f'{out}/{c}.csv', rs)
 # empty-row index: every row key between the first and last event that has no event in any region
 keys = sorted({band(r[1]) for r in rows if r[1] != 0})

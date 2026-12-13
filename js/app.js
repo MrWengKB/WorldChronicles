@@ -111,7 +111,7 @@
   // ---------- data loading ----------
   // data/index.json lists the 500-year files and every empty row key, so the full row list
   // (and pagination) is known up front; event files are fetched only for the page shown.
-  const chunkOf = (y) => y >= 1500 ? Math.floor(y / 100) * 100 : Math.floor(y / 500) * 500;
+  const chunkOf = (y) => y >= 1900 ? Math.floor(y / 50) * 50 : y >= 1500 ? Math.floor(y / 100) * 100 : Math.floor(y / 500) * 500;
   const loaded = new Map(); // chunk start -> Promise
   let rowByKey = new Map();
   function buildSkeleton(ix) {
