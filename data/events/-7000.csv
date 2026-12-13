@@ -1,7 +1,7 @@
-region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source
-central_asia,-7000,哲通文化,Jeitun,土库曼斯坦的中亚最早农业村落。,"The earliest farming village in Central Asia, in Turkmenistan.",,Jeitun,curated
-china,-7000,贾湖文化,Jiahu culture,河南新石器时代聚落，有早期稻作、骨笛和可能的原始刻符。,"Neolithic settlement in Henan with early rice cultivation, bone flutes and possible proto-writing symbols.",賈湖遺址,Jiahu,curated
-europe,-7000,农业传入欧洲,Neolithic farming reaches Europe,农业从安纳托利亚传入希腊和巴尔干。,Farming spreads from Anatolia into Greece and the Balkans.,,Neolithic Europe,curated
-latin_america,-7000,玉米驯化,Domestication of maize,墨西哥南部从大刍草驯化出玉米。,Maize is domesticated from teosinte in southern Mexico (c. 7000 BCE).,玉米,Maize,curated
-oceania,-7000,库克早期农业遗址,Kuk Swamp,新几内亚高原发展出早期农业。,Early agriculture develops in the New Guinea highlands.,库克早期农业遗址,Kuk Swamp,curated
-south_asia,-7000,梅赫尔格尔,Mehrgarh,南亚最早的农业遗址之一，位于俾路支。,"One of the earliest farming sites in South Asia, in Balochistan.",梅赫爾格爾,Mehrgarh,curated
+region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source,wiki_ja
+central_asia,-7000,哲通文化,Jeitun,土库曼斯坦的中亚最早农业村落。,"The earliest farming village in Central Asia, in Turkmenistan.",,Jeitun,curated,
+china,-7000,贾湖文化,Jiahu culture,河南新石器时代聚落，有早期稻作、骨笛和可能的原始刻符。,"Neolithic settlement in Henan with early rice cultivation, bone flutes and possible proto-writing symbols.",賈湖遺址,Jiahu,curated,
+europe,-7000,农业传入欧洲,Neolithic farming reaches Europe,农业从安纳托利亚传入希腊和巴尔干。,Farming spreads from Anatolia into Greece and the Balkans.,,Neolithic Europe,curated,
+latin_america,-7000,玉米驯化,Domestication of maize,墨西哥南部从大刍草驯化出玉米。,Maize is domesticated from teosinte in southern Mexico (c. 7000 BCE).,玉米,Maize,curated,
+oceania,-7000,库克早期农业遗址,Kuk Swamp,新几内亚高原发展出早期农业。,Early agriculture develops in the New Guinea highlands.,库克早期农业遗址,Kuk Swamp,curated,
+south_asia,-7000,梅赫尔格尔,Mehrgarh,南亚最早的农业遗址之一，位于俾路支。,"One of the earliest farming sites in South Asia, in Balochistan.",梅赫爾格爾,Mehrgarh,curated,

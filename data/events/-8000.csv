@@ -1,5 +1,5 @@
-region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source
-north_america,-8000,北美古代期,Archaic period in North America,巨型动物灭绝后，人们适应多样的环境。,Peoples adapt to diverse environments after megafauna extinction.,北美洲远古时期,Archaic period (North America),curated
-oceania,-8000,托雷斯海峡形成,Torres Strait flooded,海平面上升使澳大利亚与新几内亚分离。,Rising seas separate Australia from New Guinea (c. 8000–6000 BCE).,托雷斯海峡,Torres Strait,curated
-southeast_asia,-8000,琼文文化出现,The Quỳnh Văn culture appeared,,"The Quỳnh Văn culture is the name of a period of the Neolithic Age in Vietnam, after the name of the site in vi:Quỳnh Văn. These people were hunter-gatherers who did not practice agriculture.",,Quỳnh Văn culture,en:Timeline of Vietnamese history
-west_asia,-8000,耶利哥,Jericho,最古老的城镇之一耶利哥修建石墙和石塔。,"Jericho, one of the oldest towns, builds a stone wall and tower.",杰里科,Jericho,curated
+region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source,wiki_ja
+north_america,-8000,北美古代期,Archaic period in North America,巨型动物灭绝后，人们适应多样的环境。,Peoples adapt to diverse environments after megafauna extinction.,北美洲远古时期,Archaic period (North America),curated,
+oceania,-8000,托雷斯海峡形成,Torres Strait flooded,海平面上升使澳大利亚与新几内亚分离。,Rising seas separate Australia from New Guinea (c. 8000–6000 BCE).,托雷斯海峡,Torres Strait,curated,
+southeast_asia,-8000,琼文文化出现,The Quỳnh Văn culture appeared,,"The Quỳnh Văn culture is the name of a period of the Neolithic Age in Vietnam, after the name of the site in vi:Quỳnh Văn. These people were hunter-gatherers who did not practice agriculture.",,Quỳnh Văn culture,en:Timeline of Vietnamese history,
+west_asia,-8000,耶利哥,Jericho,最古老的城镇之一耶利哥修建石墙和石塔。,"Jericho, one of the oldest towns, builds a stone wall and tower.",杰里科,Jericho,curated,

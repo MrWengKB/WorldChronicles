@@ -1,15 +1,15 @@
-region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source
-africa,-10000,绿色撒哈拉,Green Sahara,非洲湿润期使撒哈拉变成草原和湖泊。,The African Humid Period turns the Sahara into grassland and lakes.,非洲湿润期,African humid period,curated
-china,-10000,仙人洞遗址早期陶器,Early pottery at Xianrendong,江西仙人洞遗址出土世界上最古老的陶器之一，年代约为距今两万至一万年前。,"Xianrendong Cave in Jiangxi yields some of the world's oldest pottery, dated to around 20,000–10,000 BCE.",,Xianren Cave,curated
-europe,-10000,末次冰期结束,End of the last ice age,冰川从北欧退缩，狩猎采集者重新进入欧洲大陆。,Glaciers retreat from northern Europe; hunter-gatherers resettle the continent.,末次冰盛期,Last Glacial Maximum,curated
-japan,-10000,绳文时代,Jōmon period,日本以绳纹陶器著称的狩猎采集文化（约前14000–前300年）。,"Japan's hunter-gatherer culture, known for cord-marked pottery, flourishes (c. 14,000–300 BCE).",繩紋時代,Jōmon period,curated
-latin_america,-10000,蒙特维德,Monte Verde,美洲最古老的人类定居点之一，位于智利南部（约1.45万年前）。,"One of the oldest human settlements in the Americas, in southern Chile (c. 14,500 years ago).",蒙特贝尔德,Monte Verde,curated
-latin_america,-10000,阿根廷最早的人类痕迹可追溯至旧石器时代,"The earliest traces of humans are dated from the Paleolithic period, and there are further signs in the Mesolithic and Neolithic",旧石器时代是石器时代的早期阶段。该术语由英国考古学家约翰·拉伯克于1865年提出，源于希腊语παλαιός和λίθος。,"The Paleolithic, or Old Stone Age, is a period in human prehistory distinguished by the original development of stone tools.",旧石器时代,Paleolithic,en:Timeline of Argentine history
-north_america,-10000,克洛维斯文化,Clovis culture,古印第安人用独特的凹槽矛头猎杀猛犸象（约前11000年）。,"Paleo-Indians hunt mammoths with distinctive fluted spear points (c. 11,000 BCE).",克洛維斯文化,Clovis culture,curated
-oceania,-10000,澳大利亚原住民,Aboriginal Australia,澳大利亚原住民已在澳大利亚生活了五万多年。,"Aboriginal peoples have lived in Australia for over 50,000 years.",澳大利亚土著,Aboriginal Australians,curated
-south_asia,-10000,比莫贝卡石窟,Bhimbetka rock shelters,印度中部的岩棚在数千年间绘有壁画。,Rock shelters in central India are decorated with paintings over thousands of years.,比莫贝特卡石窟,Bhimbetka rock shelters,curated
-south_asia,-10000,南岛民族迁入斯里兰卡（存疑）；细石器出现,Austronesian migrations to Sri Lanka; production of microliths from heat-shattered quartz and evidence of urn burials,,,,,en:Timeline of Sri Lankan history
-southeast_asia,-10000,和平文化,Hoabinhian,东南亚大陆的狩猎采集石器文化。,Hunter-gatherer stone tool culture of mainland Southeast Asia.,和平文化,Hoabinhian,curated
-southeast_asia,-10000,北山文化出现,The Bắc Sơn culture appeared,北山文化是越南新石器时代文化的其中一个时期的称呼，因1924年法国考古学家H·芒叙及玛德琳·柯拉尼等发现于谅山省北山县而得名。北山文化被认为是中石器时代和平文化的发展，特征为其刃部磨光的石器较早期和平文化出现频率更高。,The Bắc Sơn culture is the name given to a period of the Neolithic Age in Vietnam.,北山文化 (越南),Bắc Sơn culture,en:Timeline of Vietnamese history
-west_asia,-10000,纳图夫文化,Natufian culture,黎凡特半定居的狩猎采集者收割野生谷物。,Semi-sedentary hunter-gatherers in the Levant harvest wild cereals.,納圖夫文化,Natufian culture,curated
-europe,-9600,欧洲中石器时代,Mesolithic Europe,冰期过后，狩猎采集者适应森林和海岸环境。,Hunter-gatherers adapt to forests and coasts after the ice age.,中石器時代,Mesolithic,curated
+region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source,wiki_ja
+africa,-10000,绿色撒哈拉,Green Sahara,非洲湿润期使撒哈拉变成草原和湖泊。,The African Humid Period turns the Sahara into grassland and lakes.,非洲湿润期,African humid period,curated,
+china,-10000,仙人洞遗址早期陶器,Early pottery at Xianrendong,江西仙人洞遗址出土世界上最古老的陶器之一，年代约为距今两万至一万年前。,"Xianrendong Cave in Jiangxi yields some of the world's oldest pottery, dated to around 20,000–10,000 BCE.",,Xianren Cave,curated,
+europe,-10000,末次冰期结束,End of the last ice age,冰川从北欧退缩，狩猎采集者重新进入欧洲大陆。,Glaciers retreat from northern Europe; hunter-gatherers resettle the continent.,末次冰盛期,Last Glacial Maximum,curated,
+japan,-10000,绳文时代,Jōmon period,日本以绳纹陶器著称的狩猎采集文化（约前14000–前300年）。,"Japan's hunter-gatherer culture, known for cord-marked pottery, flourishes (c. 14,000–300 BCE).",繩紋時代,Jōmon period,curated,
+latin_america,-10000,蒙特维德,Monte Verde,美洲最古老的人类定居点之一，位于智利南部（约1.45万年前）。,"One of the oldest human settlements in the Americas, in southern Chile (c. 14,500 years ago).",蒙特贝尔德,Monte Verde,curated,
+latin_america,-10000,阿根廷最早的人类痕迹可追溯至旧石器时代,"The earliest traces of humans are dated from the Paleolithic period, and there are further signs in the Mesolithic and Neolithic",旧石器时代是石器时代的早期阶段。该术语由英国考古学家约翰·拉伯克于1865年提出，源于希腊语παλαιός和λίθος。,"The Paleolithic, or Old Stone Age, is a period in human prehistory distinguished by the original development of stone tools.",旧石器时代,Paleolithic,en:Timeline of Argentine history,
+north_america,-10000,克洛维斯文化,Clovis culture,古印第安人用独特的凹槽矛头猎杀猛犸象（约前11000年）。,"Paleo-Indians hunt mammoths with distinctive fluted spear points (c. 11,000 BCE).",克洛維斯文化,Clovis culture,curated,
+oceania,-10000,澳大利亚原住民,Aboriginal Australia,澳大利亚原住民已在澳大利亚生活了五万多年。,"Aboriginal peoples have lived in Australia for over 50,000 years.",澳大利亚土著,Aboriginal Australians,curated,
+south_asia,-10000,比莫贝卡石窟,Bhimbetka rock shelters,印度中部的岩棚在数千年间绘有壁画。,Rock shelters in central India are decorated with paintings over thousands of years.,比莫贝特卡石窟,Bhimbetka rock shelters,curated,
+south_asia,-10000,南岛民族迁入斯里兰卡（存疑）；细石器出现,Austronesian migrations to Sri Lanka; production of microliths from heat-shattered quartz and evidence of urn burials,,,,,en:Timeline of Sri Lankan history,
+southeast_asia,-10000,和平文化,Hoabinhian,东南亚大陆的狩猎采集石器文化。,Hunter-gatherer stone tool culture of mainland Southeast Asia.,和平文化,Hoabinhian,curated,
+southeast_asia,-10000,北山文化出现,The Bắc Sơn culture appeared,北山文化是越南新石器时代文化的其中一个时期的称呼，因1924年法国考古学家H·芒叙及玛德琳·柯拉尼等发现于谅山省北山县而得名。北山文化被认为是中石器时代和平文化的发展，特征为其刃部磨光的石器较早期和平文化出现频率更高。,The Bắc Sơn culture is the name given to a period of the Neolithic Age in Vietnam.,北山文化 (越南),Bắc Sơn culture,en:Timeline of Vietnamese history,
+west_asia,-10000,纳图夫文化,Natufian culture,黎凡特半定居的狩猎采集者收割野生谷物。,Semi-sedentary hunter-gatherers in the Levant harvest wild cereals.,納圖夫文化,Natufian culture,curated,
+europe,-9600,欧洲中石器时代,Mesolithic Europe,冰期过后，狩猎采集者适应森林和海岸环境。,Hunter-gatherers adapt to forests and coasts after the ice age.,中石器時代,Mesolithic,curated,

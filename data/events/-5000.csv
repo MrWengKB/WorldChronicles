@@ -1,9 +1,9 @@
-region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source
-africa,-5000,亚洲西南部和中亚地区开始用冷锻法加工天然铜。古埃及已使用等臂天平秤，为已知最早的衡器。,Native copper is cold-worked in southwest and central Asia; Egypt uses the earliest known balance scales,,,亚洲,Asia,zh:世界史年表 (公元前)
-africa,-5000,古埃及出现以太阳和月亮为规律的日历。,Ancient Egypt develops a calendar based on the sun and moon,,Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa.,古埃及,Ancient Egypt,zh:世界史年表 (公元前)
-china,-5000,仰韶文化,Yangshao culture,黄河流域以彩陶著称的新石器文化。,Neolithic culture of the Yellow River valley known for painted pottery.,仰韶文化,Yangshao culture,curated
-china,-5000,河姆渡文化,Hemudu culture,浙江新石器文化，以干栏式建筑和水稻种植闻名。,Neolithic culture in Zhejiang with stilt houses and paddy rice farming.,河姆渡文化,Hemudu culture,curated
-latin_america,-5000,新克罗人木乃伊,Chinchorro mummies,智利的新克罗人制作了世界上最古老的人工木乃伊。,The Chinchorro of Chile make the world's oldest artificial mummies.,新克羅木乃伊,Chinchorro mummies,curated
-southeast_asia,-5000,楷碑文化出现,The Cái Bèo culture appeared,,,,,en:Timeline of Vietnamese history
-china,-4700,半坡遗址,Banpo village,西安附近保存完好的仰韶文化村落遗址，有房屋、陶窑和墓地。,"A well-preserved Yangshao village near Xi'an with houses, kilns and cemeteries.",半坡遗址,Banpo,curated
-china,-4700,红山文化,Hongshan culture,分布于内蒙古与辽宁的新石器文化，以玉龙著称。,Neolithic culture in Inner Mongolia and Liaoning known for jade dragons.,红山文化,Hongshan culture,curated
+region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source,wiki_ja
+africa,-5000,亚洲西南部和中亚地区开始用冷锻法加工天然铜。古埃及已使用等臂天平秤，为已知最早的衡器。,Native copper is cold-worked in southwest and central Asia; Egypt uses the earliest known balance scales,,,亚洲,Asia,zh:世界史年表 (公元前),
+africa,-5000,古埃及出现以太阳和月亮为规律的日历。,Ancient Egypt develops a calendar based on the sun and moon,,Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa.,古埃及,Ancient Egypt,zh:世界史年表 (公元前),
+china,-5000,仰韶文化,Yangshao culture,黄河流域以彩陶著称的新石器文化。,Neolithic culture of the Yellow River valley known for painted pottery.,仰韶文化,Yangshao culture,curated,
+china,-5000,河姆渡文化,Hemudu culture,浙江新石器文化，以干栏式建筑和水稻种植闻名。,Neolithic culture in Zhejiang with stilt houses and paddy rice farming.,河姆渡文化,Hemudu culture,curated,
+latin_america,-5000,新克罗人木乃伊,Chinchorro mummies,智利的新克罗人制作了世界上最古老的人工木乃伊。,The Chinchorro of Chile make the world's oldest artificial mummies.,新克羅木乃伊,Chinchorro mummies,curated,
+southeast_asia,-5000,楷碑文化出现,The Cái Bèo culture appeared,,,,,en:Timeline of Vietnamese history,
+china,-4700,半坡遗址,Banpo village,西安附近保存完好的仰韶文化村落遗址，有房屋、陶窑和墓地。,"A well-preserved Yangshao village near Xi'an with houses, kilns and cemeteries.",半坡遗址,Banpo,curated,
+china,-4700,红山文化,Hongshan culture,分布于内蒙古与辽宁的新石器文化，以玉龙著称。,Neolithic culture in Inner Mongolia and Liaoning known for jade dragons.,红山文化,Hongshan culture,curated,

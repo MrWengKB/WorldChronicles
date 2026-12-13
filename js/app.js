@@ -29,7 +29,7 @@
       pickHint: '点选一个地区来显示。', first: '首页', prev: '上一页', next: '下一页', last: '末页',
       page: (p, n) => `第 ${p} / ${n} 页`, empty: '这个年份范围内没有事件。',
       stats: (rows, ev) => `共 ${rows} 行 · 全库 ${ev} 个事件`, loading: '正在加载…',
-      wiki: '在维基百科阅读 ↗', wikiOther: '在英文维基百科阅读 ↗', approx: '约',
+      wiki: '在维基百科阅读 ↗', wikiOther: '在英文维基百科阅读 ↗', wikiJa: '在日文维基百科阅读 ↗', approx: '约',
       foot: '点击事件查看简介，点击带下划线的年份查看当年地图。数据持续扩充中。', mapTitle: (y) => `${y}世界地图`, mapOpen: '在新窗口打开 ↗', req: '功能建议', searchPh: '搜索事件、人物、地名…', searchLoading: '正在加载搜索索引…', searchNone: '没有找到相关事件。', searchCount: (n, shown) => n > shown ? `找到 ${n} 条，显示前 ${shown} 条` : `找到 ${n} 条`, loadErr: '数据加载失败，请刷新重试。',
     },
     en: {
@@ -38,7 +38,7 @@
       pickHint: 'Tap a region to show it.', first: 'First', prev: 'Prev', next: 'Next', last: 'Last',
       page: (p, n) => `Page ${p} of ${n}`, empty: 'No events in this range.',
       stats: (rows, ev) => `${rows} rows · ${ev} events in total`, loading: 'Loading…',
-      wiki: 'Read on Wikipedia ↗', wikiOther: 'Read on Chinese Wikipedia ↗', approx: 'c.',
+      wiki: 'Read on Wikipedia ↗', wikiOther: 'Read on Chinese Wikipedia ↗', wikiJa: 'Read on Japanese Wikipedia ↗', approx: 'c.',
       foot: 'Tap an event for a short summary, or an underlined year to see that year’s map. The dataset keeps growing.', mapTitle: (y) => `World map, ${y}`, mapOpen: 'Open in new tab ↗', req: 'Feature request', searchPh: 'Search events, people, places…', searchLoading: 'Loading search index…', searchNone: 'No matching events.', searchCount: (n, shown) => n > shown ? `${n} found, showing the first ${shown}` : `${n} found`, loadErr: 'Could not load data. Please refresh.',
     },
   };
@@ -152,7 +152,7 @@
         year, region,
         name: { zh: rec[idx.name_zh], en: rec[idx.name_en] },
         desc: { zh: rec[idx.desc_zh], en: rec[idx.desc_en] },
-        wiki: { zh: rec[idx.wiki_zh], en: rec[idx.wiki_en] },
+        wiki: { zh: rec[idx.wiki_zh], en: rec[idx.wiki_en], ja: idx.wiki_ja == null ? '' : rec[idx.wiki_ja] },
       });
       touched.add(r);
     }
@@ -266,7 +266,10 @@
     $('mapFrame').removeAttribute('src');
   }
 
-  function wikiUrl(lang, title) { return `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`; }
+  function wikiUrl(lang, title) {
+    const [page, frag] = title.split('#');
+    return `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(page.replace(/ /g, '_'))}` + (frag ? '#' + encodeURIComponent(frag.replace(/ /g, '_')) : '');
+  }
 
   function showEvent(ev) {
     const L = state.lang, O = L === 'zh' ? 'en' : 'zh';
@@ -277,6 +280,7 @@
     const link = $('popLink');
     if (ev.wiki[L]) { link.href = wikiUrl(L, ev.wiki[L]); link.textContent = t('wiki'); link.hidden = false; }
     else if (ev.wiki[O]) { link.href = wikiUrl(O, ev.wiki[O]); link.textContent = t('wikiOther'); link.hidden = false; }
+    else if (ev.wiki.ja) { link.href = wikiUrl('ja', ev.wiki.ja); link.textContent = t('wikiJa'); link.hidden = false; }   // Japan column only
     else { link.hidden = true; link.removeAttribute('href'); }
     openSheet($('popup'));
     if (window.gtag) gtag('event', 'view_event', { event_label: ev.name.en || ev.name.zh });

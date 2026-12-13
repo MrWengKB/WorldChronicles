@@ -26,8 +26,34 @@ for f in sorted(glob.glob(f'{here}/harvest/*.tsv')):
         if len(p) < 9 or not p[1].lstrip('-').isdigit(): continue
         rows.append([p[0], int(p[1])] + p[2:9])
 rows.sort(key=lambda r: (r[1], r[0]))
+# Japan column: events with no zh/en article get a verified ja.wikipedia link (ja_links.tsv) and, where a
+# description is missing, one translated from the Japanese article's intro (ja_desc.tsv).
+ja_desc = {}
+for line in open(f'{here}/ja_desc.tsv', encoding='utf8'):
+    if line.startswith('#') or not line.strip(): continue
+    t, dz, de = line.rstrip('\n').split('\t')
+    ja_desc[t] = (dz, de)
+ja_links = {}
+for line in open(f'{here}/ja_links.tsv', encoding='utf8'):
+    if line.startswith('#') or not line.strip(): continue
+    y, nz, ja, wz, we = (line.rstrip('\n').split('\t') + ['', ''])[:5]
+    ja_links[(int(y), nz)] = (ja, wz, we)
+ja_n = 0
+for r in rows:
+    r.append('')
+    if r[0] != 'japan' or r[6] or r[7]: continue
+    hit = ja_links.get((r[1], r[2]))
+    if not hit: continue
+    ja, wz, we = hit
+    r[6], r[7] = wz, we
+    if not wz and not we: r[9] = ja
+    dz, de = ja_desc.get(ja, ('', ''))
+    if not r[4]: r[4] = dz
+    if not r[5]: r[5] = de
+    ja_n += 1
+print('Japan events given ja.wikipedia-based links:', ja_n, 'of', len(ja_links))
 os.makedirs(f'{here}/../data', exist_ok=True)
-HEAD = ['region', 'year', 'name_zh', 'name_en', 'desc_zh', 'desc_en', 'wiki_zh', 'wiki_en', 'source']
+HEAD = ['region', 'year', 'name_zh', 'name_en', 'desc_zh', 'desc_en', 'wiki_zh', 'wiki_en', 'source', 'wiki_ja']
 def write(path, rs):
     with open(path, 'w', newline='', encoding='utf8') as fh:
         w = csv.writer(fh, lineterminator='\n'); w.writerow(HEAD); w.writerows(rs)
