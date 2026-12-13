@@ -1,0 +1,200 @@
+0|Yu the Great founds the Xia dynasty.
+1|Tai Kang loses the throne.
+2|Han Zhuo seizes power as regent.
+3|Shao Kang restores the Xia.
+4|King Zhu attacks the Dongyi.
+5|King Bu Jiang campaigns westward.
+6|Battle of Mingtiao; the Xia dynasty falls.
+7|Reign of Tang of Shang.
+8|Disorder of the Nine Reigns in the Shang.
+9|Revival of the Shang under Pan Geng.
+10|Revival of the Shang under Wu Ding.
+11|Battle of Muye; the Shang dynasty falls.
+12|First year of King Cheng of Zhou; the Duke of Zhou's regency provokes the Rebellion of the Three Guards.
+13|The Duke of Zhou builds the eastern capital Luoyi.
+14|First year of King Yi of Zhou; "the day dawned twice" at Zheng, possibly an eclipse.
+15|A popular uprising in the capital drives King Li of Zhou into exile at Zhi.
+16|Duke Zhao and Duke Ding govern jointly (or Count He of Gong rules as regent): the Gonghe Regency.
+17|Marquis of Shen and the Quanrong sack Haojing and kill King You; King Ping succeeds.
+18|King Ping of Zhou moves the capital east to Luoyi.
+19|Duke Zhuang of Zheng crushes Gongshu Duan's revolt; the Spring and Autumn Annals begin this year.
+20|King Ping and Duke Zhuang of Zheng exchange sons as hostages; Zhou royal prestige declines.
+21|King Huan of Zhou attacks Zheng and is wounded by an arrow; the era of rival hegemons begins.
+22|Xiong Tong of Chu proclaims himself king, the first feudal lord to do so.
+23|Duke Huan of Qi takes power and, with Guan Zhong as minister, carries out reforms.
+24|Duke Huan of Qi forces Chu into the Treaty of Shaoling and becomes the first of the Five Hegemons.
+25|Duke Wen of Jin defeats Chu at Chengpu and becomes hegemon of the Central Plains.
+26|Jin wipes out the Qin army at Xiao; Qin turns west and dominates the Western Rong.
+27|Chu defeats Jin at the Battle of Bi.
+28|Hua Yuan of Song brokers the first truce between Jin and Chu.
+29|Xiang Xu of Song hosts the second disarmament conference, bringing decades of peace between Jin and Chu.
+30|King Helü of Wu, with Wu Zixu as general, invades Chu and takes its capital Ying.
+31|Confucius begins his travels among the states.
+32|Wu attacks Yue; King Helü is defeated and dies of his wounds.
+33|King Fuchai of Wu defeats Yue; King Goujian sues for peace.
+34|King Goujian of Yue destroys Wu; Fuchai kills himself. Goujian becomes the last hegemon of the Spring and Autumn period.
+35|The Han, Zhao and Wei clans of Jin destroy the Zhi clan and divide its lands.
+36|Han, Zhao and Wei partition Jin, leaving its duke only Jiang and Quwo.
+37|Wei attacks Qin and fortifies Linjin and Yuanli.
+38|Wei attacks Zhongshan and Qin.
+39|King Weilie of Zhou recognises Han, Zhao and Wei as states; the Zizhi Tongjian begins here.
+40|King An of Zhou names Tian He Marquis of Qi, replacing the Jiang ruling house.
+41|Duke Kang of Qi dies; the Jiang line ends and the Tian clan takes Qi.
+42|Duke Xiao of Qin appoints Shang Yang to carry out reforms.
+43|Wei besieges Handan; Qi's Sun Bin relieves Zhao by threatening Daliang and defeats Wei at Guiling.
+44|Marquis of Wei convenes the Fengze meeting and becomes the first lord of the Central Plains to call himself king.
+45|Wei attacks Han; Han asks Qi for help.
+46|Qi crushes Wei at the Battle of Maling; Wei general Pang Juan kills himself.
+47|Qin enfeoffs Wei Yang as Lord Shang.
+48|Battle of Hangu Pass: Qin repels five allied states.
+49|Civil strife in Yan; Qi occupies Yan and later withdraws.
+50|King Wuling of Zhao adopts nomad dress and mounted archery.
+51|Six states attack Qin; Qin cedes land to Han and Wei for peace.
+52|Five states attack Qin; Qin cedes land to Zhao and Wei.
+53|Qi conquers the state of Song.
+54|Five states attack Qi; Yan takes Linzi and Qi loses over seventy cities.
+55|Qin general Sima Cuo takes Chu's Qianzhong; Chu cedes land to Qin.
+56|Chu is defeated by Qin at the Battle of Yan.
+57|Qin general Bai Qi takes the Chu capital Ying; poet Qu Yuan drowns himself in the Miluo River.
+58|Tian Dan routs Yan with his "fire oxen" and restores Qi.
+59|Fan Ju proposes the strategy of "befriend the distant, attack the near" to King Zhao of Qin.
+60|Qin cuts off Han's Shangdang commandery, which turns to Zhao; Zhao sends Lian Po.
+61|Qin general Bai Qi crushes Zhao at Changping and buries 400,000 prisoners alive.
+62|Lords Xinling, Pingyuan and Chunshen defeat Qin at Handan.
+63|Qin annexes the Zhou royal domain; King Nan dies and the Zhou dynasty ends.
+64|Qin chancellor Lü Buwei destroys the Eastern Zhou remnant at Gong.
+65|Five states attack Qin and are repelled; Chu moves its capital to Shouchun.
+66|Qin conquers Han.
+67|Qin conquers Zhao.
+68|Qin conquers Wei.
+69|Qin conquers Chu.
+70|Qin conquers Yan.
+71|Qin conquers Qi and unifies China.
+72|The First Emperor creates 36 commanderies and standardises weights, measures, axles and script.
+73|The First Emperor performs the Feng and Shan sacrifices on Mount Tai.
+74|Meng Tian leads 300,000 troops against the Xiongnu and takes the Ordos.
+75|The First Emperor orders the burning of the Classics and non-Qin histories.
+76|The First Emperor executes over 460 scholars at Xianyang.
+77|The First Emperor dies on tour; Zhao Gao and Li Si install Huhai and force Fusu to suicide.
+78|Chen Sheng and Wu Guang revolt at Dazexiang and found Zhangchu.
+79|Zhao Gao has Li Si executed and becomes chancellor.
+80|Xiang Yu defeats Qin at Julu; Liu Bang enters Xianyang and Ziying surrenders: Qin falls.
+81|Xiang Yu proclaims himself Hegemon-King of Western Chu and creates eighteen kingdoms; Liu Bang becomes King of Han.
+82|Han Xin secretly crosses at Chencang and defeats Zhang Han.
+83|Xiang Yu routs the Han army at Pengcheng.
+84|Han makes Han Xin King of Qi.
+85|Han surrounds Chu at Gaixia; Xiang Yu kills himself at the Wu River.
+86|Liu Bang becomes emperor as Gaozu of Han.
+87|Emperor Gaozu is besieged by the Xiongnu at Baideng for seven days.
+88|Revolts by Chen Xi and Ying Bu are crushed; Han Xin and Peng Yue are executed.
+89|The Rebellion of the Seven States is suppressed by Zhou Yafu.
+90|First year of Jianyuan: Emperor Wu introduces era names.
+91|Emperor Wu adopts Dong Zhongshu's proposal to make Confucianism orthodox.
+92|Zhang Qian sets out for the Western Regions, returning 13 years later.
+93|Wei Qing defeats the Xiongnu and sets up the Shuofang and Wuyuan commanderies.
+94|Huo Qubing conquers the Hexi Corridor; Jiuquan and Wuwei commanderies are created.
+95|Emperor Wu imposes property taxes on merchants.
+96|Emperor Wu introduces the wuzhu coin.
+97|Han conquers Nanyue and takes Lingnan.
+98|The Records of the Grand Historian is completed; witchcraft scandal at court.
+99|Emperor Wu issues the Luntai Edict of self-reproach.
+100|Emperor Xuan formally creates the Protectorate of the Western Regions.
+101|Wang Zhaojun is married to the Xiongnu chanyu.
+102|Wang Mang becomes Grand Marshal.
+103|Wang Mang names the infant Ruzi Ying crown prince and calls himself acting emperor.
+104|Wang Mang usurps the Han throne and founds the Xin dynasty.
+105|Wang Mang's sweeping reforms.
+106|The Lülin rebels rise in northern Jingzhou.
+107|The Red Eyebrows rebels rise in Qing and Xu.
+108|After the Battle of Kunyang, Wang Mang is killed and Xin falls; Liu Xuan becomes the Gengshi Emperor.
+109|Liu Xiu becomes Emperor Guangwu, founding the Eastern Han.
+110|Ma Yuan defeats the Xianlian Qiang at Lintao.
+111|Eastern Han completes the reunification of China.
+112|Ma Yuan suppresses the revolt in Jiaozhi (Vietnam).
+113|Ban Chao is sent to Shule; Han forces campaign in the Western Regions.
+114|Southern Xiongnu and Han defeat the Northern Xiongnu, forcing them west.
+115|Emperor He and eunuch Zheng Zhong overthrow Dou Xian; eunuch power begins.
+116|Ban Chao sends Gan Ying toward Rome; he reaches the western edge of Parthia.
+117|First Disaster of the Partisan Prohibitions.
+118|Second Disaster of the Partisan Prohibitions.
+119|Zhang Jue launches the Yellow Turban Rebellion.
+120|He Jin summons Dong Zhuo to the capital; Dong deposes the emperor and warlords rise against him.
+121|Dong Zhuo moves the capital to Chang'an; the era of warlords begins.
+122|Liu Biao defeats Sun Jian; Yuan Shao defeats Han Fu.
+123|Lü Bu kills Dong Zhuo; Li Jue and Guo Si seize Chang'an.
+124|Cao Cao brings Emperor Xian to Xuchang.
+125|Yuan Shu proclaims himself emperor; Zhang Xiu defeats Cao Cao.
+126|Cao Cao destroys Lü Bu.
+127|Yuan Shao destroys Gongsun Zan.
+128|Cao Cao defeats Yuan Shao at Guandu.
+129|Cao Cao unifies northern China.
+130|Sun Quan and Liu Bei defeat Cao Cao at Red Cliffs.
+131|Cao Cao attacks Zhang Lu; Han Sui and Ma Chao revolt.
+132|Liu Zhang surrenders; Liu Bei takes Yi province.
+133|Cao Pi forces Emperor Xian to abdicate and founds Wei; the Eastern Han ends.
+134|Liu Bei proclaims himself emperor in Chengdu (Shu Han).
+135|Liu Bei is defeated at Yiling; Sun Quan takes most of Jing province.
+136|Liu Bei dies; Zhuge Liang serves his son Liu Shan and renews the alliance with Wu.
+137|Zhuge Liang pacifies the southern rebels; Meng Huo surrenders.
+138|Zhuge Liang's first northern expedition.
+139|Sun Quan proclaims himself emperor of Wu at Jianye.
+140|Zhuge Liang's last northern expedition; he dies at Wuzhang Plains.
+141|Jiang Wei's first northern expedition.
+142|Sima Yi's coup at the Gaoping Tombs eliminates Cao Shuang.
+143|Jiang Wei's last northern expedition.
+144|Wei conquers Shu Han.
+145|Zhong Hui and Jiang Wei rebel and are killed.
+146|Sima Yan usurps Wei and founds the Jin dynasty.
+147|Jin conquers Wu and reunifies China, ending the Three Kingdoms.
+148|Sima Yan launches a six-pronged attack on Wu.
+149|Sun Hao surrenders; Wu falls.
+150|Empress Jia has Sima Liang killed, starting the War of the Eight Princes.
+151|Yang Maosou of the Di people founds the Former Chouchi kingdom.
+152|Zhang Gui holds Liang province, a de facto independent state.
+153|Liu Yuan of the Xiongnu rises as King of Han; Li Xiong becomes King of Chengdu.
+154|Li Xiong founds Cheng; Sima Yue ends the War of the Eight Princes.
+155|Murong Hui rules from Longcheng and settles Han refugees.
+156|Liu Yuan proclaims himself emperor of Han at Pingyang.
+157|Liu Yuan dies; Liu Cong succeeds.
+158|Liu Cong sacks Luoyang and captures Emperor Huai: the Disaster of Yongjia.
+159|Zu Ti crosses the Yangtze to fight in the north.
+160|Emperor Min surrenders and is killed; the Western Jin falls.
+161|Sima Rui becomes Prince of Jin at Jiankang.
+162|Sima Rui becomes Emperor Yuan of Jin (Eastern Jin).
+163|Liu Yao renames his state Zhao (Former Zhao); Shi Le founds Later Zhao.
+164|Zhang Mao of Liang adopts his own era name.
+165|Zu Ti dies after being sidelined.
+166|Wang Dun's rebellion takes Jiankang.
+167|Later Zhao destroys Former Zhao.
+168|Murong Huang founds Former Yan.
+169|Li Shou renames Cheng as Han (Cheng-Han); Tuoba Shiyijian founds Dai.
+170|Former Yan defeats a 200,000-strong Later Zhao army.
+171|Zhang Jun founds Former Liang.
+172|Huan Wen of Eastern Jin attacks Cheng-Han.
+173|Huan Wen conquers Cheng-Han.
+174|Ran Min seizes Later Zhao and founds Ran Wei.
+175|Fu Jian founds Former Qin at Chang'an.
+176|Former Yan kills Ran Min; Ran Wei falls.
+177|Huan Wen's northern expedition against Former Qin fails.
+178|Huan Wen recovers Luoyang.
+179|Huan Wen is defeated by Murong Chui at Fangtou.
+180|Former Qin conquers Former Yan.
+181|Former Qin conquers Former Chouchi.
+182|Former Qin takes Liang and Yi provinces from Eastern Jin.
+183|Former Qin conquers Former Liang and Dai, unifying the north.
+184|Eastern Jin defeats Former Qin at the Fei River.
+185|Murong Chui founds Later Yan; Yao Chang founds Later Qin.
+186|Tuoba Gui founds Northern Wei.
+187|Lü Guang founds Later Liang.
+188|Later Yan destroys Western Yan.
+189|Northern Wei defeats Later Yan at Canhe Slope.
+190|Tuoba Gui becomes emperor of Wei; Later Qin takes Luoyang.
+191|Huan Xuan usurps the Jin throne and founds Huan Chu.
+192|Liu Yu rises against Huan Xuan, who is killed.
+193|Liu Yu restores Emperor An and controls the court.
+194|Feng Ba founds Northern Yan; Helian Bobo founds Xia.
+195|Feng Ba becomes Heavenly King of Northern Yan.
+196|Eastern Jin takes Chang'an; Later Qin falls.
+197|Xia takes Chang'an.
+198|Liu Yu founds the Liu Song dynasty; the Eastern Jin ends and the Northern and Southern dynasties begin.
+199|Xia destroys Western Qin, then falls to the Tuyuhun.
