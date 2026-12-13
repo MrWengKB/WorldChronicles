@@ -1,0 +1,296 @@
+(() => {
+  'use strict';
+
+  const PAGE_SIZE = 20;
+  const STORE = 'worldchronicles.v1';
+
+  const REGIONS = [
+    { id: 'china', zh: '中国', en: 'China' },
+    { id: 'japan', zh: '日本', en: 'Japan' },
+    { id: 'europe', zh: '欧洲', en: 'Europe' },
+    { id: 'west_asia', zh: '西亚', en: 'Western Asia' },
+    { id: 'central_asia', zh: '中亚', en: 'Middle Asia' },
+    { id: 'north_america', zh: '北美洲', en: 'North America' },
+    { id: 'latin_america', zh: '拉丁美洲', en: 'Latin America' },
+    { id: 'africa', zh: '非洲', en: 'Africa' },
+    { id: 'southeast_asia', zh: '东南亚', en: 'South East Asia' },
+    { id: 'south_asia', zh: '印度次大陆', en: 'Indian Subcontinent' },
+    { id: 'oceania', zh: '澳大利亚与大洋洲', en: 'Australia and Oceania' },
+  ];
+  const REGION_BY_ID = Object.fromEntries(REGIONS.map(r => [r.id, r]));
+
+  const T = {
+    zh: {
+      title: '世界编年史', from: '起始年份', to: '结束年份', year: '年份', more: '更多…',
+      moreTitle: '选择地区', replaceHint: (name) => `用「${name}」替换哪一列？`,
+      pickHint: '点选一个地区来显示。', first: '首页', prev: '上一页', next: '下一页', last: '末页',
+      page: (p, n) => `第 ${p} / ${n} 页`, empty: '这个年份范围内没有事件。',
+      stats: (rows, ev) => `共 ${rows} 行 · ${ev} 个事件`, loading: '正在加载…',
+      wiki: '在维基百科阅读 ↗', wikiOther: '在英文维基百科阅读 ↗', approx: '约',
+      foot: '点击事件查看简介。数据持续扩充中。', loadErr: '数据加载失败，请刷新重试。',
+    },
+    en: {
+      title: 'WorldChronicles', from: 'From', to: 'To', year: 'Year', more: 'More…',
+      moreTitle: 'Choose a region', replaceHint: (name) => `Replace which column with “${name}”?`,
+      pickHint: 'Tap a region to show it.', first: 'First', prev: 'Prev', next: 'Next', last: 'Last',
+      page: (p, n) => `Page ${p} of ${n}`, empty: 'No events in this range.',
+      stats: (rows, ev) => `${rows} rows · ${ev} events`, loading: 'Loading…',
+      wiki: 'Read on Wikipedia ↗', wikiOther: 'Read on Chinese Wikipedia ↗', approx: 'c.',
+      foot: 'Tap an event for a short summary. The dataset keeps growing.', loadErr: 'Could not load data. Please refresh.',
+    },
+  };
+
+  // ---------- state ----------
+  const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } })();
+  const state = {
+    lang: saved.lang === 'en' ? 'en' : 'zh',
+    cols: Array.isArray(saved.cols) && saved.cols.length === 3 && saved.cols.every(c => REGION_BY_ID[c]) &&
+      new Set(saved.cols).size === 3 ? saved.cols : ['china', 'europe', 'west_asia'],
+    start: saved.start ?? null,
+    end: saved.end ?? null,
+    page: 1,
+  };
+  const save = () => localStorage.setItem(STORE, JSON.stringify({ lang: state.lang, cols: state.cols, start: state.start, end: state.end }));
+
+  let rows = [];        // [{key, from, to, approx, cells:{region:[ev]}}]
+  let totalEvents = 0;
+
+  const $ = (id) => document.getElementById(id);
+  const t = (k, ...a) => { const v = T[state.lang][k]; return typeof v === 'function' ? v(...a) : v; };
+
+  // ---------- year helpers ----------
+  // Years: negative = BCE (no year 0). Before 3000 BCE rows are 500-year bands,
+  // 3000–1001 BCE are 100-year bands, from 1000 BCE on one row per year.
+  function bandOf(y) {
+    if (y < -3000) { const s = Math.floor(y / 500) * 500; return { from: s, to: s + 500, approx: true }; }
+    if (y < -1000) { const s = Math.floor(y / 100) * 100; return { from: s, to: s + 100, approx: true }; }
+    return { from: y, to: y, approx: false };
+  }
+  // Band boundaries are stored as "years before 0" style integers: e.g. from=-3500,to=-3000 means 3500–3000 BCE.
+  function fmtYear(y, lang = state.lang) {
+    if (y < 0) return lang === 'zh' ? `公元前${-y}年` : `${-y} BCE`;
+    return lang === 'zh' ? `${y}年` : `${y}`;
+  }
+  function rowLabelHTML(r) {
+    if (!r.approx) return esc(fmtYear(r.from));
+    const a = -r.from, b = -r.to;
+    return state.lang === 'zh'
+      ? `公元前${a}–<wbr>前${b}年<span class="approx">（约）</span>`
+      : `${a}–<wbr>${b} BCE<span class="approx">approx.</span>`;
+  }
+
+  // ---------- CSV ----------
+  function parseCSV(text) {
+    const out = []; let row = [], f = '', q = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (q) {
+        if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; }
+        else f += c;
+      } else if (c === '"') q = true;
+      else if (c === ',') { row.push(f); f = ''; }
+      else if (c === '\n') { row.push(f); out.push(row); row = []; f = ''; }
+      else if (c !== '\r') f += c;
+    }
+    if (f !== '' || row.length) { row.push(f); out.push(row); }
+    return out;
+  }
+
+  function buildRows(records) {
+    const head = records.shift();
+    const idx = Object.fromEntries(head.map((h, i) => [h.trim(), i]));
+    const map = new Map();
+    totalEvents = 0;
+    for (const rec of records) {
+      if (rec.length < head.length) continue;
+      const region = rec[idx.region];
+      const year = parseInt(rec[idx.year], 10);
+      if (!REGION_BY_ID[region] || !Number.isFinite(year) || year === 0) continue;
+      const ev = {
+        year, region,
+        name: { zh: rec[idx.name_zh], en: rec[idx.name_en] },
+        desc: { zh: rec[idx.desc_zh], en: rec[idx.desc_en] },
+        wiki: { zh: rec[idx.wiki_zh], en: rec[idx.wiki_en] },
+      };
+      const b = bandOf(year);
+      const key = b.from;
+      let r = map.get(key);
+      if (!r) { r = { key, ...b, cells: {} }; map.set(key, r); }
+      (r.cells[region] ||= []).push(ev);
+      totalEvents++;
+    }
+    rows = [...map.values()].sort((a, b) => a.key - b.key);
+    for (const r of rows) for (const k in r.cells) r.cells[k].sort((a, b) => a.year - b.year);
+  }
+
+  // ---------- range options ----------
+  function rangeOptions() {
+    const opts = new Set();
+    const minY = rows.length ? rows[0].from : -10000;
+    const maxY = rows.length ? rows[rows.length - 1].to : new Date().getFullYear();
+    for (let y = Math.floor(minY / 500) * 500; y < -3000; y += 500) opts.add(y);
+    for (let y = -3000; y < -1000; y += 100) opts.add(y);
+    for (let y = -1000; y < 0; y += 100) opts.add(y);
+    opts.add(1);
+    for (let y = 100; y < 1500; y += 100) opts.add(y);
+    for (let y = 1500; y < 1800; y += 50) opts.add(y);
+    for (let y = 1800; y <= maxY; y += 10) opts.add(y);
+    opts.add(minY); opts.add(maxY);
+    return [...opts].filter(y => y !== 0 && y >= minY && y <= maxY).sort((a, b) => a - b);
+  }
+
+  function fillRangeSelects() {
+    const opts = rangeOptions();
+    const minY = opts[0], maxY = opts[opts.length - 1];
+    if (state.start == null || !opts.includes(state.start)) state.start = minY;
+    if (state.end == null || !opts.includes(state.end)) state.end = maxY;
+    for (const [sel, val] of [[$('startSel'), state.start], [$('endSel'), state.end]]) {
+      sel.innerHTML = opts.map(y => `<option value="${y}"${y === val ? ' selected' : ''}>${esc(fmtYear(y))}</option>`).join('');
+    }
+  }
+
+  function visibleRows() {
+    const s = Math.min(state.start, state.end), e = Math.max(state.start, state.end);
+    return rows.filter(r => r.to >= s && r.from <= e);
+  }
+
+  // ---------- rendering ----------
+  function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+  const rName = (id) => REGION_BY_ID[id][state.lang];
+
+  function renderStatic() {
+    document.documentElement.lang = state.lang === 'zh' ? 'zh-CN' : 'en';
+    document.title = state.lang === 'zh' ? '世界编年史 · WorldChronicles' : 'WorldChronicles · 世界编年史';
+    document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+    $('langBtn').textContent = state.lang === 'zh' ? 'EN' : '中文';
+  }
+
+  function renderRegionBar() {
+    const bar = $('regionBar');
+    bar.innerHTML = state.cols.map(id => `<button type="button" class="chip on" data-col="${id}">${esc(rName(id))}</button>`).join('') +
+      `<button type="button" class="chip more" id="moreBtn">${esc(t('more'))}</button>`;
+  }
+
+  function renderTable() {
+    $('headRow').innerHTML = `<th class="ycol">${esc(t('year'))}</th>` +
+      state.cols.map(id => `<th>${esc(rName(id))}</th>`).join('');
+    const vis = visibleRows();
+    const pages = Math.max(1, Math.ceil(vis.length / PAGE_SIZE));
+    state.page = Math.min(Math.max(1, state.page), pages);
+    const slice = vis.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
+    $('body').innerHTML = slice.map(r => {
+      const cells = state.cols.map(id => {
+        const evs = r.cells[id] || [];
+        return `<td>${evs.map(ev => `<button type="button" class="ev" data-k="${r.key}" data-r="${id}" data-i="${evs.indexOf(ev)}">${esc(ev.name[state.lang] || ev.name.zh || ev.name.en)}</button>`).join('')}</td>`;
+      }).join('');
+      return `<tr><td class="ycol">${rowLabelHTML(r)}</td>${cells}</tr>`;
+    }).join('');
+    $('empty').hidden = vis.length > 0;
+    $('empty').textContent = t('empty');
+    renderPager(pages);
+    const evCount = vis.reduce((n, r) => n + Object.values(r.cells).reduce((m, a) => m + a.length, 0), 0);
+    $('stats').textContent = t('stats', vis.length, evCount);
+  }
+
+  function renderPager(pages) {
+    const p = state.page;
+    const opts = Array.from({ length: pages }, (_, i) => `<option value="${i + 1}"${i + 1 === p ? ' selected' : ''}>${esc(t('page', i + 1, pages))}</option>`).join('');
+    $('pager').innerHTML =
+      `<button type="button" data-p="1" ${p === 1 ? 'disabled' : ''} aria-label="${esc(t('first'))}">«</button>` +
+      `<button type="button" data-p="${p - 1}" ${p === 1 ? 'disabled' : ''} aria-label="${esc(t('prev'))}">‹</button>` +
+      `<select id="pageSel" aria-label="page">${opts}</select>` +
+      `<button type="button" data-p="${p + 1}" ${p === pages ? 'disabled' : ''} aria-label="${esc(t('next'))}">›</button>` +
+      `<button type="button" data-p="${pages}" ${p === pages ? 'disabled' : ''} aria-label="${esc(t('last'))}">»</button>`;
+  }
+
+  function renderAll() { renderStatic(); fillRangeSelects(); renderRegionBar(); renderTable(); }
+
+  // ---------- popups ----------
+  function openSheet(el) { el.hidden = false; el.querySelector('.x').focus(); }
+  function closeSheets() { document.querySelectorAll('.sheet').forEach(s => { s.hidden = true; }); }
+
+  function wikiUrl(lang, title) { return `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`; }
+
+  function showEvent(ev) {
+    const L = state.lang, O = L === 'zh' ? 'en' : 'zh';
+    $('popTitle').textContent = ev.name[L] || ev.name[O];
+    const yr = (ev.year < -1000 ? t('approx') + (L === 'en' ? ' ' : '') : '') + fmtYear(ev.year);
+    $('popMeta').textContent = `${yr} · ${rName(ev.region)}`;
+    $('popDesc').textContent = ev.desc[L] || ev.desc[O];
+    const link = $('popLink');
+    if (ev.wiki[L]) { link.href = wikiUrl(L, ev.wiki[L]); link.textContent = t('wiki'); link.hidden = false; }
+    else if (ev.wiki[O]) { link.href = wikiUrl(O, ev.wiki[O]); link.textContent = t('wikiOther'); link.hidden = false; }
+    else { link.hidden = true; link.removeAttribute('href'); }
+    openSheet($('popup'));
+    if (window.gtag) gtag('event', 'view_event', { event_label: ev.name.en || ev.name.zh });
+  }
+
+  function showMore(pending) {
+    const body = $('moreBody');
+    $('moreTitle').textContent = t('moreTitle');
+    if (!pending) {
+      const others = REGIONS.filter(r => !state.cols.includes(r.id));
+      body.innerHTML = `<p class="more-hint">${esc(t('pickHint'))}</p><div class="more-list">` +
+        others.map(r => `<button type="button" class="chip" data-pick="${r.id}">${esc(r[state.lang])}</button>`).join('') + '</div>';
+    } else {
+      body.innerHTML = `<p class="more-hint">${esc(t('replaceHint', rName(pending)))}</p><div class="more-list">` +
+        state.cols.map((id, i) => `<button type="button" class="chip on" data-replace="${i}" data-with="${pending}">${esc(rName(id))}</button>`).join('') + '</div>';
+    }
+    openSheet($('moreMenu'));
+  }
+
+  // ---------- events ----------
+  function bind() {
+    $('langBtn').addEventListener('click', () => { state.lang = state.lang === 'zh' ? 'en' : 'zh'; save(); renderAll(); });
+    $('startSel').addEventListener('change', e => { state.start = +e.target.value; state.page = 1; save(); renderTable(); });
+    $('endSel').addEventListener('change', e => { state.end = +e.target.value; state.page = 1; save(); renderTable(); });
+    $('regionBar').addEventListener('click', e => {
+      if (e.target.closest('#moreBtn')) showMore();
+      const c = e.target.closest('[data-col]');
+      if (c) showMore(); // tapping a selected region also opens the picker
+    });
+    $('moreBody').addEventListener('click', e => {
+      const pick = e.target.closest('[data-pick]');
+      if (pick) { showMore(pick.dataset.pick); return; }
+      const rep = e.target.closest('[data-replace]');
+      if (rep) {
+        state.cols[+rep.dataset.replace] = rep.dataset.with;
+        save(); closeSheets(); renderRegionBar(); renderTable();
+      }
+    });
+    $('pager').addEventListener('click', e => {
+      const b = e.target.closest('button[data-p]');
+      if (b && !b.disabled) { state.page = +b.dataset.p; renderTable(); scrollTop(); }
+    });
+    $('pager').addEventListener('change', e => { if (e.target.id === 'pageSel') { state.page = +e.target.value; renderTable(); scrollTop(); } });
+    $('body').addEventListener('click', e => {
+      const b = e.target.closest('.ev');
+      if (!b) return;
+      const r = rows.find(x => x.key === +b.dataset.k);
+      const ev = r && r.cells[b.dataset.r][+b.dataset.i];
+      if (ev) showEvent(ev);
+    });
+    document.querySelectorAll('.sheet').forEach(s => s.addEventListener('click', e => {
+      if (e.target === s || e.target.closest('[data-close]')) closeSheets();
+    }));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheets(); });
+  }
+  function scrollTop() { document.querySelector('.table-wrap').scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+
+  async function init() {
+    renderStatic();
+    renderRegionBar();
+    $('empty').hidden = false; $('empty').textContent = t('loading');
+    bind();
+    try {
+      const res = await fetch('data/events.csv', { cache: 'no-cache' });
+      if (!res.ok) throw new Error(res.status);
+      buildRows(parseCSV(await res.text()));
+      renderAll();
+    } catch (err) {
+      console.error(err);
+      $('empty').hidden = false; $('empty').textContent = t('loadErr');
+    }
+  }
+  init();
+})();

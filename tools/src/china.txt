@@ -1,0 +1,246 @@
+-10000|Early pottery at Xianrendong|仙人洞遗址早期陶器|Xianrendong Cave in Jiangxi yields some of the world's oldest pottery, dated to around 20,000–10,000 BCE.|江西仙人洞遗址出土世界上最古老的陶器之一，年代约为距今两万至一万年前。|Xianrendong Cave
+-7000|Jiahu culture|贾湖文化|Neolithic settlement in Henan with early rice cultivation, bone flutes and possible proto-writing symbols.|河南新石器时代聚落，有早期稻作、骨笛和可能的原始刻符。|Jiahu
+-6500|Pengtoushan culture|彭头山文化|One of the earliest rice-farming cultures in the middle Yangtze valley.|长江中游最早的稻作文化之一。|Pengtoushan culture
+-5000|Yangshao culture|仰韶文化|Neolithic culture of the Yellow River valley known for painted pottery.|黄河流域以彩陶著称的新石器文化。|Yangshao culture
+-5000|Hemudu culture|河姆渡文化|Neolithic culture in Zhejiang with stilt houses and paddy rice farming.|浙江新石器文化，以干栏式建筑和水稻种植闻名。|Hemudu culture
+-4700|Banpo village|半坡遗址|A well-preserved Yangshao village near Xi'an with houses, kilns and cemeteries.|西安附近保存完好的仰韶文化村落遗址，有房屋、陶窑和墓地。|Banpo
+-4700|Hongshan culture|红山文化|Neolithic culture in Inner Mongolia and Liaoning known for jade dragons.|分布于内蒙古与辽宁的新石器文化，以玉龙著称。|Hongshan culture
+-4300|Dawenkou culture|大汶口文化|Neolithic culture in Shandong, precursor of the Longshan culture.|山东新石器文化，龙山文化的前身。|Dawenkou culture
+-3300|Liangzhu culture|良渚文化|Lower Yangtze culture with large walled city, waterworks and fine jade ritual objects.|长江下游文化，拥有大型城址、水利系统和精美玉礼器。|Liangzhu culture
+-3000|Longshan culture|龙山文化|Late Neolithic culture of the Yellow River known for thin black eggshell pottery.|黄河流域晚期新石器文化，以薄如蛋壳的黑陶著称。|Longshan culture
+-2800|Sanxingdui culture|三星堆文化|Bronze Age culture in Sichuan famous for its large bronze masks and figures.|四川青铜文化，以巨大的青铜面具和人像闻名。|Sanxingdui
+-2300|Taosi site|陶寺遗址|Large Longshan walled town in Shanxi with a possible astronomical observatory.|山西龙山时代大型城址，可能有古观象台。|Taosi
+-2070|Xia dynasty|夏朝|Traditionally the first dynasty of China, founded by Yu the Great.|传统上中国第一个朝代，由大禹之子启建立。|Xia dynasty
+-1900|Erlitou culture|二里头文化|Early Bronze Age urban culture in Henan, often linked to the Xia dynasty.|河南早期青铜时代城市文化，常被视为夏文化。|Erlitou culture
+-1600|Shang dynasty founded|商朝建立|Tang of Shang overthrows the Xia and founds the Shang dynasty.|商汤灭夏，建立商朝。|Shang dynasty
+-1300|Pan Geng moves capital to Yin|盘庚迁殷|King Pan Geng moves the Shang capital to Yin (near Anyang), which flourishes for over 250 years.|商王盘庚迁都于殷（今安阳），此后繁荣两百多年。|Yinxu
+-1250|Oracle bone script|甲骨文|The earliest known mature Chinese writing appears on Shang oracle bones.|商代甲骨上出现已知最早的成熟汉字。|Oracle bone script
+-1200|Fu Hao|妇好|Queen and military general of King Wu Ding; her intact tomb was found in 1976.|商王武丁的王后和将领，其墓于1976年完整发现。|Fu Hao
+-1046|Battle of Muye|牧野之战|King Wu of Zhou defeats the Shang, founding the Zhou dynasty.|周武王在牧野击败商军，建立周朝。|Battle of Muye
+-1042|Duke of Zhou regency|周公摄政|The Duke of Zhou serves as regent and suppresses the Rebellion of the Three Guards.|周公辅佐成王，平定三监之乱。|Duke of Zhou
+-841|Gonghe Regency|共和行政|Start of the Gonghe Regency; the beginning of precisely dated Chinese history.|共和行政开始，中国历史有确切纪年自此始。|Gonghe Regency
+-771|Fall of Western Zhou|西周灭亡|Haojing is sacked; the Zhou move east to Luoyi, starting the Eastern Zhou.|镐京被犬戎攻破，周室东迁洛邑，东周开始。|Western Zhou
+-770|Spring and Autumn period|春秋时期|Era of rival states under nominal Zhou rule, named after the Spring and Autumn Annals.|诸侯争霸、周室式微的时代，因《春秋》得名。|Spring and Autumn period
+-685|Duke Huan of Qi|齐桓公即位|Duke Huan of Qi takes the throne and, advised by Guan Zhong, becomes the first hegemon.|齐桓公即位，任用管仲，成为春秋首位霸主。|Duke Huan of Qi
+-632|Battle of Chengpu|城濮之战|Jin defeats Chu, making Duke Wen of Jin hegemon.|晋军在城濮击败楚军，晋文公称霸。|Battle of Chengpu
+-551|Birth of Confucius|孔子诞生|Confucius is born in the state of Lu.|孔子生于鲁国。|Confucius
+-536|Zheng publishes law code|子产铸刑书|Zichan of Zheng casts the state's penal code in bronze, an early public law code.|郑国子产铸刑书于鼎，是早期的成文法公布。|Zichan
+-512|The Art of War|《孙子兵法》|Sun Tzu presents his military treatise to King Helü of Wu, according to tradition.|相传孙武以兵法十三篇见吴王阖闾。|The Art of War
+-506|Battle of Boju|柏举之战|Wu, led by Sun Tzu and Wu Zixu, crushes Chu and captures its capital Ying.|吴军在孙武、伍子胥指挥下大败楚军，攻入郢都。|Battle of Boju
+-494|Goujian surrenders to Wu|勾践卧薪尝胆|King Goujian of Yue is defeated by Fuchai of Wu and later takes revenge after years of hardship.|越王勾践被吴王夫差击败，此后卧薪尝胆终灭吴。|Goujian
+-479|Death of Confucius|孔子逝世|Confucius dies; his disciples later compile the Analects.|孔子去世，弟子后来编成《论语》。|Analects
+-475|Warring States period|战国时期|Era of seven major states competing for supremacy until Qin unification.|七雄并立、争战不休的时代，直至秦统一。|Warring States period
+-473|Yue conquers Wu|越灭吴|King Goujian of Yue destroys the state of Wu.|越王勾践灭吴。|Wu (state)
+-453|Partition of Jin|三家分晋|The Han, Zhao and Wei clans destroy the Zhi clan and divide Jin.|韩、赵、魏三家灭智氏，瓜分晋国。|Partition of Jin
+-403|Han, Zhao and Wei recognised|周王承认韩赵魏|The Zhou king recognises Han, Zhao and Wei as states.|周威烈王正式册封韩、赵、魏为诸侯。|Partition of Jin
+-372|Birth of Mencius|孟子诞生|Mencius, the leading Confucian thinker after Confucius, is born.|孔子之后最重要的儒家思想家孟子出生。|Mencius
+-356|Shang Yang's reforms|商鞅变法|Shang Yang begins legalist reforms in Qin, strengthening the state.|商鞅在秦国推行法家变法，使秦国强大。|Shang Yang
+-341|Battle of Maling|马陵之战|Qi strategist Sun Bin defeats Wei; Wei general Pang Juan dies.|齐国军师孙膑大败魏军，庞涓战死。|Battle of Maling
+-307|Hu clothing and archery|胡服骑射|King Wuling of Zhao adopts nomad dress and mounted archery for his army.|赵武灵王推行胡服骑射，改革军制。|King Wuling of Zhao
+-278|Death of Qu Yuan|屈原投江|Poet Qu Yuan drowns himself after Qin captures the Chu capital; commemorated by the Dragon Boat Festival.|秦军攻破楚都后，诗人屈原投汨罗江，端午节由此纪念。|Qu Yuan
+-260|Battle of Changping|长平之战|Qin crushes Zhao in one of the largest battles of the ancient world.|秦军在长平大败赵军，是古代规模最大的战役之一。|Battle of Changping
+-256|Dujiangyan|都江堰|Li Bing builds the Dujiangyan irrigation system in Sichuan, still in use today.|李冰在四川修建都江堰水利工程，至今仍在使用。|Dujiangyan
+-256|End of the Zhou dynasty|周朝灭亡|Qin conquers the last Zhou king's domain.|秦灭东周王室。|Zhou dynasty
+-246|Zhengguo Canal|郑国渠|Qin builds the Zhengguo Canal, greatly increasing farmland in Guanzhong.|秦国修建郑国渠，大大增加关中良田。|Zhengguo Canal
+-227|Jing Ke's assassination attempt|荆轲刺秦王|Jing Ke tries and fails to assassinate the King of Qin.|荆轲刺杀秦王嬴政未遂。|Jing Ke
+-221|Qin unifies China|秦统一中国|King Zheng of Qin conquers the last rival state and proclaims himself the First Emperor.|秦王嬴政灭六国，自称始皇帝。|Qin's wars of unification
+-221|Standardisation under Qin|书同文、车同轨|Qin standardises script, currency, weights, measures and axle widths.|秦统一文字、货币、度量衡和车轨。|Qin dynasty
+-215|Great Wall of Qin|秦长城|Meng Tian links earlier walls into a long northern wall against the Xiongnu.|蒙恬将原有城墙连成万里长城，以防匈奴。|Great Wall of China
+-214|Lingqu Canal|灵渠|The Lingqu Canal links the Yangtze and Pearl River systems.|灵渠开通，连接长江与珠江水系。|Lingqu
+-213|Burning of books|焚书坑儒|Qin orders the burning of books and, by tradition, the burial of scholars.|秦下令焚书，相传又坑杀儒生。|Burning of books and burying of scholars
+-210|Terracotta Army|兵马俑|The First Emperor dies and is buried with an army of terracotta warriors.|秦始皇去世，以兵马俑陪葬。|Terracotta Army
+-209|Dazexiang uprising|大泽乡起义|Chen Sheng and Wu Guang lead the first major revolt against Qin.|陈胜、吴广在大泽乡发动第一次大规模反秦起义。|Dazexiang uprising
+-207|Battle of Julu|巨鹿之战|Xiang Yu defeats the main Qin army.|项羽在巨鹿击败秦军主力。|Battle of Julu
+-206|Fall of Qin|秦朝灭亡|Liu Bang captures Xianyang; the Qin dynasty ends.|刘邦攻入咸阳，秦朝灭亡。|Qin dynasty
+-206|Feast at Hong Gate|鸿门宴|Liu Bang narrowly escapes Xiang Yu's banquet at Hongmen.|刘邦在鸿门宴上险中脱身。|Feast at Hong Gate
+-202|Han dynasty founded|汉朝建立|Liu Bang defeats Xiang Yu at Gaixia and becomes Emperor Gaozu of Han.|刘邦在垓下击败项羽，称帝建立汉朝。|Battle of Gaixia
+-200|Battle of Baideng|白登之围|Emperor Gaozu is surrounded by the Xiongnu; Han begins the heqin marriage policy.|汉高祖被匈奴围困于白登，此后汉朝实行和亲政策。|Battle of Baideng
+-154|Rebellion of the Seven States|七国之乱|Seven vassal kingdoms revolt against the Han court and are crushed.|七个诸侯国起兵反叛汉朝，被平定。|Rebellion of the Seven States
+-141|Emperor Wu of Han|汉武帝即位|Emperor Wu begins a 54-year reign of expansion.|汉武帝即位，开始长达54年的扩张统治。|Emperor Wu of Han
+-138|Zhang Qian's mission|张骞出使西域|Zhang Qian travels to Central Asia, opening the way for the Silk Road.|张骞出使西域，为丝绸之路的开通铺路。|Zhang Qian
+-134|Confucianism made state doctrine|罢黜百家，独尊儒术|On Dong Zhongshu's advice, Confucianism becomes the official ideology.|汉武帝采纳董仲舒建议，独尊儒术。|Dong Zhongshu
+-119|Battle of Mobei|漠北之战|Wei Qing and Huo Qubing defeat the Xiongnu deep in the Mongolian steppe.|卫青、霍去病深入漠北大败匈奴。|Battle of Mobei
+-111|Han conquest of Nanyue|汉灭南越|Han conquers Nanyue in today's Guangdong and northern Vietnam.|汉朝灭南越国（今广东及越南北部）。|Han conquest of Nanyue
+-104|Taichu calendar|太初历|Han adopts the Taichu calendar.|汉朝颁行太初历。|Taichu calendar
+-91|Records of the Grand Historian|《史记》|Sima Qian completes the Shiji, China's first comprehensive history.|司马迁完成《史记》，中国第一部纪传体通史。|Records of the Grand Historian
+-60|Protectorate of the Western Regions|西域都护府|Han establishes the Protectorate of the Western Regions.|汉朝设立西域都护府。|Protectorate of the Western Regions
+-33|Wang Zhaojun|昭君出塞|Wang Zhaojun is married to the Xiongnu chanyu to secure peace.|王昭君远嫁匈奴呼韩邪单于，促成和平。|Wang Zhaojun
+9|Xin dynasty|新朝|Wang Mang usurps the Han throne and founds the Xin dynasty.|王莽篡汉，建立新朝。|Xin dynasty
+17|Red Eyebrows rebellion|赤眉起义|Peasant rebels rise against Wang Mang.|农民起义军反抗王莽统治。|Red Eyebrows
+23|Battle of Kunyang|昆阳之战|Liu Xiu defeats Wang Mang's huge army; Xin collapses soon after.|刘秀以少胜多击败王莽大军，新朝随即崩溃。|Battle of Kunyang
+25|Eastern Han founded|东汉建立|Liu Xiu restores the Han as Emperor Guangwu, with Luoyang as capital.|刘秀称帝，即汉光武帝，定都洛阳。|Eastern Han
+68|White Horse Temple|白马寺|Traditionally the first Buddhist temple in China is built at Luoyang.|相传中国第一座佛寺白马寺在洛阳建立。|White Horse Temple
+73|Ban Chao in the Western Regions|班超经营西域|Ban Chao restores Han control over the Tarim Basin.|班超重新确立汉朝对西域的控制。|Ban Chao
+97|Gan Ying's mission|甘英出使大秦|Gan Ying is sent toward the Roman Empire and reaches the Persian Gulf.|甘英奉命出使大秦（罗马），到达波斯湾。|Gan Ying
+105|Cai Lun improves paper|蔡伦改进造纸术|Court official Cai Lun presents an improved method of papermaking.|宦官蔡伦改进造纸术并呈献朝廷。|Cai Lun
+132|Zhang Heng's seismoscope|张衡地动仪|Zhang Heng invents a seismoscope to detect distant earthquakes.|张衡发明候风地动仪，可探测远方地震。|Zhang Heng
+166|Partisan Prohibitions|党锢之祸|Eunuchs purge scholar-officials from government.|宦官集团打击士大夫，禁锢党人。|Disasters of the Partisan Prohibitions
+184|Yellow Turban Rebellion|黄巾起义|Zhang Jue leads a massive peasant revolt that fatally weakens the Han.|张角领导大规模农民起义，严重削弱东汉。|Yellow Turban Rebellion
+189|Dong Zhuo seizes power|董卓专权|Warlord Dong Zhuo takes control of the court and burns Luoyang.|军阀董卓控制朝廷，后焚毁洛阳。|Dong Zhuo
+200|Battle of Guandu|官渡之战|Cao Cao defeats Yuan Shao, gaining control of northern China.|曹操击败袁绍，控制北方。|Battle of Guandu
+208|Battle of Red Cliffs|赤壁之战|Sun Quan and Liu Bei defeat Cao Cao's fleet on the Yangtze.|孙权与刘备联军在长江赤壁大败曹军。|Battle of Red Cliffs
+220|End of Han, Cao Wei founded|汉亡，曹魏建立|Cao Pi forces the last Han emperor to abdicate, starting the Three Kingdoms period.|曹丕逼汉献帝禅让，三国时代开始。|Cao Wei
+221|Shu Han founded|蜀汉建立|Liu Bei proclaims himself emperor in Chengdu.|刘备在成都称帝，建立蜀汉。|Shu Han
+222|Battle of Xiaoting|夷陵之战|Wu general Lu Xun defeats Liu Bei.|东吴陆逊在夷陵大败刘备。|Battle of Xiaoting
+229|Eastern Wu|东吴称帝|Sun Quan proclaims himself emperor of Wu.|孙权称帝，建立吴国。|Eastern Wu
+234|Death of Zhuge Liang|诸葛亮去世|Shu chancellor Zhuge Liang dies at Wuzhang Plains during his last northern campaign.|蜀汉丞相诸葛亮在最后一次北伐中病逝于五丈原。|Zhuge Liang
+249|Incident at Gaoping Tombs|高平陵之变|Sima Yi seizes power in Wei.|司马懿发动政变，掌握曹魏大权。|Incident at the Gaoping Tombs
+263|Wei conquers Shu|魏灭蜀|Wei forces conquer Shu Han.|魏军灭蜀汉。|Conquest of Shu by Wei
+266|Jin dynasty founded|西晋建立|Sima Yan forces Wei to abdicate and founds the Jin dynasty.|司马炎代魏称帝，建立晋朝。|Jin dynasty (266–420)
+280|Jin conquers Wu|晋灭吴|Jin conquers Wu, reunifying China.|晋灭吴，重新统一中国。|Conquest of Wu by Jin
+291|War of the Eight Princes|八王之乱|Civil war among Jin princes devastates northern China.|西晋诸王混战，北方残破。|War of the Eight Princes
+304|Sixteen Kingdoms|五胡十六国|Non-Han peoples found states across northern China.|北方各族先后建立政权，十六国时期开始。|Sixteen Kingdoms
+311|Disaster of Yongjia|永嘉之乱|Xiongnu forces sack Luoyang and capture the Jin emperor.|匈奴攻陷洛阳，俘获晋怀帝。|Disaster of Yongjia
+317|Eastern Jin|东晋建立|Sima Rui re-establishes the Jin at Jiankang (Nanjing).|司马睿在建康（今南京）重建晋朝。|Eastern Jin
+353|Orchid Pavilion Preface|《兰亭集序》|Calligrapher Wang Xizhi writes the celebrated Lantingji Xu.|书法家王羲之写下《兰亭集序》。|Lantingji Xu
+366|Mogao Caves begun|莫高窟开凿|The first Buddhist cave temples are carved at Dunhuang.|敦煌莫高窟开始开凿。|Mogao Caves
+383|Battle of Fei River|淝水之战|Eastern Jin defeats the much larger Former Qin army.|东晋以少胜多击败前秦大军。|Battle of Fei River
+399|Faxian's pilgrimage|法显西行|Monk Faxian travels to India to collect Buddhist scriptures.|僧人法显西行印度求取佛经。|Faxian
+420|Liu Song dynasty|刘宋建立|Liu Yu founds the Song, beginning the Southern Dynasties.|刘裕建立宋朝，南朝开始。|Liu Song dynasty
+439|Northern Wei unifies the north|北魏统一北方|Northern Wei conquers Northern Liang, ending the Sixteen Kingdoms.|北魏灭北凉，统一北方，十六国时期结束。|Northern Wei
+460|Yungang Grottoes|云冈石窟|Northern Wei begins carving the Yungang Buddhist grottoes.|北魏开凿云冈石窟。|Yungang Grottoes
+462|Zu Chongzhi's calendar|祖冲之|Zu Chongzhi presents the Daming calendar; he computes π to seven digits.|祖冲之献大明历，并将圆周率精确到小数点后七位。|Zu Chongzhi
+494|Xiaowen moves capital to Luoyang|孝文帝迁都洛阳|Emperor Xiaowen of Northern Wei moves the capital and promotes sinicisation.|北魏孝文帝迁都洛阳，推行汉化改革。|Emperor Xiaowen of Northern Wei
+495|Shaolin Monastery|少林寺|The Shaolin Monastery is founded on Mount Song.|嵩山少林寺建立。|Shaolin Monastery
+534|Split of Northern Wei|北魏分裂|Northern Wei splits into Eastern and Western Wei.|北魏分裂为东魏和西魏。|Northern Wei
+548|Hou Jing rebellion|侯景之乱|Hou Jing's revolt devastates the Liang dynasty.|侯景叛乱，梁朝遭受重创。|Hou Jing
+581|Sui dynasty founded|隋朝建立|Yang Jian founds the Sui dynasty as Emperor Wen.|杨坚建立隋朝，是为隋文帝。|Sui dynasty
+589|Sui reunifies China|隋灭陈统一中国|Sui conquers Chen, ending nearly three centuries of division.|隋灭陈，结束近三百年分裂。|Sui conquest of Chen
+605|Grand Canal|大运河|Emperor Yang of Sui begins the Grand Canal linking north and south.|隋炀帝开凿大运河，连通南北。|Grand Canal (China)
+605|Imperial examination|科举制度|The Sui establishes the imperial examination system.|隋朝创立科举制度。|Imperial examination
+612|Goguryeo–Sui War|隋征高句丽|Sui's massive campaign against Goguryeo ends in disaster.|隋朝大举征讨高句丽，惨败而归。|Goguryeo–Sui War
+618|Tang dynasty founded|唐朝建立|Li Yuan founds the Tang dynasty at Chang'an.|李渊在长安建立唐朝。|Tang dynasty
+626|Xuanwu Gate Incident|玄武门之变|Li Shimin kills his brothers and becomes Emperor Taizong.|李世民杀死兄弟，随后即位为唐太宗。|Xuanwu Gate Incident
+629|Xuanzang's journey|玄奘西行|Monk Xuanzang sets out for India, returning in 645 with Buddhist texts.|玄奘西行印度求法，645年携经书返回。|Xuanzang
+630|Tang defeats Eastern Turks|唐灭东突厥|Tang defeats the Eastern Turkic Khaganate; Taizong is hailed as Heavenly Khan.|唐朝灭东突厥，唐太宗被尊为天可汗。|Tang campaign against the Eastern Turks
+641|Princess Wencheng|文成公主入藏|Princess Wencheng marries Tibetan king Songtsen Gampo.|文成公主嫁给吐蕃赞普松赞干布。|Princess Wencheng
+668|Tang–Silla conquer Goguryeo|唐灭高句丽|Tang and Silla forces conquer Goguryeo.|唐与新罗联军灭高句丽。|Goguryeo–Tang War
+690|Wu Zetian|武则天称帝|Wu Zetian becomes China's only female emperor, founding the Zhou.|武则天称帝，改国号为周，是中国唯一的女皇帝。|Wu Zetian
+712|Emperor Xuanzong|唐玄宗即位|Xuanzong begins the Kaiyuan era, the height of Tang prosperity.|唐玄宗即位，开创开元盛世。|Emperor Xuanzong of Tang
+751|Battle of Talas|怛罗斯之战|Abbasid forces defeat the Tang in Central Asia.|阿拔斯王朝在中亚击败唐军。|Battle of Talas
+755|An Lushan Rebellion|安史之乱|General An Lushan rebels; the war lasts until 763 and devastates the Tang.|安禄山起兵叛乱，战乱持续至763年，唐朝由盛转衰。|An Lushan rebellion
+762|Death of Li Bai|李白去世|The great Tang poet Li Bai dies.|唐代伟大诗人李白去世。|Li Bai
+770|Death of Du Fu|杜甫去世|The great Tang poet Du Fu dies.|唐代伟大诗人杜甫去世。|Du Fu
+780|Two-tax system|两税法|Tang replaces the equal-field taxes with the two-tax system.|唐朝实行两税法，取代租庸调制。|Two-tax system
+845|Great Anti-Buddhist Persecution|会昌灭佛|Emperor Wuzong closes thousands of Buddhist monasteries.|唐武宗下令拆毁数千座佛寺。|Huichang persecution of Buddhism
+868|Diamond Sutra printed|《金刚经》刻印|The oldest dated printed book, a copy of the Diamond Sutra, is made.|现存最早有确切日期的印刷书籍《金刚经》刻成。|Diamond Sutra
+875|Huang Chao rebellion|黄巢起义|Huang Chao's rebellion sweeps across China and captures Chang'an.|黄巢起义席卷全国，攻占长安。|Huang Chao rebellion
+907|End of Tang|唐朝灭亡|Zhu Wen deposes the last Tang emperor, starting the Five Dynasties period.|朱温废唐哀帝，五代十国开始。|Five Dynasties and Ten Kingdoms period
+916|Liao dynasty|辽朝建立|Abaoji founds the Khitan Liao dynasty.|耶律阿保机建立契丹国（辽朝）。|Liao dynasty
+936|Sixteen Prefectures ceded|割让燕云十六州|Shi Jingtang cedes the Sixteen Prefectures to the Khitans.|石敬瑭将燕云十六州割让给契丹。|Sixteen Prefectures
+960|Song dynasty founded|北宋建立|Zhao Kuangyin seizes power in the Chenqiao Mutiny and founds the Song.|赵匡胤发动陈桥兵变，建立宋朝。|Chenqiao Mutiny
+961|Wine cup reform|杯酒释兵权|Emperor Taizu persuades his generals to give up their commands.|宋太祖以杯酒释兵权，收回将领兵权。|Song Taizu
+979|Song reunifies China proper|北宋统一|Song conquers Northern Han, completing reunification.|宋灭北汉，完成统一。|Northern Han
+1004|Treaty of Chanyuan|澶渊之盟|Song agrees to pay annual tribute to the Liao.|宋与辽订立澶渊之盟，宋每年向辽纳岁币。|Chanyuan Treaty
+1038|Western Xia|西夏建立|Li Yuanhao founds the Tangut Western Xia dynasty.|李元昊建立党项族的西夏王朝。|Western Xia
+1041|Movable type|活字印刷术|Bi Sheng invents movable type printing, as recorded by Shen Kuo.|毕昇发明活字印刷术，见载于沈括《梦溪笔谈》。|Bi Sheng
+1044|Wujing Zongyao|《武经总要》|A military manual contains the earliest known formula for gunpowder.|《武经总要》记载了已知最早的火药配方。|Wujing Zongyao
+1069|Wang Anshi's reforms|王安石变法|Chancellor Wang Anshi launches the New Policies.|宰相王安石推行新法。|Wang Anshi
+1084|Zizhi Tongjian|《资治通鉴》|Sima Guang completes the Comprehensive Mirror in Aid of Governance.|司马光完成《资治通鉴》。|Zizhi Tongjian
+1088|Dream Pool Essays|《梦溪笔谈》|Shen Kuo writes about the magnetic compass and many sciences.|沈括著《梦溪笔谈》，记载指南针等科学知识。|Dream Pool Essays
+1115|Jin dynasty founded|金朝建立|Wanyan Aguda founds the Jurchen Jin dynasty.|完颜阿骨打建立女真族金朝。|Jin dynasty (1115–1234)
+1125|Liao falls|辽朝灭亡|The Jin conquer the Liao.|金灭辽。|Liao dynasty
+1127|Jingkang Incident|靖康之变|Jin captures Kaifeng and two Song emperors; the Southern Song begins.|金军攻陷开封，俘虏徽、钦二帝，南宋开始。|Jingkang incident
+1142|Death of Yue Fei|岳飞遇害|General Yue Fei is executed on false charges.|名将岳飞以莫须有罪名被杀。|Yue Fei
+1161|Battle of Caishi|采石之战|Song uses gunpowder weapons to repel a Jin invasion on the Yangtze.|宋军在采石矶用火器击退金军渡江。|Battle of Caishi
+1190|Zhu Xi's Four Books|朱熹编定四书|Zhu Xi publishes the Four Books with commentary, shaping Neo-Confucianism.|朱熹刊行《四书章句集注》，奠定理学基础。|Zhu Xi
+1206|Genghis Khan|成吉思汗|Temüjin is proclaimed Genghis Khan of the Mongols.|铁木真被尊为成吉思汗。|Genghis Khan
+1215|Mongols take Zhongdu|蒙古攻陷中都|Mongols capture the Jin capital, today's Beijing.|蒙古军攻陷金中都（今北京）。|Siege of Zhongdu
+1227|Western Xia destroyed|西夏灭亡|Mongols destroy Western Xia; Genghis Khan dies.|蒙古灭西夏，成吉思汗去世。|Mongol conquest of Western Xia
+1234|Jin falls|金朝灭亡|Mongols and Song destroy the Jin dynasty.|蒙古与南宋联军灭金。|Mongol conquest of the Jin dynasty
+1271|Yuan dynasty|元朝建立|Kublai Khan proclaims the Yuan dynasty.|忽必烈定国号为元。|Yuan dynasty
+1275|Marco Polo arrives|马可·波罗来华|Venetian Marco Polo reaches Kublai Khan's court, by his own account.|据其自述，威尼斯人马可·波罗抵达忽必烈宫廷。|Marco Polo
+1279|Battle of Yamen|崖山海战|The Yuan defeat the last Song forces, ending the Song dynasty.|元军在崖山击败南宋残余，宋朝灭亡。|Battle of Yamen
+1280|Shoushi calendar|授时历|Guo Shoujing produces the highly accurate Shoushi calendar.|郭守敬编制精确的授时历。|Shoushi calendar
+1351|Red Turban Rebellion|红巾军起义|Rebels rise against Yuan rule.|红巾军起义反抗元朝统治。|Red Turban Rebellions
+1363|Battle of Lake Poyang|鄱阳湖之战|Zhu Yuanzhang defeats Chen Youliang in a huge naval battle.|朱元璋在鄱阳湖水战中击败陈友谅。|Battle of Lake Poyang
+1368|Ming dynasty founded|明朝建立|Zhu Yuanzhang founds the Ming and drives the Yuan from Beijing.|朱元璋建立明朝，元朝退出大都。|Ming dynasty
+1380|Abolition of the chancellorship|废除丞相|The Hongwu Emperor executes Hu Weiyong and abolishes the chancellorship.|洪武帝诛杀胡惟庸，废除丞相制度。|Hu Weiyong
+1399|Jingnan campaign|靖难之役|Prince Zhu Di rebels against the Jianwen Emperor and seizes the throne in 1402.|燕王朱棣起兵靖难，1402年夺取皇位。|Jingnan campaign
+1405|Zheng He's voyages|郑和下西洋|Zheng He leads the first of seven great treasure voyages.|郑和率船队第一次下西洋，共七次。|Zheng He
+1408|Yongle Encyclopedia|《永乐大典》|The vast Yongle Encyclopedia is completed.|卷帙浩繁的《永乐大典》编成。|Yongle Encyclopedia
+1420|Forbidden City completed|紫禁城建成|The Forbidden City in Beijing is completed; the capital moves there in 1421.|北京紫禁城建成，1421年正式迁都。|Forbidden City
+1449|Tumu Crisis|土木堡之变|The Oirats capture the Zhengtong Emperor.|瓦剌俘虏明英宗。|Tumu Crisis
+1557|Portuguese in Macau|葡萄牙人居留澳门|The Portuguese gain permission to settle in Macau.|葡萄牙人获准在澳门居留。|Portuguese Macau
+1567|Haijin relaxed|隆庆开关|The Ming partly lifts the ban on maritime trade.|明朝部分解除海禁。|Haijin
+1573|Zhang Juzheng's reforms|张居正改革|Grand Secretary Zhang Juzheng reforms taxes with the Single Whip law.|首辅张居正推行一条鞭法等改革。|Zhang Juzheng
+1578|Compendium of Materia Medica|《本草纲目》|Li Shizhen completes his great pharmacopoeia.|李时珍完成《本草纲目》。|Compendium of Materia Medica
+1592|Imjin War|万历朝鲜之役|Ming sends armies to help Korea repel the Japanese invasion.|明朝出兵援助朝鲜抵抗日本侵略。|Japanese invasions of Korea (1592–1598)
+1601|Matteo Ricci in Beijing|利玛窦进京|Jesuit Matteo Ricci is allowed to reside in Beijing.|耶稣会士利玛窦获准居住北京。|Matteo Ricci
+1616|Later Jin|后金建立|Nurhaci founds the Later Jin.|努尔哈赤建立后金。|Later Jin (1616–1636)
+1619|Battle of Sarhu|萨尔浒之战|Nurhaci decisively defeats a Ming army.|努尔哈赤大败明军。|Battle of Sarhu
+1636|Qing dynasty proclaimed|清朝建立|Hong Taiji renames his state Qing.|皇太极改国号为清。|Qing dynasty
+1637|Tiangong Kaiwu|《天工开物》|Song Yingxing publishes an encyclopedia of technology.|宋应星刊行科技百科《天工开物》。|Tiangong Kaiwu
+1644|Fall of Ming|明朝灭亡|Li Zicheng takes Beijing; the Chongzhen Emperor hangs himself; Qing enters through Shanhai Pass.|李自成攻入北京，崇祯帝自缢，清军入关。|Transition from Ming to Qing
+1645|Yangzhou massacre|扬州十日|Qing troops massacre the population of Yangzhou.|清军攻破扬州后屠城十日。|Yangzhou massacre
+1662|Koxinga takes Taiwan|郑成功收复台湾|Koxinga expels the Dutch from Taiwan.|郑成功驱逐荷兰人，收复台湾。|Siege of Fort Zeelandia
+1673|Revolt of the Three Feudatories|三藩之乱|Wu Sangui and others revolt against the Kangxi Emperor.|吴三桂等三藩起兵反清。|Revolt of the Three Feudatories
+1683|Qing takes Taiwan|清朝统一台湾|Qing defeats the Kingdom of Tungning.|清军击败明郑政权，统一台湾。|Battle of Penghu
+1689|Treaty of Nerchinsk|《尼布楚条约》|Qing and Russia sign their first border treaty.|中俄签订第一个边界条约。|Treaty of Nerchinsk
+1716|Kangxi Dictionary|《康熙字典》|The Kangxi Dictionary is published.|《康熙字典》刊行。|Kangxi Dictionary
+1750|Dream of the Red Chamber|《红楼梦》|Cao Xueqin writes the great novel Dream of the Red Chamber (mid-18th century).|曹雪芹创作长篇小说《红楼梦》（约18世纪中叶）。|Dream of the Red Chamber
+1757|Canton System|一口通商|Western trade is restricted to Canton.|清朝限定西洋贸易只在广州进行。|Canton System
+1759|Qing conquers Dzungaria and Xinjiang|清平定准噶尔与回部|The Qing completes its conquest of Dzungaria and the Tarim Basin.|清朝平定准噶尔与回部，统一新疆。|Ten Great Campaigns
+1782|Siku Quanshu|《四库全书》|The vast imperial library compilation is completed.|规模浩大的《四库全书》编成。|Siku Quanshu
+1793|Macartney Embassy|马戛尔尼使团|The British embassy to the Qianlong Emperor fails to win trade concessions.|英国马戛尔尼使团觐见乾隆帝，未能获得通商让步。|Macartney Embassy
+1796|White Lotus Rebellion|白莲教起义|A large rebellion breaks out in central China.|华中地区爆发大规模白莲教起义。|White Lotus Rebellion
+1839|Destruction of opium at Humen|虎门销烟|Lin Zexu destroys over a thousand tonnes of opium.|林则徐在虎门销毁一千多吨鸦片。|Destruction of opium at Humen
+1840|First Opium War|第一次鸦片战争|Britain goes to war with Qing China over the opium trade.|英国因鸦片贸易对清朝发动战争。|First Opium War
+1842|Treaty of Nanking|《南京条约》|China cedes Hong Kong Island and opens five treaty ports.|清朝割让香港岛，开放五口通商。|Treaty of Nanking
+1851|Taiping Rebellion|太平天国运动|Hong Xiuquan's Taiping rebellion begins; it costs tens of millions of lives.|洪秀全领导的太平天国起义爆发，死亡数千万人。|Taiping Rebellion
+1856|Second Opium War|第二次鸦片战争|Britain and France wage war on the Qing.|英法联军对清朝发动战争。|Second Opium War
+1860|Burning of the Summer Palace|火烧圆明园|Anglo-French troops loot and burn the Old Summer Palace.|英法联军洗劫并焚毁圆明园。|Old Summer Palace
+1861|Self-Strengthening Movement|洋务运动|Qing officials begin adopting Western technology.|清朝官员开始引进西方技术。|Self-Strengthening Movement
+1861|Xinyou Coup|辛酉政变|Empress Dowager Cixi seizes power.|慈禧太后发动政变，掌握大权。|Xinyou Coup
+1864|Fall of Nanjing|天京陷落|Qing forces retake Nanjing, ending the Taiping Kingdom.|清军攻陷天京，太平天国灭亡。|Third Battle of Nanking
+1884|Sino-French War|中法战争|France and China fight over Vietnam.|中法两国为越南问题交战。|Sino-French War
+1894|First Sino-Japanese War|甲午战争|Japan defeats China, destroying the Beiyang Fleet.|日本击败清朝，北洋水师覆灭。|First Sino-Japanese War
+1895|Treaty of Shimonoseki|《马关条约》|China cedes Taiwan to Japan and recognises Korean independence.|清朝割让台湾给日本，承认朝鲜独立。|Treaty of Shimonoseki
+1898|Hundred Days' Reform|戊戌变法|The Guangxu Emperor's reforms are halted by Cixi's coup.|光绪帝推行变法，被慈禧政变中止。|Hundred Days' Reform
+1899|Boxer Rebellion|义和团运动|Anti-foreign Boxers rise; the Eight-Nation Alliance occupies Beijing in 1900.|义和团兴起，1900年八国联军攻占北京。|Boxer Rebellion
+1901|Boxer Protocol|《辛丑条约》|China agrees to pay a huge indemnity to foreign powers.|清朝同意向列强支付巨额赔款。|Boxer Protocol
+1905|Imperial exams abolished|废除科举|The Qing abolishes the imperial examination system.|清朝废除科举制度。|Imperial examination
+1911|Xinhai Revolution|辛亥革命|The Wuchang Uprising leads to the fall of the Qing.|武昌起义爆发，导致清朝灭亡。|1911 Revolution
+1912|Republic of China|中华民国成立|Sun Yat-sen becomes provisional president; Puyi abdicates.|孙中山就任临时大总统，溥仪退位。|Republic of China (1912–1949)
+1915|Twenty-One Demands|二十一条|Japan presents demands to Yuan Shikai; Yuan proclaims himself emperor.|日本向袁世凯提出二十一条，袁世凯同年称帝。|Twenty-One Demands
+1916|Warlord Era|北洋军阀割据|Yuan Shikai dies and China fragments among warlords.|袁世凯去世，中国陷入军阀割据。|Warlord Era
+1919|May Fourth Movement|五四运动|Student protests against the Treaty of Versailles spark a cultural movement.|学生抗议巴黎和约，引发新文化运动。|May Fourth Movement
+1921|Chinese Communist Party|中国共产党成立|The CCP holds its First National Congress in Shanghai.|中共一大在上海召开。|Chinese Communist Party
+1926|Northern Expedition|北伐战争|The Kuomintang campaigns to reunify China.|国民党发动北伐，统一中国。|Northern Expedition
+1927|Shanghai massacre|四一二事件|Chiang Kai-shek purges Communists; the Civil War begins.|蒋介石清党，国共内战开始。|Shanghai massacre
+1931|Mukden Incident|九一八事变|Japan invades Manchuria.|日本侵占中国东北。|Mukden incident
+1934|Long March|长征|The Red Army retreats some 10,000 km to Shaanxi.|红军长途转移约一万公里到达陕北。|Long March
+1936|Xi'an Incident|西安事变|Zhang Xueliang detains Chiang Kai-shek to force a united front against Japan.|张学良扣押蒋介石，促成国共合作抗日。|Xi'an Incident
+1937|Marco Polo Bridge Incident|七七事变|Full-scale war with Japan begins.|中国全面抗战爆发。|Marco Polo Bridge incident
+1937|Nanjing Massacre|南京大屠杀|Japanese troops massacre civilians and prisoners in Nanjing.|日军在南京屠杀平民和战俘。|Nanjing Massacre
+1945|Japan surrenders|抗日战争胜利|Japan surrenders, ending the war in China.|日本投降，抗日战争胜利。|Second Sino-Japanese War
+1949|People's Republic of China|中华人民共和国成立|Mao Zedong proclaims the PRC; the ROC government retreats to Taiwan.|毛泽东宣布中华人民共和国成立，中华民国政府迁台。|People's Republic of China
+1950|Korean War intervention|抗美援朝|Chinese forces enter the Korean War.|中国人民志愿军入朝参战。|Chinese People's Volunteer Army
+1958|Great Leap Forward|大跃进|A campaign of rapid industrialisation leads to a devastating famine.|急于工业化的运动导致严重饥荒。|Great Leap Forward
+1959|1959 Tibetan uprising|1959年西藏事件|An uprising in Lhasa; the 14th Dalai Lama flees to India.|拉萨发生武装叛乱，十四世达赖喇嘛出走印度。|1959 Tibetan uprising
+1964|First nuclear test|第一颗原子弹|China detonates its first atomic bomb.|中国第一颗原子弹爆炸成功。|596 (nuclear test)
+1966|Cultural Revolution|文化大革命|Mao launches the Cultural Revolution, lasting until 1976.|毛泽东发动文化大革命，持续至1976年。|Cultural Revolution
+1970|Dong Fang Hong I|东方红一号|China launches its first satellite.|中国发射第一颗人造卫星。|Dong Fang Hong I
+1971|UN seat|恢复联合国席位|The PRC takes China's seat at the United Nations.|中华人民共和国恢复在联合国的合法席位。|United Nations General Assembly Resolution 2758
+1972|Nixon visits China|尼克松访华|US President Nixon visits Beijing.|美国总统尼克松访问北京。|1972 visit by Richard Nixon to China
+1976|Death of Mao|毛泽东逝世|Mao dies; the Gang of Four is arrested.|毛泽东逝世，四人帮被捕。|Death and state funeral of Mao Zedong
+1976|Tangshan earthquake|唐山大地震|A massive earthquake kills over 240,000 people.|唐山大地震造成24万多人死亡。|1976 Tangshan earthquake
+1978|Reform and opening up|改革开放|Deng Xiaoping launches economic reforms.|邓小平启动改革开放。|Chinese economic reform
+1980|One-child policy|独生子女政策|China begins enforcing a one-child policy nationwide.|中国在全国推行独生子女政策。|One-child policy
+1989|Tiananmen Square protests|六四事件|Protests in Beijing end in a military crackdown.|北京抗议活动遭军队镇压。|1989 Tiananmen Square protests and massacre
+1997|Hong Kong handover|香港回归|Britain transfers sovereignty of Hong Kong to China.|英国将香港主权移交中国。|Handover of Hong Kong
+1999|Macau handover|澳门回归|Portugal transfers sovereignty of Macau to China.|葡萄牙将澳门主权移交中国。|Handover of Macau
+2001|China joins the WTO|中国加入世贸组织|China becomes a member of the World Trade Organization.|中国加入世界贸易组织。|China and the World Trade Organization
+2003|Shenzhou 5|神舟五号|Yang Liwei becomes China's first astronaut in space.|杨利伟成为中国首位进入太空的航天员。|Shenzhou 5
+2006|Three Gorges Dam|三峡大坝|The main wall of the world's largest hydropower dam is completed.|世界最大水电站三峡大坝主体完工。|Three Gorges Dam
+2008|Wenchuan earthquake|汶川地震|An earthquake in Sichuan kills about 70,000 people.|四川汶川大地震造成约七万人死亡。|2008 Sichuan earthquake
+2008|Beijing Olympics|北京奥运会|Beijing hosts the Summer Olympic Games.|北京举办夏季奥运会。|2008 Summer Olympics
+2010|World's second-largest economy|成为世界第二大经济体|China overtakes Japan as the world's second-largest economy.|中国超过日本成为世界第二大经济体。|Economy of China
+2013|Belt and Road Initiative|“一带一路”倡议|Xi Jinping announces the Belt and Road Initiative.|习近平提出“一带一路”倡议。|Belt and Road Initiative
+2019|Chang'e 4|嫦娥四号|First soft landing on the far side of the Moon.|首次在月球背面软着陆。|Chang'e 4
+2019|Hong Kong protests|香港反修例运动|Mass protests break out in Hong Kong over an extradition bill.|香港因逃犯条例修订爆发大规模抗议。|2019–2020 Hong Kong protests
+2020|COVID-19 pandemic|新冠疫情|The COVID-19 outbreak first identified in Wuhan spreads worldwide.|首先在武汉发现的新冠疫情蔓延全球。|COVID-19 pandemic in mainland China
+2021|Tianwen-1 lands on Mars|天问一号着陆火星|China's Zhurong rover lands on Mars.|中国祝融号火星车登陆火星。|Tianwen-1
+2022|Beijing Winter Olympics|北京冬奥会|Beijing becomes the first city to host both Summer and Winter Olympics.|北京成为首个举办夏季和冬季奥运会的城市。|2022 Winter Olympics
+2022|Tiangong space station completed|天宫空间站建成|China completes its Tiangong space station.|中国建成天宫空间站。|Tiangong space station
+2024|Chang'e 6|嫦娥六号|First samples returned from the far side of the Moon.|首次从月球背面采样返回。|Chang'e 6
