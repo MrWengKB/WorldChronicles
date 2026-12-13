@@ -1,5 +1,5 @@
 region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source
-china,500,祖冲之(429-500)逝,,,,祖冲之,Zu Chongzhi,zh:晋十六国南北朝历史年表
+china,500,祖冲之(429-500)逝,Death of the mathematician Zu Chongzhi,,,祖冲之,Zu Chongzhi,zh:晋十六国南北朝历史年表
 europe,500,七国时代开始。,,七国时代是指5世纪至9世纪居住在英格兰的盎格鲁-撒克逊人的历史时代。七国包括肯特王国、诺森布里亚王国、东盎格利亚王国、麦西亚王国、埃塞克斯王国、萨塞克斯王国和威塞克斯王国。,,七国时代,Heptarchy,zh:英國歷史年表
 europe,500,克洛维一世颁布《萨利克法》,,,,,,zh:德国历史年表
 latin_america,500,蒂瓦纳库,Tiwanaku,的的喀喀湖畔的蒂瓦纳库称霸安第斯南部。,Tiwanaku near Lake Titicaca dominates the southern Andes.,蒂亞瓦納科,Tiwanaku,curated
@@ -8,7 +8,7 @@ north_america,500,编篮者二期衰落,Late Basketmaker II Era phase of Ancestr
 west_asia,500,基督教在纳季兰传播,Christianity spreads in Najran/Tihama strip an area still allied to the Christian Aksum kingdom,,,,,en:Timeline of Yemeni history
 west_asia,500,雅特里布犹太人赴希木叶尔传教,Two Jews from Yathrib travel to Himyar in the hope of converting the people of Himyar to Judaism,,,,,en:Timeline of Yemeni history
 china,502,齐宗室萧衍篡位，建国号“梁”，史称梁武帝，南齐亡。,Xiao Yan usurps the throne and founds Liang as Emperor Wu; Southern Qi falls.,梁武帝萧衍，字叔达，小字练儿。南兰陵中都里人。,,萧衍,Emperor Wu of Liang,zh:中国历史年表
-china,502,齐(479-502)亡,,,,,,zh:晋十六国南北朝历史年表
+china,502,齐(479-502)亡,The Southern Qi dynasty falls,,,,,zh:晋十六国南北朝历史年表
 europe,502,－ 萨珊王朝开始入侵罗马。,,,"The Sasanian Empire, officially Eranshahr, was an Iranian empire that was founded and ruled by the House of Sasan from 224 to 651 AD.",薩珊帝國,Sasanian Empire,zh:古罗马历史年表
 south_asia,502,米希拉库拉成为阿尔孔匈人统治者,Mihirakula becomes the ruler of the Alchon Huns,密希拉古拉，《大唐西域记》中称作摩酰逻矩罗、大族王。公元6世纪初嚈哒在印度的统治者。,"Mihirakula, sometimes referred to as Mihiragula or Mahiragula, was the second and last Alchon Hun king in the northwestern region of the Indian subcontinent from 515 to 542. He was a son of and successor to Toramana.",密希拉古拉,Mihirakula,en:Timeline of Indian history
 europe,506,－ 罗马与萨珊王朝达成和平协议。,,,"The Sasanian Empire, officially Eranshahr, was an Iranian empire that was founded and ruled by the House of Sasan from 224 to 651 AD.",薩珊帝國,Sasanian Empire,zh:古罗马历史年表
@@ -22,7 +22,7 @@ japan,512,大伴金村割任那四县给百济。,,,,任那,Mimana,zh:日本历�
 south_asia,512,目犍连一世去世,Death of Moggallana I after a reign of 17 years,,"Kumara Dhatusena, was King of Anuradhapura in the 6th century, whose reign lasted from 515 to 524. He succeeded his father Moggallana I as King of Anuradhapura and was succeeded by his son Kittisena.",,Kumara Dhatusena,en:Timeline of Sri Lankan history
 europe,518,－ 阿纳斯塔修斯一世去世，禁卫军指挥官查士丁一世被选为皇帝。,,,,阿纳斯塔修斯一世,Anastasius I Dicorus,zh:古罗马历史年表
 europe,519,－ 教宗何弥派使团前往君士坦丁堡，宣告阿迦修分裂的终结。,,,,教宗何弥,Pope Hormisdas,zh:古罗马历史年表
-china,520,印度达摩祖师(Bodhidharma)东来,,,,菩提达摩,Bodhidharma,zh:晋十六国南北朝历史年表
+china,520,印度达摩祖师(Bodhidharma)东来,Bodhidharma arrives in China from India,,,菩提达摩,Bodhidharma,zh:晋十六国南北朝历史年表
 south_asia,520,Kumara Dhatusena去世,Death of Kumara Dhatusena after a reign of 8 years,,"Kittisena, was King of Anuradhapura in the 6th century, whose reign lasted the year 524. He succeeded his father Kumara Dhatusena as King of Anuradhapura.",,Kittisena,en:Timeline of Sri Lankan history
 south_asia,521,Kittisena被谋杀,Kittisena is murdered after a reign of 9 months,,"Siva II, was King of Anuradhapura in the 6th century, whose reign lasted from 524 to 525. He succeeded his nephew Kittisena as King of Anuradhapura and was succeeded by Upatissa II.",,Siva II,en:Timeline of Sri Lankan history
 japan,522,司马达等到日本后，在大和国高市郡坂田原安置佛像。,,,,司馬達等,,zh:日本历史年表
@@ -35,7 +35,7 @@ south_asia,525,独立的梵伽王国,Reign of the independent Vanga kingdom in B
 west_asia,525,祖·努瓦斯屠杀纳季兰基督徒,At this time Himyar included all the Arabian Peninsula (via Kindah) and he was angered by the Najrani chief refusal to leave Christianity,坎达王国又称金达王国，是指约公元前200年至公元525年间阿拉伯半岛上的一个政权，也是已知第一个阿拉伯君主国。该王国大致位于现今的沙特阿拉伯境内。,"The Kingdom of Kinda also called the Kindite kingdom, refers to the rule of the nomadic Arab tribes of the Ma'add confederation in north and central Arabia by the Hujrid dynasty, a family of the South Arabian tribe of Kinda, in c. 450 CE – c. 550 CE.",坎达王国,Kingdom of Kinda,en:Timeline of Yemeni history
 west_asia,525,阿克苏姆击败祖·努瓦斯吞并希木叶尔,"The Christian Aksumites defeat Dhu Nawas and annex Himyar, starting a period of persecution against the Yemenite Jews",,,,,en:Timeline of Yemeni history
 west_asia,526,526年安条克地震与大火,The 526 Antioch earthquake and conflagration destroyed most of the city,火灾，指由于火苗缺乏应有的控制而引发乃至扩大并造成损失及伤害的过度燃烧。火灾分为天灾和人灾：物体自然燃烧造成的火灾称为天灾，人为疏忽过错所引发或蓄意纵火则属人灾。,"A conflagration is a particularly large and destructive fire. In the environment, this may describe a fire that spreads via structure to structure, ignition due to radiant or convective heat, or ember transmission.",火災,Conflagration,en:Timeline of Syrian history
-china,527,郦道元(466?-527)逝，著有《水经注》,,,,郦道元,Li Daoyuan,zh:晋十六国南北朝历史年表
+china,527,郦道元(466?-527)逝，著有《水经注》,"Death of Li Daoyuan, author of the Commentary on the Water Classic",,,郦道元,Li Daoyuan,zh:晋十六国南北朝历史年表
 europe,527,－ 查士丁一世去世，查士丁尼一世继位。,,,"Justin I, also called Justin the Thracian, was Eastern Roman emperor from 518 to 527.",查士丁一世,Justin I,zh:古罗马历史年表
 europe,527,查士丁尼在529年颁布查士丁尼明法大全，并扩张帝国的领土，打败东哥特人，夺回了罗马,,,,,,zh:中世纪年表
 japan,527,筑紫国造磐井叛乱（磐井之乱）。,,,,磐井之乱,Iwai Rebellion,zh:日本历史年表
@@ -45,7 +45,7 @@ europe,529,本笃会,Benedictine Order,努西亚的本笃创立卡西诺山修�
 europe,529,查士丁尼法典,Code of Justinian,查士丁尼一世颁布《民法大全》。,Justinian I issues the Corpus Juris Civilis.,民法大全,Corpus Juris Civilis,curated
 europe,529,查士丁尼关闭雅典学院。,,查士丁尼一世是527年至565年在位的东罗马皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。,,查士丁尼一世,Justinian I,zh:世界史年表 (1世纪-10世纪)
 europe,530,－ 贝利撒留在达拉战役中击败萨珊王朝。盖利默篡夺汪达尔-阿兰王国王位，引发与罗马人的战争。,,,,達拉戰役,Battle of Dara,zh:古罗马历史年表
-china,531,《文选》作者昭明太子(萧统，501-531) 逝,,,,文選,Wen Xuan,zh:晋十六国南北朝历史年表
+china,531,《文选》作者昭明太子(萧统，501-531) 逝,"Death of Crown Prince Zhaoming (Xiao Tong), compiler of the Wen Xuan",,,文選,Wen Xuan,zh:晋十六国南北朝历史年表
 europe,531,－ 查士丁尼一世任命卡帕多西亚的约翰为禁卫军执政官。,,查士丁尼一世是527年至565年在位的东罗马皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。,,查士丁尼一世,Justinian I,zh:古罗马历史年表
 west_asia,531,库思老一世,Khosrow I,库思老一世使萨珊帝国达到鼎盛。,Khosrow I brings the Sasanian Empire to its height.,霍斯劳一世,Khosrow I,curated
 europe,532,圣索菲亚教堂在东罗马帝国首都君士坦丁堡（今伊斯坦布尔）建成，为拜占廷建筑的代表。,,,"Hagia Sophia, officially the Hagia Sophia Grand Mosque, is a mosque and a major cultural and historical site in Istanbul, Turkey. It was formerly a church and a museum.",阿亚索菲亚,Hagia Sophia,zh:世界史年表 (1世纪-10世纪)
@@ -57,7 +57,7 @@ europe,533,－ 汪达尔战争爆发，贝利撒留攻克迦太基城，并在�
 europe,533,汪达尔王国灭亡，拜占庭收回了北非的失地,,,,,,zh:中世纪年表
 china,534,北魏分裂,Split of Northern Wei,北魏分裂为东魏和西魏。,Northern Wei splits into Eastern and Western Wei.,北魏,Northern Wei,curated
 china,534,北魏孝武帝元修与权臣高欢关系决裂，逃到关中投奔宇文泰。高欢在邺城拥元善见为帝，是为东魏。其后宇文泰杀元修，在长安立元宝炬为帝，是为西魏。,Northern Wei splits: Gao Huan sets up Eastern Wei at Ye and Yuwen Tai sets up Western Wei at Chang'an.,高欢，鲜卑名贺六浑，勃海郡蓨县人，鲜卑化汉人，北魏、东魏权臣，任职相国，爵封“渤海王”，谥“献武”，也是北齐政权的奠基者。追尊为“神武帝”，也常被称作“高王”。,,高欢,Gao Huan,zh:中国历史年表
-china,534,北魏(386-534)结束,,,,,,zh:晋十六国南北朝历史年表
+china,534,北魏(386-534)结束,The Northern Wei ends,,,,,zh:晋十六国南北朝历史年表
 europe,534,－ 盖利默投降，汪达尔-阿兰王国灭亡。贝利撒留从西哥特人手中夺取休达。贝利撒留接受凯旋式殊荣。,,,,盖利默,Gelimer,zh:古罗马历史年表
 europe,534,东罗马灭汪达尔。查士丁尼法典完成。同年北魏分裂成东魏、西魏两国。,,,"The Byzantine Empire, also known as the Eastern Roman Empire, was the continuation of the Eastern part of the Roman Empire centred on Constantinople during late antiquity and the Middle Ages.",東羅馬帝國,Byzantine Empire,zh:世界史年表 (1世纪-10世纪)
 europe,535,－ 亲罗马的东哥特王国太后阿玛拉逊莎被国王狄奥达哈德杀害。哥特战争爆发，贝利撒留率军收复西西里。,,,,哥特战争 (535年—554年),Gothic War (535–554),zh:古罗马历史年表
@@ -83,7 +83,7 @@ europe,541,查士丁尼瘟疫,Plague of Justinian,已知第一次鼠疫大流行
 europe,541,－ 在拉兹卡王国的邀请下，霍斯劳一世攻破佩特拉。,,,,霍斯劳一世,Khosrow I,zh:古罗马历史年表
 europe,541,贝利撒留率军东征，但收效甚微。,,,,贝利撒留,Belisarius,zh:古罗马历史年表
 europe,541,狄奥多拉与贝利撒留之妻安东尼娜合谋逮捕并流放卡帕多西亚的约翰。,,,,贝利撒留,Belisarius,zh:古罗马历史年表
-china,542,昙鸾(476-542)逝,,,,曇鸞,Tan-luan,zh:晋十六国南北朝历史年表
+china,542,昙鸾(476-542)逝,Death of the Pure Land master Tanluan,,,曇鸞,Tan-luan,zh:晋十六国南北朝历史年表
 europe,542,－ 查士丁尼一世因查士丁尼大瘟疫而病倒。,,查士丁尼一世是527年至565年在位的东罗马皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。,,查士丁尼一世,Justinian I,zh:古罗马历史年表
 europe,542,贝利撒留被解职。,,,,贝利撒留,Belisarius,zh:古罗马历史年表
 europe,542,托提拉在穆杰罗谷地击溃罗马军队，罗马仅有拉文纳、罗马、佛罗伦萨和几个工事牢固的滨海城市仍在抵抗。,,,,托提拉,Totila,zh:古罗马历史年表
@@ -94,7 +94,7 @@ southeast_asia,544,李贲起义驱逐梁军，建立万春国，称李南帝,"Fo
 southeast_asia,545,陈霸先突袭万春都城,"The Liang general Emperor Wu of Chen launched a surprise attack on the Vạn Xuân capital Long Biên, forcing Lý Nam Đế and the imperial administration to flee to the Gia Ninh Citadel in modern Việt Trì",梁，史称南梁、萧梁、前梁、南朝梁，是中国历史上南北朝时期南朝的第三个朝代，由南齐宗室萧衍称帝，改国号为梁，首都建康。永元二年，萧衍攻入南齐首都建康，梁天监元年，萧衍强迫齐和帝萧宝融禅位，萧衍正式称帝，后世称为梁武帝。,"The Liang dynasty, alternatively known as the Southern Liang or Xiao Liang in historiography, was an imperial dynasty of China and the third of the four Southern dynasties during the Northern and Southern dynasties period.",南梁,Liang dynasty,en:Timeline of Vietnamese history
 europe,546,－ 托提拉攻陷罗马城。,,,,托提拉,Totila,zh:古罗马历史年表
 southeast_asia,546,李南帝退守屈獠洞,"Lý Nam Đế was forced to retreat to Khuất Lão Cave, where he reorganized his army under the command of Triệu Việt Vương",李贲，史称李南帝，是6世纪中期越南北部地区领袖，万春国的开国皇帝。,"Lý Nam Đế, personal name Lý Bôn or Lý Bí, was the founding emperor of the Early Lý dynasty of Vietnam, ruling from 544 to 548. He was originally a magistrate of the Chinese Liang dynasty in Jiaozhou.",李賁,Lý Nam Đế,en:Timeline of Vietnamese history
-china,547,高欢 (496-547)逝,,高欢，鲜卑名贺六浑，勃海郡蓨县人，鲜卑化汉人，北魏、东魏权臣，任职相国，爵封“渤海王”，谥“献武”，也是北齐政权的奠基者。追尊为“神武帝”，也常被称作“高王”。,,高欢,Gao Huan,zh:晋十六国南北朝历史年表
+china,547,高欢 (496-547)逝,Death of Gao Huan,高欢，鲜卑名贺六浑，勃海郡蓨县人，鲜卑化汉人，北魏、东魏权臣，任职相国，爵封“渤海王”，谥“献武”，也是北齐政权的奠基者。追尊为“神武帝”，也常被称作“高王”。,,高欢,Gao Huan,zh:晋十六国南北朝历史年表
 europe,547,－ 教宗维吉吕到达君士坦丁堡以处理三章案问题，与君士坦丁堡牧首达成和解。罗马军队收复罗马城。,,,,教宗维吉吕,Pope Vigilius,zh:古罗马历史年表
 southeast_asia,547,万春军坚守夜泽,Vạn Xuân forces defended Dạ Trạch in modern Khoái Châu District from Liang forces,梁，史称南梁、萧梁、前梁、南朝梁，是中国历史上南北朝时期南朝的第三个朝代，由南齐宗室萧衍称帝，改国号为梁，首都建康。永元二年，萧衍攻入南齐首都建康，梁天监元年，萧衍强迫齐和帝萧宝融禅位，萧衍正式称帝，后世称为梁武帝。,"The Liang dynasty, alternatively known as the Southern Liang or Xiao Liang in historiography, was an imperial dynasty of China and the third of the four Southern dynasties during the Northern and Southern dynasties period.",南梁,Liang dynasty,en:Timeline of Vietnamese history
 china,548,侯景之乱,Hou Jing rebellion,侯景叛乱，梁朝遭受重创。,Hou Jing's revolt devastates the Liang dynasty.,侯景,Hou Jing,curated
@@ -103,8 +103,8 @@ southeast_asia,548,李南帝将政权交予赵光复与李天宝,Lý Nam Đế c
 southeast_asia,548,李南帝遇害,Lý Nam Đế was assassinated in modern Laos,李贲，史称李南帝，是6世纪中期越南北部地区领袖，万春国的开国皇帝。,"Lý Nam Đế, personal name Lý Bôn or Lý Bí, was the founding emperor of the Early Lý dynasty of Vietnam, ruling from 544 to 548. He was originally a magistrate of the Chinese Liang dynasty in Jiaozhou.",李賁,Lý Nam Đế,en:Timeline of Vietnamese history
 europe,549,－ 贝利撒留返回君士坦丁堡。,,,,贝利撒留,Belisarius,zh:古罗马历史年表
 china,550,高欢的儿子高洋建立北齐，东魏亡。,"Gao Yang founds Northern Qi, ending Eastern Wei.",齐文宣帝高洋，字子进，鲜卑名侯尼干，勃海郡蓨县人，鲜卑化汉人，因其生于晋阳，又名晋阳乐。为南北朝时期北齐开国与在位最久的皇帝，期间在位10年。,,齐文宣帝,Emperor Wenxuan of Northern Qi,zh:中国历史年表
-china,550,东魏(534-550)结束,,,,,,zh:晋十六国南北朝历史年表
-china,550,北齐文宣 帝即位,,,,,,zh:晋十六国南北朝历史年表
+china,550,东魏(534-550)结束,The Eastern Wei ends,,,,,zh:晋十六国南北朝历史年表
+china,550,北齐文宣 帝即位,Emperor Wenxuan of Northern Qi ascends the throne,,,,,zh:晋十六国南北朝历史年表
 europe,550,－ 托提拉再次攻陷罗马城。,,,,托提拉,Totila,zh:古罗马历史年表
 europe,550,查士丁尼一世命表弟日耳曼努斯进军意大利，但日耳曼努斯于同年去世。,,查士丁尼一世是527年至565年在位的东罗马皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。,,查士丁尼一世,Justinian I,zh:古罗马历史年表
 europe,550,教宗维吉吕被迫撤回对三章案的决议。,,,,教宗维吉吕,Pope Vigilius,zh:古罗马历史年表
@@ -137,7 +137,7 @@ south_asia,555,Moggallana II去世,Death of Moggallana II after a reign of 20 ye
 southeast_asia,555,李天宝去世无嗣,Lý Thiên Bảo died without heirs,李天宝，自称桃郎王，是6世纪中期越南北部地区起义军领袖，万春国政权的皇帝。“李天宝”一名，见于越南的《大越史记全书》，中国史料《梁书》并无记载。,"Lý Thiên Bảo was the older brother of Lý Nam Đế, who tried unsuccessfully to resist the forces of China's Liang dynasty. In 548 Lý Nam Đế had fallen ill while resisting the Liang dynasty forces led by Chen Baxian in the Northwest Vietnam mountains.",李天寶,Lý Thiên Bảo,en:Timeline of Vietnamese history
 europe,556,－ 查士丁尼一世向萨珊王朝支付三万索里德，以订立五十年和约。,,查士丁尼一世是527年至565年在位的东罗马皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。,,查士丁尼一世,Justinian I,zh:古罗马历史年表
 china,557,梁权臣陈霸先篡位，建国“陈”，史称•陈武帝，南梁亡。同年宇文泰的儿子宇文觉建立北周，西魏亡。,"Chen Baxian founds the Chen dynasty; Yuwen Jue founds Northern Zhou, ending Western Wei.",陈朝，又称南陈、南朝陈，是中国历史上南北朝时期南朝的最后一个朝代，由陈霸先代梁所建立，以建康为首都。,"The Chen dynasty, alternatively known as the Southern Chen in historiography, was a Chinese imperial dynasty and the fourth and last of the Southern dynasties during the Northern and Southern dynasties period.",南陳,Chen dynasty,zh:中国历史年表
-china,557,梁(502-557)亡,,,,,,zh:晋十六国南北朝历史年表
+china,557,梁(502-557)亡,The Liang dynasty falls,,,,,zh:晋十六国南北朝历史年表
 china,557,陈霸先篡梁，建国号陈。,,陈武帝陈霸先，字兴国，小字法生，吴兴郡长城县人，南北朝时代陈朝开国皇帝。557年接受梁敬帝萧方智的禅位建立陈朝，557年－559年在位。,,陈霸先,Emperor Wu of Chen,zh:世界史年表 (1世纪-10世纪)
 southeast_asia,557,李佛子与赵光复议和,"Hậu Lý Nam Đế, Lý Nam Đế's cousin and claimant to the throne of Vạn Xuân, signed a truce with Triệu Việt Vương establishing a boundary between their two territories",李佛子，是越南北部地方军阀，万春国政权皇帝。,"Hậu Lý Nam Đế (後李南帝, born Lý Phật Tử, c. 518 – 602) was the last king of the Early Lý dynasty, founded by his cousin Lý Nam Đế. He reigned in Vạn Xuân from 571 to 602.",李佛子,Hậu Lý Nam Đế,en:Timeline of Vietnamese history
 europe,559,－ 一个被称为科特里古尔的匈人部族突入帝国的领土，逼近君士坦丁堡，贝利撒留将其击退。,,,,匈人,Huns,zh:古罗马历史年表
@@ -152,7 +152,7 @@ europe,568,伦巴第人入侵意大利,Lombards invade Italy,伦巴第人征服�
 europe,568,统治意大利。774年被法兰克人灭亡,,,The Franks were a Germanic people who emerged as a distinct grouping in the third century in the region around the Lower Rhine River.,法蘭克人,Franks,zh:中世纪年表
 central_asia,570,巴米扬大佛,Bamiyan Buddhas,巴米扬大佛被凿刻（6世纪）。,The giant Buddhas of Bamiyan are carved (6th century).,巴米揚大佛,Buddhas of Bamiyan,curated
 central_asia,570,北齐、北周向突厥纳贡,The Chinese Northern Qi and Northern Zhou dynasties begin paying tribute to the Göktürks,北齐是中国北朝之鲜卑化汉人政权。550年6月9日，由文宣帝高洋取代东魏建立，建国号齐，建元天保，迁都邺城，以晋阳为别都。,"Qi, known as the Northern Qi, Later Qi or Gao Qi in historiography, was a Chinese imperial dynasty and one of the Northern dynasties during the Northern and Southern dynasties era. It ruled the eastern part of northern China from 550 to 577 AD.",北齐,Northern Qi,en:Timeline of Mongolian history
-china,570,回教穆罕默德(Muhammad， 570-632)诞生,,穆罕默德是伊斯兰教的创立者及先知，早期穆斯林社群的政治、宗教及军事领导人。,"Muhammad was an Arab religious, military, and political leader, and the founder of Islam.",穆罕默德,Muhammad,zh:晋十六国南北朝历史年表
+china,570,回教穆罕默德(Muhammad， 570-632)诞生,Birth of Muhammad,穆罕默德是伊斯兰教的创立者及先知，早期穆斯林社群的政治、宗教及军事领导人。,"Muhammad was an Arab religious, military, and political leader, and the founder of Islam.",穆罕默德,Muhammad,zh:晋十六国南北朝历史年表
 europe,570,－ 伦巴第人建立斯波莱托公国。,,,,伦巴第人,Lombards,zh:古罗马历史年表
 west_asia,570,穆罕默德诞生,Birth of Muhammad,先知穆罕默德生于麦加（约570年）。,The Prophet Muhammad is born in Mecca (c. 570).,穆罕默德,Muhammad,curated
 west_asia,570,萨珊吞并也门,"Aksumite–Persian wars, Yemen is annexed by the Sasanian Empire",,"The Aksumite–Persian wars were a series of pre-Islamic battles that took place in the 6th century, when the Kingdom of Aksum and the Sasanian Empire fought for control over South Arabia.",,Aksumite–Persian wars,en:Timeline of Iranian history
@@ -173,7 +173,7 @@ europe,579,－ 索菲亚被提比略二世没收大部分财产并遭到软禁�
 china,580,北周外戚杨坚自称大丞相。,Yang Jian becomes chancellor of Northern Zhou.,隋文帝杨坚，因父亲杨忠被西魏恭帝赐鲜卑姓，又名普六茹坚，小字那罗延，弘农郡华阴县人。隋朝开国皇帝，谥号文皇帝，庙号高祖，581年3月4日－604年8月13日在位，在位24年。,,杨坚,Emperor Wen of Sui,zh:中国历史年表
 china,581,隋朝建立,Sui dynasty founded,杨坚建立隋朝，是为隋文帝。,Yang Jian founds the Sui dynasty as Emperor Wen.,隋朝,Sui dynasty,curated
 china,581,突厥汗国沙钵略可汗举兵入侵隋朝。,Ishbara Qaghan of the Turks invades Sui.,突厥汗国，又称突厥第一汗国、突厥第一帝国或古突厥汗国，是后古代由古突厥的阿史那氏于内亚建立的一个汗国。伊利可汗及其弟室点密建国后，继承柔然汗国故地，突厥人开始成为蒙古高原的霸主，并迅速扩张其在中亚的版图。,"The First Turkic Khaganate, also referred to as the First Turkic Empire, the Turkic Khaganate or the Göktürk Khaganate, was a Turkic khaganate established by the Ashina clan of the Göktürks in medieval Inner Asia under the leadership of Bumin Qaghan and his b…",突厥汗国,First Turkic Khaganate,zh:中国历史年表
-china,581,开皇 文帝(杨坚，541-604)称帝建国,,隋文帝杨坚，因父亲杨忠被西魏恭帝赐鲜卑姓，又名普六茹坚，小字那罗延，弘农郡华阴县人。隋朝开国皇帝，谥号文皇帝，庙号高祖，581年3月4日－604年8月13日在位，在位24年。,,杨坚,Emperor Wen of Sui,zh:隋唐五代十国历史年表
+china,581,开皇 文帝(杨坚，541-604)称帝建国,Yang Jian (Emperor Wen) founds the Sui dynasty,隋文帝杨坚，因父亲杨忠被西魏恭帝赐鲜卑姓，又名普六茹坚，小字那罗延，弘农郡华阴县人。隋朝开国皇帝，谥号文皇帝，庙号高祖，581年3月4日－604年8月13日在位，在位24年。,,杨坚,Emperor Wen of Sui,zh:隋唐五代十国历史年表
 china,581,中国杨坚代周称帝，国号隋。,,隋文帝杨坚，因父亲杨忠被西魏恭帝赐鲜卑姓，又名普六茹坚，小字那罗延，弘农郡华阴县人。隋朝开国皇帝，谥号文皇帝，庙号高祖，581年3月4日－604年8月13日在位，在位24年。,,杨坚,Emperor Wen of Sui,zh:世界史年表 (1世纪-10世纪)
 europe,581,－ 阿瓦尔人攻陷色米姆。,,,,阿瓦尔人,Pannonian Avars,zh:古罗马历史年表
 europe,582,－ 提比略二世去世，女婿莫里斯继位。,,,,提比略二世,Tiberius II Constantine,zh:古罗马历史年表
@@ -194,8 +194,8 @@ europe,588,君士坦丁堡牧首约翰四世首次接受“普世牧首”头衔
 south_asia,588,湿婆提婆一世即位,Shivadeva I becomes the king,,Shivadeva I was a king of the Licchavi dynasty who ruled Nepal from around 590 to 605 C.E. He was the son of Mana Deva II and lived in a nine-storeyed palace called the Kailashkut Bhavan.,,Shivadeva I,en:Timeline of Nepalese history
 china,589,隋灭陈统一中国,Sui reunifies China,隋灭陈，结束近三百年分裂。,"Sui conquers Chen, ending nearly three centuries of division.",南陳,Chen dynasty,curated
 china,589,隋军攻入建康，陈叔宝被俘，南陈亡。,Sui troops take Jiankang and capture Chen Shubao; Chen falls.,陈叔宝，字元秀，小字黄奴，南北朝时期陈朝末代皇帝，史称“陈后主”，在位共7年，年号太建、至德、祯明。好声色，工诗词，不恤朝政。,,陈后主,Chen Shubao,zh:中国历史年表
-china,589,陈(557-589)亡，南朝(420-589)结束,,,,,,zh:晋十六国南北朝历史年表
-china,589,隋平陈，中国统一,,,,,,zh:隋唐五代十国历史年表
+china,589,陈(557-589)亡，南朝(420-589)结束,The Chen dynasty falls; the Southern Dynasties end,,,,,zh:晋十六国南北朝历史年表
+china,589,隋平陈，中国统一,Sui conquers Chen and reunifies China,,,,,zh:隋唐五代十国历史年表
 china,589,隋灭陈，中国南北统一。,,隋朝是中国历史之中，上承南北朝、下启唐朝的一个重要的朝代，史学家常把它和唐朝合称隋唐。581年隋文帝杨坚受禅建立隋朝，至619年王世充废隋恭帝杨侗为止，国祚仅38年。,,隋朝,Sui dynasty,zh:世界史年表 (1世纪-10世纪)
 china,589,中国在近400年的混乱后重新统一,,,,,,zh:中世纪年表
 europe,589,－ 军饷纠纷得到解决。,,,,,,zh:古罗马历史年表
@@ -215,7 +215,7 @@ japan,592,日本进入飞鸟时代。,,飞鸟时代基本上是指7世纪的日�
 japan,593,圣德太子摄政,Prince Shōtoku regent,圣德太子为推古天皇摄政。,Prince Shōtoku becomes regent for Empress Suiko.,聖德太子,Prince Shōtoku,curated
 south_asia,593,孟加拉历纪元开始,Start of the Bengali calendar,孟加拉历是南亚孟加拉地区人民使用的一种阳历。不过孟加拉国境内使用的孟加拉历经过修改，所以和传统的孟加拉历稍有不同。,"The Bengali calendar or Bangla calendar is a solar calendar used in the Bengal region of the Indian subcontinent. In contrast to the traditional Indian Hindu calendar, which begins with the month Chaitra, the Bengali calendar starts with Baishakh.",孟加拉历,Bengali calendar,en:Timeline of Bangladeshi history
 japan,594,颁布兴荣三宝之诏。,,,,,,zh:日本历史年表
-china,595,音乐家万宝常(556?-595?)逝,,,,万宝常,,zh:隋唐五代十国历史年表
+china,595,音乐家万宝常(556?-595?)逝,Death of the musician Wan Baochang,,,万宝常,,zh:隋唐五代十国历史年表
 europe,595,－ 莫里斯击败阿瓦尔人，与阿瓦尔汗国首位可汗伯颜一世缔结和平条约，允许罗马人派遣远征军进入瓦拉几亚。,,,"Maurice was Eastern Roman emperor from 582 to 602 and the last member of the Justinian dynasty. A successful general, Maurice was chosen as heir and son-in-law by his predecessor Tiberius II.",莫里斯 (皇帝),Maurice (emperor),zh:古罗马历史年表
 europe,597,奥古斯丁传教英格兰,Augustine's mission to England,奥古斯丁抵达肯特向盎格鲁-撒克逊人传教。,Augustine arrives in Kent to convert the Anglo-Saxons.,,Gregorian mission,curated
 europe,597,英格兰开始基督化,,,,,,zh:中世纪年表
@@ -228,7 +228,7 @@ south_asia,598,鸯输伐摩以自己名义铸币,"Amshuverma, who started as a f
 china,599,东突厥突利可汗战败降隋。,Tölis Qaghan of the Eastern Turks surrenders to Sui.,东突厥汗国是突厥汗国于583年正式分裂后的东部汗国。,,東突厥,Eastern Turkic Khaganate,zh:中国历史年表
 japan,599,初次派遣使者(遣隋使)到中国留学〈隋文帝开皇十九年〉。,,遣隋使是日本推古天皇朝派遣到隋朝的使节团。从600年、607年、608年、614年、618年的18年之间至少有5次遣使入隋。,,遣隋使,Japanese missions to Sui China,zh:日本历史年表
 central_asia,600,粟特商人,Sogdian trade,粟特商人主导丝绸之路贸易。,Sogdian merchants dominate Silk Road commerce.,粟特,Sogdia,curated
-china,600,遣隋使(小野妹子)入隋,,,,小野妹子,Ono no Imoko,zh:隋唐五代十国历史年表
+china,600,遣隋使(小野妹子)入隋,Ono no Imoko leads a Japanese embassy to Sui,,,小野妹子,Ono no Imoko,zh:隋唐五代十国历史年表
 latin_america,600,瓦里帝国,Wari Empire,瓦里人在秘鲁高原建立帝国。,The Wari build an empire in the Peruvian highlands.,瓦里文明,Wari culture,curated
 latin_america,600,冶金技术发展，出现精美青铜器,"Development of metallurgical technologies, permitting elaborate bronzeworks",青铜，中国古称响铜，吉金。是一种铜合金的泛称，主要成分是铜，通常会含有大约12–12.5%的锡，形成合金。,"Bronze is an alloy consisting primarily of copper, commonly with about 12–12.5% tin and often with the addition of other metals and sometimes non-metals or metalloids.",青铜,Bronze,en:Timeline of Argentine history
 latin_america,600,古典金巴亚文明,Classic Quimbaya civilization,,"The Quimbaya were a small, ancient indigenous group in present-day Colombia noted for their gold work characterized by technical accuracy and detailed designs. The majority of the gold work is made in tumbaga alloy, with 30% copper, which colours the pieces.",,Quimbaya,en:Timeline of Colombian history
@@ -265,7 +265,7 @@ china,608,隋炀帝大业四年，吐蕃首次遣使到中国。,,隋炀帝杨�
 europe,608,－ 霍斯劳二世攻至迦克墩。老希拉克略在迦太基发动叛乱。,,,,霍斯劳二世,Khosrow II,zh:古罗马历史年表
 japan,608,隋使裴世清来日，派小野妹子再次入隋，留学生高向玄理等随行。,,,,裴世清,Pei Shiqing,zh:日本历史年表
 europe,609,－ 萨珊王朝征服马尔丁与阿米达。,,,"The Sasanian Empire, officially Eranshahr, was an Iranian empire that was founded and ruled by the House of Sasan from 224 to 651 AD.",薩珊帝國,Sasanian Empire,zh:古罗马历史年表
-china,610,大运河竣工,,,,大运河,Grand Canal (China),zh:隋唐五代十国历史年表
+china,610,大运河竣工,The Grand Canal is completed,,,大运河,Grand Canal (China),zh:隋唐五代十国历史年表
 europe,610,－ 老希拉克略之子希拉克略攻至君士坦丁堡，处死福卡斯，并加冕为帝。,,,,老希拉克略,Heraclius the Elder,zh:古罗马历史年表
 west_asia,610,穆罕默德受启示,First revelation,据伊斯兰传统，穆罕默德第一次获得启示。,"Muhammad receives his first revelation, by Islamic tradition.",,Muhammad's first revelation,curated
 china,611,西突厥处罗可汗降隋。,Western Turkic Qaghan Chuluo submits to Sui.,西突厥汗国，或称为十箭汗国，中国史籍称西突厥，又译十设，是欧亚大陆的一个古突厥汗国，因581年突厥第一汗国分裂为西汗国和东汗国而建立。,,西突厥,Western Turkic Khaganate,zh:中国历史年表
@@ -287,8 +287,8 @@ europe,617,－ 萨珊王朝攻占迦克墩。,,,"The Sasanian Empire, officially
 central_asia,618,巴米扬西大佛建成（约）,"The larger of the Buddhas of Bamiyan, known as the ""Western Buddha"" built (approximate year based on carbon dating) during Hephthalite rule",巴米扬大佛是曾经坐落在阿富汗巴米扬谷内山崖上的两尊立佛像，建于公元六世纪，是希腊式佛教艺术的经典作品。这两尊佛像在2001年3月12日被塔利班炸毁。,"The Buddhas of Bamiyan were two monumental Buddhist reliefs in the Bamiyan Valley of what is now Afghanistan, carved possibly around the 6th-century.",巴米揚大佛,Buddhas of Bamiyan,en:Timeline of Afghan history
 china,618,唐朝建立,Tang dynasty founded,李渊在长安建立唐朝。,Li Yuan founds the Tang dynasty at Chang'an.,唐朝,Tang dynasty,curated
 china,618,宇文化及等人发动兵变，弑炀帝。同年李渊受隋恭帝杨侑禅让，建立唐朝。,Yuwen Huaji kills Emperor Yang; Li Yuan founds the Tang dynasty.,宇文化及，隋朝叛将，割据势力之一。原籍代郡武川，618年，他发动政变弑隋炀帝，自封为“丞相”。,,宇文化及,Yuwen Huaji,zh:中国历史年表
-china,618,隋(581-618)亡,,,,,,zh:隋唐五代十国历史年表
-china,618,武德 高祖(李渊，565-635)称帝建国,,李渊，字叔德，唐朝开国皇帝，庙号高祖。李渊出身北周以来的关陇集团，父为隋朝唐国公李昞，母为独孤氏，家族与北周、隋两朝上层政治集团关系密切。,,李渊,Emperor Gaozu of Tang,zh:隋唐五代十国历史年表
+china,618,隋(581-618)亡,The Sui dynasty falls,,,,,zh:隋唐五代十国历史年表
+china,618,武德 高祖(李渊，565-635)称帝建国,Li Yuan (Emperor Gaozu) founds the Tang dynasty,李渊，字叔德，唐朝开国皇帝，庙号高祖。李渊出身北周以来的关陇集团，父为隋朝唐国公李昞，母为独孤氏，家族与北周、隋两朝上层政治集团关系密切。,,李渊,Emperor Gaozu of Tang,zh:隋唐五代十国历史年表
 china,618,囊日论赞去世后，其子松赞干布继位，国号“大蕃”或“吐蕃”。,,,,囊日倫贊,Namri Songtsen,zh:吐蕃帝國歷史年表
 china,618,中国李渊称帝，国号唐。,,李渊，字叔德，唐朝开国皇帝，庙号高祖。李渊出身北周以来的关陇集团，父为隋朝唐国公李昞，母为独孤氏，家族与北周、隋两朝上层政治集团关系密切。,,李渊,Emperor Gaozu of Tang,zh:世界史年表 (1世纪-10世纪)
 europe,618,－ 沙赫尔巴拉兹率军入侵埃及。,,,,沙赫尔巴拉兹,Shahrbaraz,zh:古罗马历史年表
@@ -298,7 +298,7 @@ china,619,王世充废他所拥立的另一位隋恭帝杨侗，隋亡。同年�
 europe,619,－ 萨珊王朝攻克亚历山大城。阿瓦尔人在与希拉克略会谈期间攻至君士坦丁堡。,,,"The Sasanian Empire, officially Eranshahr, was an Iranian empire that was founded and ruled by the House of Sasan from 224 to 651 AD.",薩珊帝國,Sasanian Empire,zh:古罗马历史年表
 south_asia,619,Moggallana III被杀,Moggallana III is slain after a reign of 5 years,,"Silameghavanna was a King of the Anuradhapura Kingdom who reigned from 619 AD to 628 AD. A former sword-bearer to his predecessor, he rose to power by overthrowing King Moggallana III.",,Silameghavanna,en:Timeline of Sri Lankan history
 china,620,李世民击败入侵河东的刘武周、宋金刚。同年洛阳郑帝王世充与河北夏帝窦建德结盟抗唐。,Li Shimin defeats Liu Wuzhou; Wang Shichong allies with Dou Jiande.,李世民，唐高祖李渊次子，唐朝第二位皇帝。隋末随父起兵，参与统一战争。,"Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",唐太宗,Emperor Taizong of Tang,zh:中国历史年表
-china,620,囊日论赞的儿子松赞干布兼并唐旄、苏毗、象雄（羊同）、白兰、党项、附国等古羌人部落。,,,,松赞干布,Songtsen Gampo,zh:西藏歷史年表
+china,620,囊日论赞的儿子松赞干布兼并唐旄、苏毗、象雄（羊同）、白兰、党项、附国等古羌人部落。,Songtsen Gampo conquers Sumpa and Zhangzhung,,,松赞干布,Songtsen Gampo,zh:西藏歷史年表
 west_asia,620,萨珊帝国达到鼎盛,"Sasanian Empire reaches its greatest height, encompassing all of present-day Iran and Iraq and stretching from the eastern Mediterranean (including Anatolia and Egypt) to Pakistan, and from parts of southern Arabia…",,,,,en:Timeline of Iranian history
 south_asia,621,鸯输伐摩去世，乌代·提婆复兴离车王朝,"Following the death of Amshuverma, Uday Deva becomes the king reviving the Licchavi dynasty's rule",鸯输伐摩，义译为光胄王，泥婆罗国塔库里王朝国王。在藏文史料中，他以沃色果恰、德瓦拉、尼节玛积学和积洛哈的名字登场。,Amshuverma or Amshu Verma was a king of Nepal from around 605–621 CE.,鴦輸伐摩,Amshuverma,en:Timeline of Nepalese history
 china,622,李世民击溃郑、夏联军，俘窦建德，王世充投降。,"Li Shimin defeats Zheng and Xia, capturing Dou Jiande; Wang Shichong surrenders.",,,,,zh:中国历史年表
@@ -318,8 +318,8 @@ china,626,玄武门之变,Xuanwu Gate Incident,李世民杀死兄弟，随后即
 china,626,唐太宗李世民即位,Emperor Taizong of Tang (Li Shimin) ascends the throne,李世民，唐高祖李渊次子，唐朝第二位皇帝。隋末随父起兵，参与统一战争。,"Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",唐太宗,Emperor Taizong of Tang,zh:隋唐五代十国历史年表
 europe,626,－ 希拉克略与西突厥的统叶护可汗达成联盟。萨珊王朝与阿瓦尔人联合围攻君士坦丁堡，被击退。,,,,君士坦丁堡之围 (626年),Siege of Constantinople (626),zh:古罗马历史年表
 west_asia,626,萨珊围攻君士坦丁堡未果,"Sasanian Empire lays siege to Constantinople, however is unable to capture it",626年君士坦丁堡之围，或称波斯人与阿瓦尔人围攻君士坦丁堡，是萨珊波斯帝国和阿瓦尔汗国军队及其斯拉夫同盟军发动的对东罗马帝国首都君士坦丁堡的一次进攻。,"The siege of Constantinople in 626 by the Sassanid Persians and Avars, aided by large numbers of allied Slavs, ended in a strategic victory for the Byzantines.",君士坦丁堡之围 (626年),Siege of Constantinople (626),en:Timeline of Iranian history
-china,627,贞观 玄奘(Hsuan Tsang，602-664)印度取经(629-645),,玄奘，俗姓陈，名祎，洛州缑氏县人，师承印度摩揭陀那烂陀寺戒贤大师，是唐朝三藏法师、中国佛教法相唯识宗奠基人，中国四大翻译家、汉传佛教最伟大的译经师之一。由其口述、弟子辩机撰文的《大唐西域记》为研究古印度史的重要文献。,,玄奘,Xuanzang,zh:隋唐五代十国历史年表
-china,627,裴矩(557-627)逝,,裴矩，字弘大，河东郡闻喜县人，出自河东裴氏定著五房之一的西眷裴隋末及唐初政治家。初名裴世矩，后避太宗名讳，单名矩。,,裴矩,Pei Ju,zh:隋唐五代十国历史年表
+china,627,贞观 玄奘(Hsuan Tsang，602-664)印度取经(629-645),Xuanzang sets out for India to obtain scriptures,玄奘，俗姓陈，名祎，洛州缑氏县人，师承印度摩揭陀那烂陀寺戒贤大师，是唐朝三藏法师、中国佛教法相唯识宗奠基人，中国四大翻译家、汉传佛教最伟大的译经师之一。由其口述、弟子辩机撰文的《大唐西域记》为研究古印度史的重要文献。,,玄奘,Xuanzang,zh:隋唐五代十国历史年表
+china,627,裴矩(557-627)逝,Death of Pei Ju,裴矩，字弘大，河东郡闻喜县人，出自河东裴氏定著五房之一的西眷裴隋末及唐初政治家。初名裴世矩，后避太宗名讳，单名矩。,,裴矩,Pei Ju,zh:隋唐五代十国历史年表
 europe,627,－ 希拉克略发动远征，在尼尼微之战击败萨珊王朝。,,,,尼尼微之战,Battle of Nineveh (627),zh:古罗马历史年表
 europe,627,希拉克略领导拜占庭打败萨珊王朝,,,,希拉克略,Heraclius,zh:中世纪年表
 europe,628,－ 希拉克略洗劫泰西封附近的达斯塔吉尔德。,,,,希拉克略,Heraclius,zh:古罗马历史年表
@@ -344,7 +344,7 @@ southeast_asia,630,吉打印度教马来王国建立,The Hindu Malay Kingdom of 
 west_asia,630,征服麦加,Conquest of Mecca,穆罕默德的军队占领麦加。,Muhammad's forces take Mecca.,,Conquest of Mecca,curated
 west_asia,630,马拉达人定居黎巴嫩山,"The Marada, a group of autonomous Maronite communities, settled in Mount Lebanon and the surrounding highlands following the conquest of Syria by the Arab caliphate",马龙尼人是一个基督徒民族宗教群体，马龙尼人信奉马龙尼礼教会，现今人数最多的马龙尼人群体主要居住于黎巴嫩的黎巴嫩山一带。,Maronites are a Syriac Christian ethnoreligious group native to the Eastern Mediterranean and the Levant whose members belong to the Maronite Church. The largest concentration has traditionally resided near Mount Lebanon in modern Lebanon.,馬龍尼人,Maronites,en:Timeline of Lebanese history
 south_asia,631,毗湿奴笈多与比马朱纳·提婆共治,"Bishnu Gupta, son of Jishnu Gupta, and Bhimarjuna Deva rule together",,,,,en:Timeline of Nepalese history
-china,632,松赞干布夺得唐旄中心逻些（今拉萨），唐旄亡。,,"拉萨，唐代译作逻些、逻逤、逻娑、惹萨，别称日光城，为中华人民共和国西藏自治区首府。全市下辖3个区、5个县，面积2.964万平方千米，拉萨城区海拔3,663.5米，拉萨河流经此，在南郊注入雅鲁藏布江。",,拉萨市,Lhasa (prefecture-level city),zh:西藏歷史年表
+china,632,松赞干布夺得唐旄中心逻些（今拉萨），唐旄亡。,Songtsen Gampo takes Lhasa,"拉萨，唐代译作逻些、逻逤、逻娑、惹萨，别称日光城，为中华人民共和国西藏自治区首府。全市下辖3个区、5个县，面积2.964万平方千米，拉萨城区海拔3,663.5米，拉萨河流经此，在南郊注入雅鲁藏布江。",,拉萨市,Lhasa (prefecture-level city),zh:西藏歷史年表
 south_asia,632,婆罗门王朝兴起，查奇成为信德王,Brahman dynasty come into power and Chach of Aror become Maharaja of Sindh,婆罗门王朝，是公元7-8世纪时期南亚信德地区的佛教-印度教王国，由632年生存至724年，传三代。有关其存在的大多数信息都来自波斯历史书察克纳马，它是另一个印度教王朝拉伊王朝的继承人。,"The Chach or Chacha dynasty, also called the Silaij dynasty, was a Hindu dynasty that ruled the regions of Sindh, Makran and Multan after overthrowing the Buddhist Rai dynasty.",婆羅門王朝,Chach dynasty,en:Timeline of Pakistani history
 west_asia,632,正统哈里发,Rashidun Caliphate,穆罕默德去世，阿布·伯克尔成为第一任哈里发。,Muhammad dies; Abu Bakr becomes the first caliph.,正统哈里发时期,Rashidun Caliphate,curated
 west_asia,632,逝世时，阿拉伯已被伊斯兰化,,,,,,zh:中世纪年表
@@ -357,13 +357,13 @@ china,633,国王称赞普（btsan-po）。,,,,,,zh:西藏歷史年表
 china,633,在松赞干布统治期间，吐蕃赞普松赞干布命人改进创造了文字，制定了《十善法律》。,,吐蕃，又称吐蕃王国、吐蕃帝国，是7世纪初到9世纪中叶存在于青藏高原的藏人帝国，由松赞干布到朗达玛延续两百多年，鼎盛时期疆域囊括今中国西藏、青海、甘肃、四川康巴地区，天山以南新疆和云南西北部、不丹全境，以及中亚、尼泊尔和…,,吐蕃,Tibetan Empire,zh:西藏歷史年表
 china,633,在8世纪中叶至9世纪初的赤松德赞时期，吐蕃王国领土疆域东至原唐朝原州、西包括葱岭高原、瓦罕走廊、费尔干…,,吐蕃，又称吐蕃王国、吐蕃帝国，是7世纪初到9世纪中叶存在于青藏高原的藏人帝国，由松赞干布到朗达玛延续两百多年，鼎盛时期疆域囊括今中国西藏、青海、甘肃、四川康巴地区，天山以南新疆和云南西北部、不丹全境，以及中亚、尼泊尔和…,,吐蕃,Tibetan Empire,zh:西藏歷史年表
 west_asia,633,乌莱斯战役：正统哈里发击败萨珊,"Battle of Ullais in which the Rashidun Caliphate defeats the Sasanian Empire resulting in the massacre of 70,000 Persians by Arabs",,"The Battle of Ullais was fought between the forces of the Rashidun Caliphate and the Sasanian Persian Empire in the middle of June 633 AD in Iraq, and is sometimes referred to as the Battle of Blood River since, as a result of the battle, there were enormous …",,Battle of Ullais,en:Timeline of Iranian history
-china,634,唐太宗贞观八年，松赞干布遣使与唐朝和好，唐太宗也派使者入蕃。,,李世民，唐高祖李渊次子，唐朝第二位皇帝。隋末随父起兵，参与统一战争。,"Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",唐太宗,Emperor Taizong of Tang,zh:西藏歷史年表
+china,634,唐太宗贞观八年，松赞干布遣使与唐朝和好，唐太宗也派使者入蕃。,Songtsen Gampo sends envoys to the Tang court,李世民，唐高祖李渊次子，唐朝第二位皇帝。隋末随父起兵，参与统一战争。,"Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",唐太宗,Emperor Taizong of Tang,zh:西藏歷史年表
 china,634,松赞干布遣使到唐，唐太宗遣行人冯德遐使吐蕃。,,李世民，唐高祖李渊次子，唐朝第二位皇帝。隋末随父起兵，参与统一战争。,"Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",唐太宗,Emperor Taizong of Tang,zh:吐蕃帝國歷史年表
 europe,634,－ 在哈立德·本·瓦利德指挥下，穆斯林军队征服了大马士革。,,,,哈立德·本·瓦利德,Khalid ibn al-Walid,zh:古罗马历史年表
 west_asia,634,桥之战：萨珊击败阿拉伯军,Sasanian Empire led by Bahman Jaduya defeats the Rashidun Caliphate in the Battle of the Bridge,萨珊帝国，国号伊朗国或伊朗，史称波斯第二帝国，是224年至651年间存在的伊朗帝国，取代了安息帝国后与罗马帝国双雄并立。在安息帝国衰败及其末任君主阿尔达班五世阵亡后，阿尔达希尔一世建立了萨珊帝国。,"The Sasanian Empire, officially Eranshahr, was an Iranian empire that was founded and ruled by the House of Sasan from 224 to 651 AD.",薩珊帝國,Sasanian Empire,en:Timeline of Iranian history
 china,635,唐将李靖攻占吐谷浑。,Li Jing conquers the Tuyuhun.,,,,,zh:中国历史年表
 china,635,尼波罗国的王子那陵提婆因叔父篡位逃到吐蕃。,,,,尼波羅國,Licchavis of Nepal,zh:吐蕃帝國歷史年表
-china,636,松赞干布派专使去唐长安城请婚，唐太宗不允，松赞干布遂借口唐朝附属国吐谷浑从中作梗，出兵入侵吐谷浑，虽然唐军击退了吐蕃军，但是唐朝也见识到了吐蕃的力量。,,,,唐长安城,,zh:西藏歷史年表
+china,636,松赞干布派专使去唐长安城请婚，唐太宗不允，松赞干布遂借口唐朝附属国吐谷浑从中作梗，出兵入侵吐谷浑，虽然唐军击退了吐蕃军，但是唐朝也见识到了吐蕃的力量。,Songtsen Gampo asks for a Tang bride and is refused,,,唐长安城,,zh:西藏歷史年表
 europe,636,－ 罗马军队在雅尔穆克战役被穆斯林击败。,,,,雅尔穆克战役,Battle of the Yarmuk,zh:古罗马历史年表
 south_asia,636,设赏迦去世，孟加拉陷入长期混乱,"Death of Shashanka,1st independent emperor of Bengal.Starting of Matsyanyaya in Bengal for more than a century",设赏伽首次将孟加拉地区统一为一个独立的实体，是为高达王国。其统治时期为公元7世纪。,"Shashanka was king of the Gauda Kingdom, a polity of the later Gupta dynasty and later its successor state.",设赏伽,Shashanka,en:Timeline of Bangladeshi history
 west_asia,636,雅穆克战役,Battle of Yarmuk,阿拉伯军队击败拜占庭，征服叙利亚。,"Arab forces defeat the Byzantines, conquering Syria.",雅尔穆克战役,Battle of the Yarmuk,curated
@@ -375,9 +375,9 @@ south_asia,637,巴达米遮娄其王朝国力鼎盛,Badami Chalukya power at its
 west_asia,637,卡迪西亚战役,Battle of al-Qadisiyyah,阿拉伯人击败萨珊王朝，夺取伊拉克。,Arabs defeat the Sasanians and take Iraq.,卡迪西亚战役,Battle of al-Qadisiyyah,curated
 west_asia,637,欧麦尔·本·赫塔卜占领耶路撒冷。,,,"Umar ibn al-Khattab was the second Rashidun caliph, ruling from August 634 until his assassination in 644. He succeeded Abu Bakr and is regarded as a senior companion and father-in-law of the Islamic prophet Muhammad.",欧麦尔·本·赫塔卜,Umar,zh:耶路撒冷历史大事年表
 west_asia,637,泰西封图书馆被毁,Destruction of the Ctesiphon library by Arabs of the Rashidun Caliphate,,,,,en:Timeline of Iranian history
-china,638,六祖惠能(Hui Neng，638-713)生,,,,惠能,Huineng,zh:隋唐五代十国历史年表
-china,638,虞世南(558-638)逝,,,,虞世南,Yu Shinan,zh:隋唐五代十国历史年表
-china,638,松赞干布再派专使去长安请婚。,,,,,,zh:西藏歷史年表
+china,638,六祖惠能(Hui Neng，638-713)生,"Birth of Huineng, the Sixth Patriarch of Chan",,,惠能,Huineng,zh:隋唐五代十国历史年表
+china,638,虞世南(558-638)逝,Death of the calligrapher Yu Shinan,,,虞世南,Yu Shinan,zh:隋唐五代十国历史年表
+china,638,松赞干布再派专使去长安请婚。,Songtsen Gampo again asks for a Tang bride,,,,,zh:西藏歷史年表
 china,638,吐蕃袭击松州（今四川松潘），唐朝和吐蕃的第一次战役松州之战爆发。,,,,松州之战,Tibetan attack on Songzhou,zh:吐蕃帝國歷史年表
 europe,638,－ 希拉克略之子赫拉克洛纳斯成为共治皇帝。,,,,希拉克略,Heraclius,zh:古罗马历史年表
 europe,638,希拉克略颁布《论述宣言》，宣扬基督一志论，试图弥合与基督一性论的矛盾。,,,,希拉克略,Heraclius,zh:古罗马历史年表
@@ -386,14 +386,14 @@ south_asia,639,Aggabodhi III去世,Death of Aggabodhi III after a second reign o
 west_asia,639,穆斯林攻入耶路撒冷。,,,,,,zh:世界史年表 (1世纪-10世纪)
 west_asia,639,阿拉伯人首次入侵亚美尼亚,The first Arab invasion under the leadership of Abd ar-Rahman ibn Rabiah devastates the region of Taron,,"ʿAbd al-Raḥmān ibn Rabīʿa al-Bāhilī was a prominent Arab general of the Rashidun Caliphate, who led the Arab forces during the First Arab–Khazar War and the early Islamic conquests of the 7th century.",,Abd al-Rahman ibn Rabi'a,en:Timeline of Armenian history
 africa,640,穆斯林攻入埃及。,,,,,,zh:世界史年表 (1世纪-10世纪)
-china,640,松赞干布又派大臣禄东赞使唐求婚。,,,,禄东赞,Gar Tongtsen Yulsung,zh:西藏歷史年表
+china,640,松赞干布又派大臣禄东赞使唐求婚。,Gar Tongtsen is sent to Tang to ask for a bride,,,禄东赞,Gar Tongtsen Yulsung,zh:西藏歷史年表
 china,640,禄东赞带着贡品来到唐朝，唐朝许嫁公主。,,,,,,zh:吐蕃帝國歷史年表
 south_asia,640,贾塔卡德加在位,Jatakhadga (to 658),,,,,en:Timeline of Bangladeshi history
 southeast_asia,640,骠国室利差呾罗王国启用缅历,The Pyu of Sri Ksetra Kingdom launch the Burmese calendar with the start date of 22 March 638,,"Sri Ksetra, located along the Irrawaddy River at present-day Hmawza, Myanmar, was once a prominent Pyu settlement. The Pyu occupied several sites across Upper Myanmar, with Sri Ksetra recorded as the largest, the city wall enclosing an area of 1,47",,Sri Ksetra kingdom,en:Timeline of Burmese history
 africa,641,阿拉伯征服埃及,Arab conquest of Egypt,阿拉伯军队征服拜占庭统治的埃及。,Arab armies conquer Byzantine Egypt.,阿拉伯征服埃及,Arab conquest of Egypt,curated
 china,641,文成公主入藏,Princess Wencheng,文成公主嫁给吐蕃赞普松赞干布。,Princess Wencheng marries Tibetan king Songtsen Gampo.,文成公主,Princess Wencheng,curated
-china,641,欧阳询(557-641)逝,,,,欧阳询,Ouyang Xun,zh:隋唐五代十国历史年表
-china,641,（一说624年），松赞干布迎娶尼泊尔毗俱底公主（布里库捉，藏名尺尊或赤尊公主）。,,,,,,zh:西藏歷史年表
+china,641,欧阳询(557-641)逝,Death of the calligrapher Ouyang Xun,,,欧阳询,Ouyang Xun,zh:隋唐五代十国历史年表
+china,641,（一说624年），松赞干布迎娶尼泊尔毗俱底公主（布里库捉，藏名尺尊或赤尊公主）。,Songtsen Gampo marries the Nepali princess Bhrikuti,,,,,zh:西藏歷史年表
 china,641,松赞干布率军征服尼波罗国，助那陵提婆复位，尼波罗成为吐蕃属国。,,,,,,zh:吐蕃帝國歷史年表
 china,641,松赞干布向唐朝请婚如愿，唐太宗派江夏郡王、礼部尚书李道宗护送女儿文成公主入吐蕃。,,李世民，唐高祖李渊次子，唐朝第二位皇帝。隋末随父起兵，参与统一战争。,"Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",唐太宗,Emperor Taizong of Tang,zh:西藏歷史年表
 china,641,松赞干布亲自在柏海（今中华人民共和国青海省鄂陵湖和扎陵湖）迎接。,,"鄂陵湖是黄河上游的大型高原淡水湖，又称鄂灵海，古称柏海，藏语意为蓝色长湖。位于中国青海省玛多县西部的凹地内，西距扎陵湖15公里，与扎陵湖并称为""黄河源头的姊妹湖""。",,鄂陵湖,Ngoring Lake,zh:西藏歷史年表
@@ -406,16 +406,16 @@ china,642,最终松赞干布借赞蒙赛玛噶失宠为由率大兵讨伐象雄�
 europe,642,－ 穆斯林军队占领了亚历山大城。,,穆斯林，又可翻译为伊斯兰教徒、伊斯兰信徒、回教徒、回民，是对所有相信伊斯兰教教义之人的总称，他们将《古兰经》奉为自己人生的最高指导经典。,,穆斯林,Muslims,zh:古罗马历史年表
 west_asia,642,阿拉伯人攻陷德温，屠杀1.2万居民,"Arabs storm the city of Dvin killing 12,000 its inhabitants and taking 35,000 into slavery",,,,,en:Timeline of Armenian history
 west_asia,642,纳哈万德战役：萨珊主力覆灭,"Rashidun Caliphate defeats the Sasanian Empire in the Battle of Nahavand, resulting in the near collapse of the Sasanian Empire",纳哈万德战役是642年哈里发欧麦尔·本·赫塔卜领导的穆斯林军队和伊嗣俟三世领导的萨珊王朝军队之间爆发的战斗。最终欧麦尔·本·赫塔卜获胜。,"The Battle of Nahavand, also spelled Nihavand or Nahawand, was fought in 642 between the Rashidun Muslim forces under An-Numan ibn Muqarrin and Sasanian army under King Yazdegerd III.",纳哈万德战役,Battle of Nahavand,en:Timeline of Iranian history
-china,643,魏徵(580-643)逝,,,,魏徵,Wei Zheng,zh:隋唐五代十国历史年表
+china,643,魏徵(580-643)逝,Death of Wei Zheng,,,魏徵,Wei Zheng,zh:隋唐五代十国历史年表
 south_asia,643,那烂陀提婆在吐蕃帮助下复位,Narendradeva reclaims his ancestral throne with the Tibetan Empire's help,吐蕃，又称吐蕃王国、吐蕃帝国，是7世纪初到9世纪中叶存在于青藏高原的藏人帝国，由松赞干布到朗达玛延续两百多年，鼎盛时期疆域囊括今中国西藏、青海、甘肃、四川康巴地区，天山以南新疆和云南西北部、不丹全境，以及中亚、尼泊尔和…,"The Tibetan Empire was an early medieval empire centered on the Tibetan Plateau, founded as a result of military campaigns of the 33rd king of Yarlung dynasty, Songtsen Gampo, in the 7th century.",吐蕃,Tibetan Empire,en:Timeline of Nepalese history
 west_asia,643,阿姆鲁·本·阿斯率领阿拉伯军队征服亚历山大港,,,,阿姆鲁·本·阿斯,Amr ibn al-As,zh:中世纪年表
 china,644,松赞干布之妹赛玛噶婚后被象雄王李迷夏冷落，松赞干布出兵杀李迷夏，兼并象雄，任命琼波·邦色为象雄总管。,,,,象雄,Zhangzhung,zh:吐蕃帝國歷史年表
 south_asia,644,伊斯兰教传入印度次大陆,Islam arrived in Indian subcontinent,,The Battle of Makran was fought between the Rashidun Caliphate and the Chach dynasty of Sindh in 644 CE in contemporary Pakistan. It was the first battle the Muslims fought in the Indian subcontinent.,,Battle of Makran,en:Timeline of Pakistani history
 west_asia,644,哈里发欧麦尔被波斯人刺杀,The second Rashidun caliph Umar ibn al-Khattab (r. 634–644) is assassinated by the Persian slave Abu Lu'lu'a Firuz,欧麦尔·本·哈塔卜，又译奥马尔，是伊斯兰教历史上四大哈里发中的第二代。先知穆罕默德的萨哈巴。,"Umar ibn al-Khattab was the second Rashidun caliph, ruling from August 634 until his assassination in 644. He succeeded Abu Bakr and is regarded as a senior companion and father-in-law of the Islamic prophet Muhammad.",欧麦尔·本·赫塔卜,Umar,en:Timeline of Iranian history
 west_asia,644,奥斯曼成为第三任正统哈里发,Uthman ibn Affan becomes the third Rashidun Caliph,奥斯曼·本·阿凡为伊斯兰教历史上的四大哈里发之中的第三代哈里发，于644年至656年在位。,"Uthman ibn Affan was the third and longest-reigned Rashidun caliph, ruling from 644 until his assassination in 656. He was also a second cousin, son-in-law, and senior companion of the Islamic prophet Muhammad, and played a major role in early Islamic history.",奥斯曼·本·阿凡,Uthman,en:Timeline of Iranian history
-china,645,玄奘(602-664)回洛阳着《大唐西域记》,,《大唐西域记》，简称《西域记》，为唐代僧侣玄奘口述，门人辩机执笔编集而成。,,大唐西域記,Records of the Western Regions,zh:隋唐五代十国历史年表
-china,645,颜师古(581-645)逝,,,,顏師古,Yan Shigu,zh:隋唐五代十国历史年表
-china,645,日本大化革新,,,,,,zh:隋唐五代十国历史年表
+china,645,玄奘(602-664)回洛阳着《大唐西域记》,Xuanzang returns and writes the Great Tang Records on the Western Regions,《大唐西域记》，简称《西域记》，为唐代僧侣玄奘口述，门人辩机执笔编集而成。,,大唐西域記,Records of the Western Regions,zh:隋唐五代十国历史年表
+china,645,颜师古(581-645)逝,Death of the scholar Yan Shigu,,,顏師古,Yan Shigu,zh:隋唐五代十国历史年表
+china,645,日本大化革新,Japan's Taika Reform,,,,,zh:隋唐五代十国历史年表
 china,645,日本开始逐渐向中国学习。奈良时代在一年后考试,,奈良时代，是日本历史的一段时期，始于元明天皇将都城迁至平城京，终于桓武天皇将都城迁至平安京，年代因首都而得名。由于人们希望借助佛教来达到镇护国家的目的，天平文化在这一时期蓬勃发展。,,奈良時代,Nara period,zh:中世纪年表
 europe,645,－ 罗马人夺回了亚历山大城。,,,,,,zh:古罗马历史年表
 japan,645,乙巳之变与大化改新,Isshi Incident and Taika Reform,中大兄皇子与中臣镰足诛灭苏我氏，推行大化改新。,Prince Naka no Ōe and Nakatomi no Kamatari overthrow the Soga and launch the Taika reforms.,大化改新,Taika Reform,curated
@@ -424,14 +424,14 @@ japan,645,日本孝德天皇推行大化革新。,,,,孝德天皇,Emperor Kōtok
 west_asia,645,亚美尼亚贵族接受穆斯林统治,Theodorus Rshtuni and other Armenian nakharars accepted Muslim rule over Armenia,,Nakharar was the term used in ancient and medieval Armenia to refer to the members of the highest-ranking class of the nobility.,,Nakharar,en:Timeline of Armenian history
 europe,646,－ 亚历山大城再次被穆斯林占领，罗马对埃及的统治终结。,,,,,,zh:古罗马历史年表
 japan,646,宣布《革新诏》。惠观奉高句丽王命令，在宫中讲三论。,,,,,,zh:日本历史年表
-china,647,王玄策出使天竺(印度),,,,王玄策,Wang Xuance,zh:隋唐五代十国历史年表
+china,647,王玄策出使天竺(印度),Wang Xuance is sent as envoy to India,,,王玄策,Wang Xuance,zh:隋唐五代十国历史年表
 europe,647,－ 阿卜杜拉·伊本·赛耳德率领穆斯林军队入侵了阿非利加总督区。,,,,阿卜杜拉·伊本·賽耳德,Abd Allah ibn Sa'd,zh:古罗马历史年表
 japan,647,制定七色十三阶冠位。,,,,,,zh:日本历史年表
 south_asia,647,戒日王去世,Death of Harsha,戒日王朝，又称戒日帝国，是印度历史上一个短但重要的王朝，由戒日王曷利沙伐弹那建立，死后其大臣阿罗那顺篡位。曷利沙伐弹那是印度君主，波罗羯罗伐弹那次子，于606年至647年统治北印度，四处征战、勤政爱民、重贤崇法。,"Harshavardhana was the emperor of Kannauj from April 606 until his death in 647. He was the king of Thanesar who had defeated the Alchon Huns, and the younger brother of Rajyavardhana, son of Prabhakaravardhana and last king of Thanesar.",戒日王朝,Harsha,en:Timeline of Indian history
 central_asia,648,唐朝灭薛延陀（漠北）,A reunited China—under the Tang dynasty (618–906) destroys the Eastern Türk north of the Gobi and establishes the Anbei Protectorate in the Mongolian Steppes,唐朝是中国历史上的一个重要朝代，由唐高祖李渊所建立，国祚289年，历22任皇帝。唐朝首都在不同时期分别是长安和洛阳，陪都先后包括北都太原、洛阳与其他都城。,"The Tang dynasty was an imperial dynasty of China that ruled from 618 to 907, with an interregnum between 690 and 705. It was preceded by the Sui dynasty and followed by the Five Dynasties and Ten Kingdoms period.",唐朝,Tang dynasty,en:Timeline of Mongolian history
-china,648,房玄龄(578-648)逝,,,,房玄龄,Fang Xuanling,zh:隋唐五代十国历史年表
-china,648,孔颖达(574-648)逝,,,,孔颖达,Kong Yingda,zh:隋唐五代十国历史年表
-china,648,唐朝使臣王玄策奉命出使天竺，适逢天竺的东天竺网阿罗那顺王和尸罗逸罗争位篡位而发生动乱，唐朝使臣王玄策及其使节团2000人被抢劫谋杀，王玄策逃到吐蕃，松赞干布派兵1200人帮助，并征兵于尼泊尔的7000人 一共合计8200人，由王玄策带领前往天竺，镇压了东天竺王动乱，使唐朝使团顺利返回，并献俘于长安。,,,,王玄策,Wang Xuance,zh:西藏歷史年表
+china,648,房玄龄(578-648)逝,Death of Fang Xuanling,,,房玄龄,Fang Xuanling,zh:隋唐五代十国历史年表
+china,648,孔颖达(574-648)逝,Death of the scholar Kong Yingda,,,孔颖达,Kong Yingda,zh:隋唐五代十国历史年表
+china,648,唐朝使臣王玄策奉命出使天竺，适逢天竺的东天竺网阿罗那顺王和尸罗逸罗争位篡位而发生动乱，唐朝使臣王玄策及其使节团2000人被抢劫谋杀，王玄策逃到吐蕃，松赞干布派兵1200人帮助，并征兵于尼泊尔的7000人 一共合计8200人，由王玄策带领前往天竺，镇压了东天竺王动乱，使唐朝使团顺利返回，并献俘于长安。,Wang Xuance's mission to India,,,王玄策,Wang Xuance,zh:西藏歷史年表
 china,648,戒日王死后臣下阿罗那顺篡位，欲囚唐使，王玄策向吐蕃求援，松赞干布出兵生擒阿罗那顺。印度北方诸邦成为吐蕃属国。,,,,戒日王朝,Harsha,zh:吐蕃帝國歷史年表
 europe,648,－ 穆阿维叶一世率领穆斯林军队抵达卡帕多西亚并夺去了凯撒利亚。,,,,穆阿维叶一世,Mu'awiya I,zh:古罗马历史年表
 europe,648,君士坦斯二世颁布了“典范令”，要求禁止争论基督的人性和神性。,,,,君士坦斯二世,Constans II,zh:古罗马历史年表
@@ -461,7 +461,7 @@ china,656,吐蕃攻击丝路重镇小勃律（今巴基斯坦吉尔吉特）。,
 west_asia,656,第一次内战,First Fitna,哈里发奥斯曼遇刺后爆发内战。,Civil war follows the assassination of Caliph Uthman.,第一次菲特納,First Fitna,curated
 china,657,唐将苏定方西征攻下西突厥汗国。,Su Dingfang conquers the Western Turkic Khaganate.,西突厥汗国，或称为十箭汗国，中国史籍称西突厥，又译十设，是欧亚大陆的一个古突厥汗国，因581年突厥第一汗国分裂为西汗国和东汗国而建立。,,西突厥,Western Turkic Khaganate,zh:中国历史年表
 europe,657,克洛泰尔三世即位,,,,,,zh:德国历史年表
-china,658,褚遂良(596-658)逝,,,"Chǔ Suìliáng, courtesy name Dengshan, formally the Duke of Henan, was a Chinese calligrapher, historian, and politician who served as a chancellor during the reigns of the emperors Taizong and Gaozong in the Tang dynasty.",褚遂良,Chu Suiliang,zh:隋唐五代十国历史年表
+china,658,褚遂良(596-658)逝,Death of the calligrapher Chu Suiliang,,"Chǔ Suìliáng, courtesy name Dengshan, formally the Duke of Henan, was a Chinese calligrapher, historian, and politician who served as a chancellor during the reigns of the emperors Taizong and Gaozong in the Tang dynasty.",褚遂良,Chu Suiliang,zh:隋唐五代十国历史年表
 europe,658,－ 君士坦斯二世对巴尔干的斯拉夫人发动惩戒进攻。,,,,君士坦斯二世,Constans II,zh:古罗马历史年表
 japan,658,阿倍比罗夫征虾夷。智通、智达奉敕入唐，与道昭同学于玄奘门下。,,,,阿倍比羅夫,Abe no Hirafu,zh:日本历史年表
 south_asia,658,德瓦卡德加在位,Devakhadga (to 673),,,,,en:Timeline of Bangladeshi history
@@ -504,7 +504,7 @@ china,670,咸亨元年，唐朝政府为了支持吐谷浑复国，出动十几�
 china,670,从此吐蕃牢固控制了青海湖地区，并进一步与唐军争夺陇右道、河西道、安西四镇，力图取得对丝绸之路的控制权，获得更大的经济利益。,,陇右道，是唐朝的一个道，为贞观十道之一。辖境包含今甘肃和新疆地区。,,陇右道,,zh:西藏歷史年表
 japan,670,壬申之乱。大海人皇子击败大友皇子。迁都飞鸟净御原宫。,,,,壬申之亂,Jinshin War,zh:日本历史年表
 west_asia,670,赫利奥波利斯的卡利尼库斯发明“希腊火”,"Callinicus of Heliopolis, a Byzantine chemist from Heliopolis, invents the Greek fire in Constantinople",,"Callinicus of Heliopolis was a Byzantine architect and alchemist of Jewish origin from Syria. He is credited with the invention of Greek fire, the premodern precedent of the flamethrower.",,Callinicus of Heliopolis,en:Timeline of Lebanese history
-china,671,义净(635-713)天竺求经,,,"Yijing, formerly romanized as I-ching or I-tsing, born Zhang Wenming, was a Tang-era Chinese Buddhist monk and renowned travel writer.",义净,Yijing (monk),zh:隋唐五代十国历史年表
+china,671,义净(635-713)天竺求经,Yijing travels to India for scriptures,,"Yijing, formerly romanized as I-ching or I-tsing, born Zhang Wenming, was a Tang-era Chinese Buddhist monk and renowned travel writer.",义净,Yijing (monk),zh:隋唐五代十国历史年表
 south_asia,671,查奇去世，其弟钱达尔继位,"At the death of Chach of Alor, the Brahmin dynasty reached its zenith and he was succeeded by his brother Chandar of Sindh",,"Chandra or Chandar was a Hindu maharaja of Sindh from the Chach dynasty, who succeeded his brother Chach of Alor at Aror in c. 671 CE, while his nephew Dahirsiya ruled at Brahmanabad. He was described as an ascetic, 'a monk and a devotee', by Chachnama.",,Chandar of Sindh,en:Timeline of Pakistani history
 south_asia,671,卡德加王朝击败拉塔王朝,"Khadga–Rata Conflict in Samatata region.Rata ruler,Sridharana Rata was defeated and Vanga based Khadga dynasty king Devakhadga won the war and Khadgas absorbed Samatata region",,"Khadga dynasty, was a Buddhist dynasty which ruled the areas of Vanga and Samatata in ancient Bengal from 625 CE to 716 CE. Chronologically, the dynasty emerged as a powerful kingdom of Bengal between the fall of Gauda Kingdom and the rise of the Pala Empire.",,Khadga dynasty,en:Timeline of Bangladeshi history
 south_asia,671,Dathopa Tissa II去世,Death of Dathopa Tissa II after a reign of 9 years,,"Aggabodhi IV was King of Anuradhapura in the 7th century, whose reign lasted from 673 to 689. He succeeded his brother Dathopa Tissa II as King of Anuradhapura and was succeeded by Unhanagara Hatthadatha.",,Aggabodhi IV,en:Timeline of Sri Lankan history
@@ -514,12 +514,12 @@ china,672,吐谷浑故地为吐蕃所占。,Tibet occupies the former Tuyuhun la
 europe,672,－ 君士坦丁四世平定梅策齐乌斯叛乱。倭马亚王朝舰队进入马尔马拉海并占领库齐库斯半岛。,,,,君士坦丁四世,Constantine IV,zh:古罗马历史年表
 japan,672,壬申之乱,Jinshin War,大海人皇子赢得皇位之争，即位为天武天皇。,Prince Ōama wins a succession war and becomes Emperor Tenmu.,壬申之亂,Jinshin War,curated
 japan,672,设三纲，即为僧正、僧都及律师。,,,,,,zh:日本历史年表
-china,673,画家阎立本(-673)逝,,阎立本，雍州万年县人。隋朝画家阎毗之子，阎立德之弟，母亲是北周武帝宇文邕的女儿清都公主。,,阎立本,Yan Liben,zh:隋唐五代十国历史年表
+china,673,画家阎立本(-673)逝,Death of the painter Yan Liben,阎立本，雍州万年县人。隋朝画家阎毗之子，阎立德之弟，母亲是北周武帝宇文邕的女儿清都公主。,,阎立本,Yan Liben,zh:隋唐五代十国历史年表
 china,673,唐重新夺回龟兹。,,,,,,zh:吐蕃帝國歷史年表
 south_asia,673,拉贾巴塔在位,Rajabhata (to 690),,,,,en:Timeline of Bangladeshi history
 europe,674,－ 倭马亚王朝军队开始包围君士坦丁堡。,,,,君士坦丁堡之围 (674年—678年),Siege of Constantinople (674–678),zh:古罗马历史年表
 japan,674,道昭示寂。,,,,,,zh:日本历史年表
-china,676,芒松芒赞去世，其遗腹子器弩悉弄被立为赞普，论钦陵继续掌政。,,,,遺腹子,Posthumous birth,zh:西藏歷史年表
+china,676,芒松芒赞去世，其遗腹子器弩悉弄被立为赞普，论钦陵继续掌政。,Mangsong Mangtsen dies; his posthumous son becomes emperor,,,遺腹子,Posthumous birth,zh:西藏歷史年表
 china,676,吐蕃袭击迭州（今甘南迭部县）、扶州（今四川九寨沟县）和泾州（今甘肃泾川县）。洗劫冯田和武功。,,,,迭部县,Têwo County,zh:吐蕃帝國歷史年表
 china,677,高句丽旧地为新罗所占。,Silla takes the former Goguryeo lands.,高句丽，后期常用名高丽，又名句骊、勾骊，朝鲜三国时代国家。横跨今日朝鲜、中国东北和俄罗斯远东部分地区。,,高句丽,Goguryeo,zh:中国历史年表
 china,677,芒松芒赞去世，其子赤都松赞继位。,,,,芒松芒赞,Mangsong Mangtsen,zh:吐蕃帝國歷史年表
@@ -529,7 +529,7 @@ china,679,西突厥十姓可汗阿史那都支与吐蕃联合攻打安西都护�
 europe,679,－ 穆阿维叶一世与君士坦丁四世签署和约，归还近期占据的所有爱琴海岛屿，每年向帝国进贡五十名奴隶、五十匹马和三千磅金子。,,,,穆阿维叶一世,Mu'awiya I,zh:古罗马历史年表
 south_asia,679,达希尔成为信德末代印度教君主,"Chandar of Sindh died and succeeded by his nephew Raja Dahir, last Hindu Maharaja of Sindh",婆罗门王朝，是公元7-8世纪时期南亚信德地区的佛教-印度教王国，由632年生存至724年，传三代。有关其存在的大多数信息都来自波斯历史书察克纳马，它是另一个印度教王朝拉伊王朝的继承人。,"The Chach or Chacha dynasty, also called the Silaij dynasty, was a Hindu dynasty that ruled the regions of Sindh, Makran and Multan after overthrowing the Buddhist Rai dynasty.",婆羅門王朝,Chach dynasty,en:Timeline of Pakistani history
 central_asia,680,阿富汗南部建立宗比尔王朝,"Establishment of the Zunbil dynasty in present southern Afghanistan region, with its capital in Ghazni",诃达罗支国，唐朝西域国名。《隋书》作漕国，《大唐西域记》作漕矩吒，《新唐书》、《往五天竺国传》作谢䫻、漕矩、社护罗萨他那等。,"Zunbil, also written as Zhunbil, or Rutbils of Zabulistan, was a royal dynasty south of the Hindu Kush in present southern Afghanistan region. They were a dynasty of Hephthalite origin.",訶達羅支,Zunbil dynasty,en:Timeline of Afghan history
-china,680,永隆元年，文成公主在吐蕃生活了将近40年后去世。,,,,永隆 (唐朝),,zh:西藏歷史年表
+china,680,永隆元年，文成公主在吐蕃生活了将近40年后去世。,Death of Princess Wencheng in Tibet,,,永隆 (唐朝),,zh:西藏歷史年表
 china,680,吐蕃攻占通南诏要路的安戎城（今四川茂县）。,,,,茂县,Mao County,zh:吐蕃帝國歷史年表
 europe,680,－ 君士坦丁四世率领舰队远征保加尔人，被击败。第三次君士坦丁堡公会议召开。,,,,第三次君士坦丁堡公會議,Third Council of Constantinople,zh:古罗马历史年表
 west_asia,680,卡尔巴拉战役,Battle of Karbala,侯赛因·伊本·阿里遇害，成为什叶派的决定性事件。,"Husayn ibn Ali is killed, a defining event for Shia Islam.",卡尔巴拉战役,Battle of Karbala,curated
@@ -543,11 +543,11 @@ central_asia,683,突厥沙希击败倭马亚阿拉伯军,"Turk Shahi king routs 
 china,683,唐中宗李显即位,Emperor Zhongzong of Tang (Li Xian) ascends the throne,唐中宗李显，原名李哲，是唐朝皇帝，两次在位：第一次在位时间为684年1月3日－684年2月26日，第二次在位时间为705年2月23日－710年7月3日，两次在位合共五年半。,,唐中宗,Emperor Zhongzong of Tang,zh:隋唐五代十国历史年表
 southeast_asia,683,阇耶那沙王“圣行”扩张，室利佛逝崛起,Dapunta Hyang Sri Jayanasa performed Siddhayatra as the journey to expand his influence,,Dapunta Hyang Sri Jayanasa was the first Maharaja of Srivijaya and thought to be the dynastic founder of Kadatuan Srivijaya.,,Sri Jayanasa of Srivijaya,en:Timeline of Indonesian history
 china,684,唐睿宗李旦即位,Emperor Ruizong of Tang (Li Dan) ascends the throne,唐睿宗李旦，唐高宗李治和武则天幼子，唐朝皇帝，曾用名李旭伦、李伦、武轮，他一生两继大统，两度禅位。,,唐睿宗,Emperor Ruizong of Tang,zh:隋唐五代十国历史年表
-china,684,文明 （周）武后(武则天，Wu Tse-t'ien，625-705),,武曌，通称武则天、武后，原名不详，赐号武媚，亦称武媚娘、天后等，籍贯并州文水县，出生时间及出生地有争议，武周的开国皇帝、唐高宗的皇后，谥号则天顺圣皇后，尊号则天大圣皇帝，在帝位共14年余，是中国历史上唯一一位被广泛承认…,,武则天,Wu Zetian,zh:隋唐五代十国历史年表
+china,684,文明 （周）武后(武则天，Wu Tse-t'ien，625-705),Empress Wu Zetian takes power,武曌，通称武则天、武后，原名不详，赐号武媚，亦称武媚娘、天后等，籍贯并州文水县，出生时间及出生地有争议，武周的开国皇帝、唐高宗的皇后，谥号则天顺圣皇后，尊号则天大圣皇帝，在帝位共14年余，是中国历史上唯一一位被广泛承认…,,武则天,Wu Zetian,zh:隋唐五代十国历史年表
 japan,684,制八色之姓。,,,,,,zh:日本历史年表
 europe,685,－ 君士坦丁四世去世，查士丁尼二世继位。,,,,君士坦丁四世,Constantine IV,zh:古罗马历史年表
 south_asia,685,湿婆提婆二世即位,"Shivadeva II, the son of Narendradeva, starts his reign",,Shivadeva II was the son of Narendradeva and a king of the Licchavi dynasty who ruled Nepal in around 700 C.E.,,Shivadeva II,en:Timeline of Nepalese history
-china,686,神会(686-760)生,,,,,,zh:隋唐五代十国历史年表
+china,686,神会(686-760)生,Birth of the Chan monk Shenhui,,,,,zh:隋唐五代十国历史年表
 southeast_asia,686,室利佛逝海上进攻爪哇,"Srivijaya launch naval invasion against Java, mentioned in Kota Kapur Inscription",,"Kota Kapur Inscription is an inscription discovered on the western coast of Bangka Island, off coast South Sumatra, Indonesia, by J.K. van der Meulen in December 1892.",,Kota Kapur inscription,en:Timeline of Indonesian history
 west_asia,686,哈瓦利吉派进攻也门,Kharijites under Najda ibn Amir attack Yemen during the Second Fitna,哈瓦利吉派是伊斯兰教最早出现的宗教政治派别，最早见于穆罕默德去世后爆发的第一次伊斯兰内战。该次领导危机最后演化为反抗阿里政权的叛乱，当时他同意与穆阿威叶一世停战，依照《古兰经》就哈里发国的继承权问题作出裁决。,"The Kharijites were an Islamic sect which emerged during the First Fitna. The first Kharijites were supporters of Ali who rebelled against his acceptance of arbitration talks to settle the conflict with his challenger, Mu'awiya, at the Battle of Siffin in 657.",哈瓦利吉派,Kharijites,en:Timeline of Yemeni history
 china,687,吐蕃夺取喀什，控制了西域。,,,,,,zh:吐蕃帝國歷史年表
@@ -586,7 +586,7 @@ europe,698,被派往援助迦太基的舰队反叛，拥立提比略三世为帝
 europe,698,罗马军队进入奇里乞亚，并侵入倭马亚王朝控制的叙利亚。,,,,奧瑪亞王朝,Umayyad dynasty,zh:古罗马历史年表
 china,699,赤都松赞诛杀噶尔氏家族，论钦陵兵败自杀，其子论弓仁与其弟赞婆率千余人降唐。,,,,论弓仁,Lun Gongren,zh:吐蕃帝國歷史年表
 africa,700,加纳帝国,Ghana Empire,加纳帝国因跨撒哈拉黄金贸易而富裕。,The Ghana Empire grows rich on trans-Saharan gold trade.,迦納帝國,Ghana Empire,curated
-china,700,狄仁杰(608-700)逝,,,,狄仁杰,Di Renjie,zh:隋唐五代十国历史年表
+china,700,狄仁杰(608-700)逝,Death of Di Renjie,,,狄仁杰,Di Renjie,zh:隋唐五代十国历史年表
 china,700,赤都松赞攻河州（今甘肃临夏市）。麹莽布支率数万骑攻凉州，围赞婆驻守的昌松县(今甘肃武威市东南)，遭唐将唐休璟击败。,,,,赤都松赞,Tridu Songtsen,zh:吐蕃帝國歷史年表
 latin_america,700,手洞（Cueva de las Manos）最后有人居住,"Cueva de las Manos was last inhabited, with the final cave dwellers possibly being ancestors of the Tehuelche tribes",手洞是位于阿根廷圣克鲁斯省的洞穴与岩画遗址群，地处佩里托莫雷诺镇以南163千米处。手洞之名源于洞壁数百幅以镂印技法创作的手掌图案壁画，这些图案以多层组合形式呈现。,"Cueva de las Manos is a cave and complex of rock art sites in the province of Santa Cruz, Argentina, 163 km south of the town of Perito Moreno. It is named for the hundreds of paintings of hands stenciled, in multiple collages, on the rock walls.",手洞,Cueva de las Manos,en:Timeline of Argentine history
 latin_america,700,晚期塞努文化,Late Zenú culture,,"The Zenú, Sinú or Cenú is a pre-Columbian culture and Indigenous people in Colombia, whose ancestral territory comprises the valleys of the Sinú and San Jorge rivers as well as the coast of the Caribbean around the Gulf of Morrosquillo.",,Zenú,en:Timeline of Colombian history
@@ -599,7 +599,7 @@ southeast_asia,700,水稻种植与小城邦兴盛,"Wet-field rice cultivation, s
 southeast_asia,700,巴塘发现苏约梅托碑铭,"Sojomerto inscription possibly dated around late 7th century discovered in Batang Regency, Central Java, mentioned about Dapunta Selendra, possibly the ancestor of Shailendra dynasty",夏连特拉王国（印尼语：WangsaSyailendra，752年？—832年，虽然有争议不过学界更青睐于他是一个爪哇土生王国。,"The Shailendra dynasty was the name of a notable Indianised dynasty that emerged in 8th-century Java, whose reign signified a cultural renaissance in the region. The Shailendras were active promoters of Mahayana Buddhi",夏连特拉王国,Shailendra dynasty,en:Timeline of Indonesian history
 southeast_asia,700,马来半岛受室利佛逝支配,"The Malay Peninsula fell under the dominance of the Buddhist Malay Srivijaya, based in Palembang",,,,,en:Timeline of Malaysian history
 southeast_asia,700,砂拉越山都望附近建立沙瓦库王国,The Sawaku Kingdom was founded by Datu Merpati near Santubong and Sarawak River,,,,,en:Timeline of Malaysian history
-china,701,永泰公主(684-701)被杀，陵墓于1960-1962出土,,,,李仙蕙,Princess Yongtai,zh:隋唐五代十国历史年表
+china,701,永泰公主(684-701)被杀，陵墓于1960-1962出土,Princess Yongtai is killed (her tomb was excavated in 1960–62),,,李仙蕙,Princess Yongtai,zh:隋唐五代十国历史年表
 china,701,赤都松赞与突厥结盟，攻打凉州、松州和洮州。,,,,洮州,,zh:吐蕃帝國歷史年表
 japan,701,大宝律令,Taihō Code,仿唐制定的大宝律令颁布。,A legal code on the Tang model is enacted.,大宝律令,Taihō Code,curated
 china,702,器弩悉弄与唐朝修好。,,,,,,zh:西藏歷史年表
@@ -619,7 +619,7 @@ china,705,没庐·赤玛类废黜了拉跋布，立赤都松赞的一岁儿子�
 china,705,神龙革命让唐朝复国。,,,,神龙革命,,zh:世界史年表 (1世纪-10世纪)
 europe,705,－ 在保加尔人援助下，查士丁尼二世攻入君士坦丁堡复位。,,,,保加尔人,Bulgars,zh:古罗马历史年表
 south_asia,705,阇耶提婆二世即位,Jayadeva II starts his reign until up to 733,,Jayadeva II was the son of Shivadeva II and a king of the Licchavi dynasty who ruled Nepal from 713 to 733 CE.,,Jayadeva II,en:Timeline of Nepalese history
-china,706,神秀(-706)逝,,,,神秀,Yuquan Shenxiu,zh:隋唐五代十国历史年表
+china,706,神秀(-706)逝,Death of the Chan monk Shenxiu,,,神秀,Yuquan Shenxiu,zh:隋唐五代十国历史年表
 china,706,唐蕃在神龙二年举行第一次划界会盟“神龙盟誓”，划定青海一带边界。,,,,神龍 (年號),,zh:吐蕃帝國歷史年表
 europe,706,－ 利昂提奥斯与提比略三世被处死。保加尔可汗捷尔维尔被立为凯撒。,,,,利昂提奥斯,Leontius,zh:古罗马历史年表
 europe,708,－ 罗马军队在波莫里埃被某个保加尔人部族击败。,,,,波摩里埃,Pomorie,zh:古罗马历史年表
@@ -661,7 +661,7 @@ europe,715,－ 阿纳斯塔修斯二世罢免同情基督一志论的君士坦�
 europe,715,利奥三世被任命为安纳托利亚军区将军。,,安纳托利亚军区，或者叫做安纳托利孔军区，为拜占庭帝国7世纪在安纳托利亚中部的一个军区。,,安纳托利亚军区,Anatolic Theme,zh:古罗马历史年表
 europe,715,阿纳斯塔修斯二世试图以罗德岛作为行动基地进攻倭马亚王朝，但奥普希金军区部队在罗德岛叛乱，立狄奥多西三世为帝并推翻阿纳斯塔修斯二世。,,,,阿纳斯塔修斯二世,Anastasius II (emperor),zh:古罗马历史年表
 west_asia,715,倭马亚大清真寺,Umayyad Mosque,大马士革大清真寺竣工。,The Great Mosque of Damascus is completed.,倭马亚大清真寺,Umayyad Mosque,curated
-china,716,画家李思训(651-716)逝,,,,李思訓,Li Sixun,zh:隋唐五代十国历史年表
+china,716,画家李思训(651-716)逝,Death of the painter Li Sixun,,,李思訓,Li Sixun,zh:隋唐五代十国历史年表
 europe,716,－ 利奥三世与入侵的倭马亚王朝军队达成协议，说服其撤军。,,,,利奥三世 (拜占庭),Leo III the Isaurian,zh:古罗马历史年表
 west_asia,716,塔巴里斯坦的法鲁坎击败倭马亚军,"Farrukhan the Great, ruler of Tabaristan in present-day Mazandaran province defeats the Muslim invasion under Yazid ibn al-Muhallab",,"Farrukhan the Great was the independent ruler of Tabaristan in the early 8th century, until his death in 728. He defended his realm from the Umayyad Caliphate, who, under Yazid ibn al-Muhallab were defeated by Farrukhan, who laid ambush to his army.",,Farrukhan the Great,en:Timeline of Iranian history
 china,717,突骑施、倭马亚王朝、吐蕃联军攻打拨换城（今新疆阿克苏）和大石城（今新疆乌什县），被安西节度使汤嘉惠击败。,,,,拨换城之战,Battle of Aksu (717),zh:吐蕃帝國歷史年表
@@ -726,7 +726,7 @@ south_asia,738,印度诸王联军击退倭马亚王朝入侵,"Confederacy of Ind
 south_asia,738,Mahinda I去世,Death of Mahinda I after a regency of 3 years,,"Aggabodhi VI was King of Anuradhapura in the 8th century, whose reign lasted from 741 to 781. He succeeded his uncle Mahinda I as King of Anuradhapura and was succeeded by his cousin Aggabodhi VII.",,Aggabodhi VI,en:Timeline of Sri Lankan history
 china,739,唐朝在鄯州（今青海西宁、湟中）取得了对吐蕃的重大胜利。,,,,鄯州,,zh:吐蕃帝國歷史年表
 south_asia,739,遮娄其的普拉克辛击退倭马亚王朝入侵,Avanijanashraya Pulakeshin of the Chalukyas of Navasarika kingdom defeats an invasion attempt by the Arab Umayyad Caliphate,,"The Chalukyas of Navasarika were an Indian dynasty that ruled parts of present-day Gujarat and Maharashtra during 7th and 8th centuries, as vassals of the Chalukyas of Vatapi. They are also known as the ""Early Chalukyas of Gujarat"".",,Chalukyas of Navasarika,en:Timeline of Indian history
-china,740,孟浩然(689-740)逝,,,,孟浩然,Meng Haoran,zh:隋唐五代十国历史年表
+china,740,孟浩然(689-740)逝,Death of the poet Meng Haoran,,,孟浩然,Meng Haoran,zh:隋唐五代十国历史年表
 china,740,唐朝剑南节度使章仇兼琼从吐蕃手中夺回安戎城。,,,,章仇兼琼,,zh:吐蕃帝國歷史年表
 japan,740,藤原广嗣之乱。迁都恭仁京。新罗审祥法师讲《六十华严》。建国分寺。完成佛化政治的理想。,,,,藤原广嗣之乱,Fujiwara no Hirotsugu rebellion,zh:日本历史年表
 west_asia,740,栽德·本·阿里在库法起义,"Imam Zayd ibn Ali, founder of Fiver Islam leads revolt in Kufa against Umayyads",,"The Revolts of Zayd ibn Ali, also known as the Zaydi Revolts, were a series of revolts initially led by Zayd ibn Ali and later his son and successor Yahya ibn Zayd against the Umayyad Caliphate, which had taken over from the Rashidun Caliphate since the death…",,Revolts of Zayd ibn Ali,en:Timeline of Yemeni history
@@ -735,7 +735,7 @@ europe,741,－ 利奥三世去世，其子君士坦丁五世继位。,,,,利奥�
 south_asia,741,不空到斯里兰卡求取密教经典,"Amoghavajra, a disciple of Vajrabodhi, visits Sri Lanka to collect esoteric Buddhist scriptures",不空金刚，音译阿目佉跋折罗，或Amogha阿谟伽，阿目佉，意义为功德不空之义。,"Amoghavajra, also known in Chinese as Pu-k’ung Chin-kang and in Japanese as Fukū Kongō, was an influential teacher of Esoteric Buddhism in 8th-century China, a prolific translator, and one of the most politically powerful Buddhist monks in Chinese history.",不空,Amoghavajra,en:Timeline of Sri Lankan history
 central_asia,742,拔悉密、回纥、葛逻禄反抗第二突厥汗国,"The Basmyl, Uyghurs, and Karluks revolt against the Second Turkic Khaganate",,,,,en:Timeline of Mongolian history
 china,742,安禄山为平卢节度使。同年，李白入长安。,An Lushan becomes military governor of Pinglu; Li Bai arrives in Chang'an.,安禄山，本姓康，名轧荦山，营州柳城人。母阿史德氏。,,安祿山,An Lushan,zh:中国历史年表
-china,742,王之涣(688-742)逝,,,,王之涣,Wang Zhihuan,zh:隋唐五代十国历史年表
+china,742,王之涣(688-742)逝,Death of the poet Wang Zhihuan,,,王之涣,Wang Zhihuan,zh:隋唐五代十国历史年表
 china,742,陇右节度使皇甫惟明、河西节度使王倕入侵吐蕃东北，杀死数千藏民。,,,,皇甫惟明,,zh:吐蕃帝國歷史年表
 europe,742,－ 君士坦丁五世的姐夫阿尔塔瓦兹德袭击正在与倭马亚王朝作战的君士坦丁五世，自立为帝，并恢复圣像崇拜。,,,,君士坦丁五世,Constantine V,zh:古罗马历史年表
 china,743,皇甫惟明入侵吐蕃，从吐蕃手中收复河西九曲。,,,,,,zh:吐蕃帝國歷史年表
@@ -746,11 +746,11 @@ japan,743,颁《垦田永世私有令》。塑造大佛于近江紫香乐宫。�
 central_asia,744,回鹘汗国,Uyghur Khaganate,回鹘推翻后突厥汗国。,The Uyghurs overthrow the Second Turkic Khaganate.,回鹘汗国,Uyghur Khaganate,curated
 central_asia,745,回纥灭突厥，建立回纥汗国,"The Uyghurs kill the last khagan of the Göktürks, Kulunbeg, and sent his head to the Tang",古突厥是大约汉代至唐代在内亚的一个游牧部族，使用古代突厥语，在匈奴部族统治下，历经与周围鲜卑族、东胡、柔然、汉族、以至于西亚地区一些游牧民族等通婚和繁衍，形成了一众分散的古突厥语部族。汉代（约公元前2,"The Göktürks, also known as Türks, Celestial Turks or Blue Turks, were a Turkic people in medieval Inner Asia.",古突厥,Göktürks,en:Timeline of Mongolian history
 china,745,册封杨贵妃。,Yang Guifei is made Precious Consort.,杨贵妃，号太真，蒲州永乐人，是唐玄宗宠妃，中国四大美人之一。杨氏初为唐玄宗第十八子寿王李瑁的王妃，玄宗青睐，安排出家为道姑，道号太真，还俗后纳入宫中封贵妃，三千宠爱在一身，姊妹皆显贵，堂兄杨国忠权倾内外。,,杨贵妃,Yang Guifei,zh:中国历史年表
-china,745,杨太真(-756)为贵妃,,杨贵妃，号太真，蒲州永乐人，是唐玄宗宠妃，中国四大美人之一。杨氏初为唐玄宗第十八子寿王李瑁的王妃，玄宗青睐，安排出家为道姑，道号太真，还俗后纳入宫中封贵妃，三千宠爱在一身，姊妹皆显贵，堂兄杨国忠权倾内外。,,杨贵妃,Yang Guifei,zh:隋唐五代十国历史年表
+china,745,杨太真(-756)为贵妃,Yang Taizhen becomes Precious Consort Yang,杨贵妃，号太真，蒲州永乐人，是唐玄宗宠妃，中国四大美人之一。杨氏初为唐玄宗第十八子寿王李瑁的王妃，玄宗青睐，安排出家为道姑，道号太真，还俗后纳入宫中封贵妃，三千宠爱在一身，姊妹皆显贵，堂兄杨国忠权倾内外。,,杨贵妃,Yang Guifei,zh:隋唐五代十国历史年表
 china,745,皇甫惟明攻打石堡城，遭受重大损失。,,,,,,zh:吐蕃帝國歷史年表
 europe,746,－ 君士坦丁五世入侵北叙利亚并夺取日耳曼尼基亚。,,,,君士坦丁五世,Constantine V,zh:古罗马历史年表
-china,747,哥舒翰(-757)任陇右节度使,,,,哥舒翰,Geshu Han,zh:隋唐五代十国历史年表
-china,747,高仙芝远征西域,,,,高仙芝,Gao Xianzhi,zh:隋唐五代十国历史年表
+china,747,哥舒翰(-757)任陇右节度使,Geshu Han becomes military governor of Longyou,,,哥舒翰,Geshu Han,zh:隋唐五代十国历史年表
+china,747,高仙芝远征西域,Gao Xianzhi campaigns in the Western Regions,,,高仙芝,Gao Xianzhi,zh:隋唐五代十国历史年表
 china,747,唐将高仙芝攻占小勃律。唐董延光攻石堡城不克。,,,,高仙芝,Gao Xianzhi,zh:吐蕃帝國歷史年表
 europe,747,－ 罗马舰队在塞浦路斯海外摧毁了一支阿拉伯海军。,,,,塞浦路斯,Cyprus,zh:古罗马历史年表
 south_asia,747,倭马亚时代结束，阿拔斯时代开始,Umayyad Era finished and Abbasid Era begins,倭马亚王朝，又称奥米雅王朝、仵麦耶王朝、伍麦雅王朝、倭玛亚王朝、艾尔奥玛威茵，源自领导古莱什的阿拉伯氏族，先后曾统治倭马亚哈里发国及安达卢斯地区。王朝名称来自于家族的始祖，倭马亚·本·阿布德·沙姆斯。,"The Umayyad dynasty, or the Umayyads, were the ruling family of the second Islamic caliphate from 661 to 750 and the Umayyad state of Córdoba from 756 to 1031. They were the first hereditary dynasty in the history of Islam.",奧瑪亞王朝,Umayyad dynasty,en:Timeline of Pakistani history
@@ -768,8 +768,8 @@ europe,751,－ 伦巴第王国攻占拉文纳。,,,,倫巴底王國,Kingdom of t
 japan,751,《怀风藻》完成。,,,,懷風藻,Kaifūsō,zh:日本历史年表
 west_asia,751,唐朝和阿拉伯爆发怛罗斯之役，唐败，阿拉伯虏将军，造纸术西传,,怛罗斯之战，又称怛逻斯之役或但逻斯之役，是中国唐朝安西都护府的军队与来自现在阿拉伯地区的阿拉伯帝国阿拔斯王朝、包含昭武九姓国在内的中亚诸国的一场冲突，也是中国跟阿拉伯的第三次直接冲突。,The Battle of Talas was an armed confrontation between the Abbasid Caliphate along with the Tibetan Empire against the Tang dynasty and its allies in 751.,怛罗斯战役,Battle of Talas,zh:世界史年表 (1世纪-10世纪)
 china,752,杨国忠为相。,Yang Guozhong becomes chancellor.,杨国忠，本名杨钊，唐玄宗赐名“国忠”，蒲州永乐人，唐代权臣，与杨贵妃同一曾祖父的从兄，是为唐朝外戚。玄宗时与李林甫勾结，权倾内外，李林甫死，为宰相，身兼四十余职，家族豪富登天。,,杨国忠,Yang Guozhong,zh:中国历史年表
-china,752,杨国忠(-756)任宰相,,杨国忠，本名杨钊，唐玄宗赐名“国忠”，蒲州永乐人，唐代权臣，与杨贵妃同一曾祖父的从兄，是为唐朝外戚。玄宗时与李林甫勾结，权倾内外，李林甫死，为宰相，身兼四十余职，家族豪富登天。,,杨国忠,Yang Guozhong,zh:隋唐五代十国历史年表
-china,752,李林甫(-752)逝,,,,李林甫,Li Linfu,zh:隋唐五代十国历史年表
+china,752,杨国忠(-756)任宰相,Yang Guozhong becomes chancellor,杨国忠，本名杨钊，唐玄宗赐名“国忠”，蒲州永乐人，唐代权臣，与杨贵妃同一曾祖父的从兄，是为唐朝外戚。玄宗时与李林甫勾结，权倾内外，李林甫死，为宰相，身兼四十余职，家族豪富登天。,,杨国忠,Yang Guozhong,zh:隋唐五代十国历史年表
+china,752,李林甫(-752)逝,Death of Li Linfu,,,李林甫,Li Linfu,zh:隋唐五代十国历史年表
 china,752,南诏国王阁罗凤臣服吐蕃，吐蕃称为“赞普锺”（“锺”意为“弟”，即赞普之弟）。南诏改元赞普锺，立碑纪念。,,,,南诏,Nanzhao,zh:吐蕃帝國歷史年表
 japan,752,东大寺大佛,Great Buddha of Tōdai-ji,东大寺大佛举行开光仪式。,The giant bronze Buddha at Tōdai-ji is consecrated.,东大寺,Tōdai-ji,curated
 japan,752,东大寺落成开光。,,,,,,zh:日本历史年表
@@ -779,15 +779,15 @@ japan,753,鉴真东渡,Jianzhen arrives,唐代高僧鉴真经五次失败后终�
 japan,753,唐朝僧人鉴真赴日本传播佛教，至阿儿奈波岛（冲绳本岛）停泊。,,唐朝是中国历史上的一个重要朝代，由唐高祖李渊所建立，国祚289年，历22任皇帝。唐朝首都在不同时期分别是长安和洛阳，陪都先后包括北都太原、洛阳与其他都城。,"The Tang dynasty was an imperial dynasty of China that ruled from 618 to 907, with an interregnum between 690 and 705. It was preceded by the Sui dynasty and followed by the Five Dynasties and Ten Kingdoms period.",唐朝,Tang dynasty,zh:琉球歷史年表
 south_asia,753,丹蒂杜尔加击败巴达米遮娄其，建立罗湿陀罗拘陀王朝,Establishment of Rashtrakuta Kingdom of Manyakhet by Dantidurga by defeating Chalukyas of Badami,罗湿陀罗-拘陀王朝，是8至10世纪间位于印度中部与南部的一个重要王朝。,The Rashtrakuta Empire was an early medieval Indian empire ruling large parts of the Indian subcontinent between the 6th and 10th centuries.,罗湿陀罗拘陀,Rashtrakuta Empire,en:Timeline of Indian history
 south_asia,753,信德舰队击败阿拉伯舰队,Saindhava naval fleet defeats Arab naval fleet sent by the Arab governor of Sindh,,"The Saindhavas, also known as Jayadrathas, was a medieval Indian dynasty that ruled western Saurashtra from c. 735 CE to c. 920 CE, probably in alliance with Maitrakas in its early years. Their capital was at Bhutamabilika.",,Saindhava,en:Timeline of Indian history
-china,754,鉴真(687-763)赴日开律宗,,,,鑑真,Jianzhen,zh:隋唐五代十国历史年表
+china,754,鉴真(687-763)赴日开律宗,Jianzhen sails to Japan and founds the Ritsu school,,,鑑真,Jianzhen,zh:隋唐五代十国历史年表
 china,754,天宝十三年（约），担任大论的末东则布和朗迈色等作乱，赤德祖赞被害。,,天宝是唐玄宗李隆基的第三个年号，共计15年。天宝与开元两个年号可以合称为开天。,,天宝 (唐朝),,zh:西藏歷史年表
 europe,754,为教宗国的建立提供了法律基础，同时还将教宗的世俗权限扩展到罗马公国之外,,,"The Papal States, officially the State of the Church, were a conglomeration of territories on the Italian Peninsula under the direct sovereign rule of the pope from 756 to 1870.",教宗国,Papal States,zh:中世纪年表
 europe,754,－ 君士坦丁五世召开旨在支持圣像破坏运动的伊里亚宗教会议。,,,,君士坦丁五世,Constantine V,zh:古罗马历史年表
 europe,754,支持圣像崇拜的前君士坦丁堡牧首圣杰曼努斯一世被开除教籍。,,,,君士坦丁堡普世牧首,Ecumenical Patriarch of Constantinople,zh:古罗马历史年表
 japan,754,于东大寺建日本第一座戒坛。,,,,,,zh:日本历史年表
 china,755,安史之乱,An Lushan Rebellion,安禄山起兵叛乱，战乱持续至763年，唐朝由盛转衰。,General An Lushan rebels; the war lasts until 763 and devastates the Tang.,安史之亂,An Lushan rebellion,curated
-china,755,安禄山(An Lu-shan，703-757)乱(755-763)起,,安禄山，本姓康，名轧荦山，营州柳城人。母阿史德氏。,,安祿山,An Lushan,zh:隋唐五代十国历史年表
-china,755,王昌龄(698-755?)逝,,,,王昌龄,Wang Changling,zh:隋唐五代十国历史年表
+china,755,安禄山(An Lu-shan，703-757)乱(755-763)起,The An Lushan Rebellion breaks out,安禄山，本姓康，名轧荦山，营州柳城人。母阿史德氏。,,安祿山,An Lushan,zh:隋唐五代十国历史年表
+china,755,王昌龄(698-755?)逝,Death of the poet Wang Changling,,,王昌龄,Wang Changling,zh:隋唐五代十国历史年表
 china,755,赤德祖赞被两位大臣谋杀，其子赤松德赞继位。,,赤松德赞，又译“墀松德赞”，吐蕃第37代赞普，755年至797年在位。在他任内，吐蕃国势达到鼎盛。,,赤松德贊,Trisong Detsen,zh:吐蕃帝國歷史年表
 china,755,吐蕃王朝平定叛乱，年仅十三岁的赤松德赞继位。,,,,,,zh:西藏歷史年表
 central_asia,756,回纥助唐肃宗平定安史之乱,Uyghur Bayanchur Khan aids Emperor Suzong of the Tang dynasty against the An Lushan rebellion,唐朝是中国历史上的一个重要朝代，由唐高祖李渊所建立，国祚289年，历22任皇帝。唐朝首都在不同时期分别是长安和洛阳，陪都先后包括北都太原、洛阳与其他都城。,"The Tang dynasty was an imperial dynasty of China that ruled from 618 to 907, with an interregnum between 690 and 705. It was preceded by the Sui dynasty and followed by the Five Dynasties and Ten Kingdoms period.",唐朝,Tang dynasty,en:Timeline of Mongolian history
@@ -799,16 +799,16 @@ china,757,唐废宝安县，澳门改为东莞县辖。,,唐朝是中国历史�
 japan,757,橘奈良麻吕之变，藤原仲麻吕掌权。施行《养老律令》,,,,橘奈良麻呂,Tachibana no Naramaro,zh:日本历史年表
 south_asia,757,凯拉萨神庙,Kailasa Temple,拉喜特拉库塔王朝在埃洛拉用整块岩石凿出凯拉萨神庙。,The Rashtrakutas carve the Kailasa temple at Ellora from a single rock.,凱拉薩神廟,"Kailasa Temple, Ellora",curated
 central_asia,758,回纥击败黠戛斯,Uyghurs destroy several northern Yenisei Kyrgyz trading outposts before slaughtering a Kyrgyz army and executing their Khan,叶尼塞吉尔吉斯人，又称黠戛斯人，为突厥语民族的一支，是叶尼塞河上游与米努辛斯克南部最早期居民。最早臣服于匈奴，夹于呼揭和丁零部落之间，位于呼揭以东、丁零以西，从六世纪开始先后被突厥、薛延陀、燕然都护府与回纥统治。,The Yenisei Kyrgyz were an ancient Turkic people who dwelled along the upper Yenisei in the southern portion of the Minusinsk Hollow from the 3rd century BCE to the 13th century CE.,叶尼塞吉尔吉斯人,Yenisei Kyrgyz,en:Timeline of Mongolian history
-china,759,王维(Wang Wei， 699-759)逝,,,,王维,Wang Wei,zh:隋唐五代十国历史年表
+china,759,王维(Wang Wei， 699-759)逝,Death of the poet Wang Wei,,,王维,Wang Wei,zh:隋唐五代十国历史年表
 japan,759,《万叶集》,Man'yōshū,日本最古老的诗歌集《万叶集》编成（759年后）。,The oldest collection of Japanese poetry is compiled (after 759).,萬葉集,Man'yōshū,curated
 west_asia,759,黎巴嫩山民反抗阿拔斯王朝失败,An abortive rebellion of Lebanese mountaineers against the Abbasid rule after the harsh treatment of people living in the Lebanese-Syrian region,,,,,en:Timeline of Lebanese history
 southeast_asia,760,婆罗浮屠开始兴建,The construction of Borobudur started,婆罗浮屠是一座建于8－9世纪的大乘佛教佛寺，位于印度尼西亚中爪哇省马吉冷县，为目前世界上最大的佛寺。建筑基部尺寸为123米乘123米，最高点距地面35米，由九个堆叠的平台组成，其中下方六个约略为方形、上方三个为圆形。,"Borobudur, also transcribed Barabudur, is a 9th-century Mahayana Buddhist temple in Magelang Regency, near the town of Muntilan, northwest of the city of Yogyakarta, in Central Java, Indonesia.",婆羅浮屠,Borobudur,en:Timeline of Indonesian history
-china,761,史思明(-761)被杀,,,,史思明,Shi Siming,zh:隋唐五代十国历史年表
+china,761,史思明(-761)被杀,Shi Siming is killed,,,史思明,Shi Siming,zh:隋唐五代十国历史年表
 west_asia,761,塔巴里斯坦被阿拔斯王朝征服,Tabaristan falls to Muslim invasion and becomes a province of the Abbasid Caliphate,,,,,en:Timeline of Iranian history
 china,762,李白去世,Death of Li Bai,唐代伟大诗人李白去世。,The great Tang poet Li Bai dies.,李白,Li Bai,curated
 china,762,史朝义自缢，安史之乱平定。,Shi Chaoyi hangs himself; the An–Shi Rebellion ends.,史朝义，唐朝突厥人，生于宁夷郡，是安史之乱的领导者之一，史思明长子。,,史朝義,Shi Chaoyi,zh:中国历史年表
 china,762,唐代宗李豫即位,Emperor Daizong of Tang (Li Yu) ascends the throne,唐代宗李豫，是唐肃宗李亨的庶长子。初名俶，小名冬郎，原封广平郡王，后改封广平王、楚王、成王，天可汗，唐朝皇帝，在位17年。,"Emperor Daizong of Tang, personal name Li Yu, né Li Chu, was the 11th emperor of the Tang dynasty of China from 762 until his death in 779.",唐代宗,Emperor Daizong of Tang,zh:隋唐五代十国历史年表
-china,762,高力士(684-762)逝,,,,高力士,Gao Lishi,zh:隋唐五代十国历史年表
+china,762,高力士(684-762)逝,Death of Gao Lishi,,,高力士,Gao Lishi,zh:隋唐五代十国历史年表
 china,762,唐肃宗为集中兵力平安史之乱，许岁贡绢缯五万匹给吐蕃以罢兵。,,安史之乱是中国唐中期的一场大规模叛乱，由节度使安禄山与史思明发动，历时七年余。叛军以讨伐外戚杨国忠为名起兵攻向长安，后自立政权大燕，最终因内部分裂及唐朝同其盟友反攻而溃败。,"The An Lushan rebellion was a civil war in China that lasted from 755 to 763, at the approximate midpoint of the Tang dynasty. It began as a commandery rebellion attempting to overthrow and replace the Tang government with the rogue Yan dynasty.",安史之亂,An Lushan rebellion,zh:吐蕃帝國歷史年表
 west_asia,762,巴格达建城,Founding of Baghdad,哈里发曼苏尔建立巴格达。,Caliph al-Mansur founds Baghdad.,巴格达圆城,Round City of Baghdad,curated
 china,763,唐代宗拒不纳贡。吐蕃军10万人入侵唐朝，占领唐朝首都长安，立金城公主侄李承宏为帝，15天后退兵。,,唐代宗李豫，是唐肃宗李亨的庶长子。初名俶，小名冬郎，原封广平郡王，后改封广平王、楚王、成王，天可汗，唐朝皇帝，在位17年。,"Emperor Daizong of Tang, personal name Li Yu, né Li Chu, was the 11th emperor of the Tang dynasty of China from 762 until his death in 779.",唐代宗,Emperor Daizong of Tang,zh:吐蕃帝國歷史年表
@@ -828,7 +828,7 @@ europe,768,查理曼大帝登基,,,"Charlemagne was King of the Franks from 768,
 japan,768,鉴真法师示寂。,,,,,,zh:日本历史年表
 south_asia,769,波隆纳鲁沃成为临时都城,Polonnaruva becomes temporary capital,,,,,en:Timeline of Sri Lankan history
 china,770,杜甫去世,Death of Du Fu,唐代伟大诗人杜甫去世。,The great Tang poet Du Fu dies.,杜甫,Du Fu,curated
-china,770,岑参(715-770)逝,,,,岑参,Cen Shen,zh:隋唐五代十国历史年表
+china,770,岑参(715-770)逝,Death of the poet Cen Shen,,,岑参,Cen Shen,zh:隋唐五代十国历史年表
 japan,770,道镜流放至下野药师寺。,,,,,,zh:日本历史年表
 southeast_asia,770,爪哇海上袭击大越、占婆与柬埔寨,"Java launched series of naval raids on ports of Dai Viet, Champa and Cambodia",夏连特拉王国（印尼语：WangsaSyailendra，752年？—832年，虽然有争议不过学界更青睐于他是一个爪哇土生王国。,"The Shailendra dynasty was the name of a notable Indianised dynasty that emerged in 8th-century Java, whose reign signified a cultural renaissance in the region. The Shailendras were active promoters of Mahayana Buddhi",夏连特拉王国,Shailendra dynasty,en:Timeline of Indonesian history
 europe,775,－ 君士坦丁五世在出征保加尔人返回的路上去世，其子利奥四世继位。,,,,君士坦丁五世,Constantine V,zh:古罗马历史年表
@@ -845,14 +845,14 @@ china,779,唐德宗李适即位,Emperor Dezong of Tang (Li Kuo) ascends the thro
 china,779,吐蕃第一座三宝具足的佛寺桑耶寺落成。在桑耶寺立《兴佛证盟碑》，碑文表示赞普臣民发誓世代尊奉佛教。,,,,三宝 (佛教),Three Jewels,zh:吐蕃帝國歷史年表
 china,780,两税法,Two-tax system,唐朝实行两税法，取代租庸调制。,Tang replaces the equal-field taxes with the two-tax system.,兩稅法,Two-tax system,curated
 europe,780,－ 利奥四世死于高烧，其子君士坦丁六世继位，其妻雅典的伊琳娜继位。支持圣像破坏运动的安纳托利亚军区部队发生叛乱，被镇压。,,,,聖像破壞運動 (東羅馬帝國),Byzantine Iconoclasm,zh:古罗马历史年表
-china,781,郭子仪(Kuo Tzu-i， 697-781)逝,,,,郭子仪,Guo Ziyi,zh:隋唐五代十国历史年表
+china,781,郭子仪(Kuo Tzu-i， 697-781)逝,Death of Guo Ziyi,,,郭子仪,Guo Ziyi,zh:隋唐五代十国历史年表
 china,781,吐蕃征服了哈密。,,,,,,zh:吐蕃帝國歷史年表
 europe,782,－ 雅典的伊琳娜镇压西西里总督埃尔皮迪奥的叛乱。,,,,雅典的伊琳娜,Irene of Athens,zh:古罗马历史年表
 europe,782,哈伦·拉希德率领阿拔斯王朝支援亚美尼亚军官塔扎特斯的叛乱，迫使雅典的伊琳娜在接下来的三年之中每年支付七万金第纳尔。,,,,雅典的伊琳娜,Irene of Athens,zh:古罗马历史年表
 china,783,泾原兵变，唐德宗出奔。,Mutiny of the Jingyuan troops forces Emperor Dezong to flee.,泾原兵变，是唐代中期的兵变事件。建中四年，泾州、原州地方士兵叛变，攻陷首都长安；唐德宗仓皇出逃至奉天，更引发皇帝被叛军包围一月余，史称奉天之难。,,泾原兵变,Jingyuan mutiny,zh:中国历史年表
 china,783,吐蕃与唐朝签订《清水之盟》，结束了敌对状态。,,,,清水之盟,Peace treaty between China and Tibet (783),zh:吐蕃帝國歷史年表
 europe,783,－ 雅典的伊琳娜派军队镇压马其顿和塞萨利的斯拉夫人叛乱。,,,,雅典的伊琳娜,Irene of Athens,zh:古罗马历史年表
-china,784,颜真卿(709-784)逝,,,,颜真卿,Yan Zhenqing,zh:隋唐五代十国历史年表
+china,784,颜真卿(709-784)逝,Death of the calligrapher Yan Zhenqing,,,颜真卿,Yan Zhenqing,zh:隋唐五代十国历史年表
 china,784,朱泚反，唐德宗出奔，许吐蕃安西和北庭都护府以平乱；乱平唐朝不与地，《清水之盟》遂废。,,,,朱泚,Zhu Ci,zh:吐蕃帝國歷史年表
 europe,784,－ 支持圣像破坏运动的君士坦丁堡牧首保罗四世退休，支持圣像崇拜的圣塔拉修斯继位。,,,,聖像破壞運動 (東羅馬帝國),Byzantine Iconoclasm,zh:古罗马历史年表
 japan,784,迁都长冈京。,,,,長岡京,Nagaoka-kyō,zh:日本历史年表
@@ -891,7 +891,7 @@ europe,795,反对离婚的僧侣遭到镇压。,,,,,,zh:古罗马历史年表
 china,796,吐蕃袭击庆州（今甘肃庆阳），但是战事在尚结赞死后戛然而止。,,,,庆阳市,"Qingyang, Gansu",zh:吐蕃帝國歷史年表
 china,797,赤松德赞退位，其子穆尼赞普继位。,,,,穆尼贊普,Muné Tsenpo,zh:吐蕃帝國歷史年表
 europe,797,－ 雅典的伊琳娜废黜君士坦丁六世并挖去其双眼，成为罗马帝国的第一个女皇。,,,,雅典的伊琳娜,Irene of Athens,zh:古罗马历史年表
-china,798,吕洞宾(798-)生,,吕洞宾，原名吕喦，字洞宾，以字行，道号纯阳子，绰号回道人。是道教仙人。,,吕洞宾,Lü Dongbin,zh:隋唐五代十国历史年表
+china,798,吕洞宾(798-)生,Birth of Lü Dongbin,吕洞宾，原名吕喦，字洞宾，以字行，道号纯阳子，绰号回道人。是道教仙人。,,吕洞宾,Lü Dongbin,zh:隋唐五代十国历史年表
 china,798,穆尼赞普去世，赤松德赞再度统治。,,,,,,zh:吐蕃帝國歷史年表
 south_asia,799,Dappula II去世,Death of Dappula II after a reign of 5 years,,"Mahinda III was King of Anuradhapura in the 9th century, whose reign lasted from 812 to 816. He succeeded his father Dappula II as King of Anuradhapura and was succeeded by his brother Aggabodhi VIII.",,Mahinda III,en:Timeline of Sri Lankan history
 africa,800,加涅姆帝国,Kanem Empire,加涅姆帝国在乍得湖附近兴起。,The Kanem Empire rises near Lake Chad.,加涅姆-博尔努帝国,Kanem–Bornu Empire,curated
@@ -916,7 +916,7 @@ southeast_asia,802,高棉帝国,Khmer Empire,阇耶跋摩二世自立为转轮�
 southeast_asia,802,阇耶跋摩二世宣布脱离爪哇独立，自称转轮王，吴哥王朝建立,"Jayavarman II declared independence from Srivijaya under the Sailendra, proclaiming himself the divine king of Kambuja",阇耶跋摩二世柬埔寨吴哥王朝首位国王。他使国家脱离爪哇统治，恢复独立。,Jayavarman II was a Khmer prince who founded and became the first ruler of the Khmer Empire.,阇耶跋摩二世,Jayavarman II,en:Timeline of Cambodian history
 europe,803,－ 巴尔达内斯·托尔克斯发动叛乱自立为帝，遭到镇压。,,,,,,zh:古罗马历史年表
 europe,803,尼基弗鲁斯一世之子斯陶拉基奥斯成为共治皇帝。,,,"Nikephoros I, also known as Nicephorus I, was Byzantine emperor from 802 to 811. He was General Logothete under Empress Irene, but later overthrew her to seize the throne for himself.",尼基弗鲁斯一世,Nikephoros I,zh:古罗马历史年表
-china,804,日僧空海(Kukai，774-835)，最澄(Saicho，767-822)随遣唐使东来,,,,空海,Kūkai,zh:隋唐五代十国历史年表
+china,804,日僧空海(Kukai，774-835)，最澄(Saicho，767-822)随遣唐使东来,The Japanese monks Kūkai and Saichō come to Tang China,,,空海,Kūkai,zh:隋唐五代十国历史年表
 china,804,牟如赞普去世。,,,,,,zh:吐蕃帝國歷史年表
 south_asia,804,Mahinda III去世,Death of Mahinda III after a reign of 5 years,,"Aggabodhi VIII was King of Anuradhapura in the 9th century, whose reign lasted from 816 to 827. He succeeded his brother Mahinda III as King of Anuradhapura and was succeeded by his brother Dappula III.",,Aggabodhi VIII,en:Timeline of Sri Lankan history
 china,805,唐顺宗李诵即位,Emperor Shunzong of Tang (Li Song) ascends the throne,唐顺宗李诵，唐德宗长子，唐朝皇帝，于公元805年在位180余日。,,唐顺宗,Emperor Shunzong of Tang,zh:隋唐五代十国历史年表
@@ -928,7 +928,7 @@ china,806,唐宪宗即位，是为元和中兴。,Emperor Xianzong accedes; the 
 europe,806,－ 哈伦·拉希德率领阿拔斯王朝军队入侵卡帕多西亚，夺取了泰安那，榨取了一万金币的赎金才撤走。,,,"Abū Jaʿfar Hārūn ibn Muḥammad ar-Rashīd,, famously known as Hārūn al-Rashīd, was the fifth of the Abbasid caliphs, reigning from September 786 until his death in March 809. His reign is traditionally regarded to be the beginning of the Islamic Golden Age.",哈伦·拉希德,Harun al-Rashid,zh:古罗马历史年表
 japan,806,空海开创真言宗,Kūkai founds Shingon,空海从唐朝归来，开创真言宗。,Kūkai returns from China and founds Shingon Buddhism.,空海,Kūkai,curated
 japan,806,空海返日，开日本真言宗。,,,,真言宗,Shingon Buddhism,zh:日本历史年表
-china,808,牛僧孺，李宗闵与李德裕党争起,,,,牛僧孺,Niu Sengru,zh:隋唐五代十国历史年表
+china,808,牛僧孺，李宗闵与李德裕党争起,The Niu–Li factional struggle begins,,,牛僧孺,Niu Sengru,zh:隋唐五代十国历史年表
 china,808,回鹘汗国夺取凉州。,,,,回鹘汗国,Uyghur Khaganate,zh:吐蕃帝國歷史年表
 europe,808,－ 保加利亚第一帝国可汗克鲁姆在斯特鲁马河附近歼灭一支罗马驻军。,,,,保加利亚第一帝国,First Bulgarian Empire,zh:古罗马历史年表
 china,809,吐蕃袭击回鹘汗国的使唐团。,,,,,,zh:吐蕃帝國歷史年表
@@ -955,14 +955,14 @@ central_asia,815,突厥沙希被阿拔斯王朝击败,Defeat of the Turk Shahis 
 china,815,赤德松赞去世，其子赤祖德赞继位。,,,,赤祖德贊,Ralpachen,zh:吐蕃帝國歷史年表
 europe,815,－ 米海尔一世去世。利奥五世罢免支持圣像崇拜的君士坦丁堡牧首尼基弗鲁斯一世，再次发动圣像破坏运动。,,,,聖像破壞運動 (東羅馬帝國),Byzantine Iconoclasm,zh:古罗马历史年表
 south_asia,815,Aggabodhi VIII去世,Death of Aggabodhi VIII after a reign of 11 years,,"Dappula III was King of Anuradhapura in the 9th century CE, whose reign lasted from 827 to 843 CE. He succeeded his brother Aggabodhi VIII as King of Anuradhapura and was succeeded by his son Aggabodhi IX.",,Dappula III,en:Timeline of Sri Lankan history
-china,816,李贺(790-816)逝,,,,李贺,Li He,zh:隋唐五代十国历史年表
+china,816,李贺(790-816)逝,Death of the poet Li He,,,李贺,Li He,zh:隋唐五代十国历史年表
 china,816,吐蕃袭击回鹘汗国首都窝鲁朵八里未果。,,,,窩魯朵八里,Ordu-Baliq,zh:吐蕃帝國歷史年表
 europe,816,－ 利奥五世在墨森布里亚击败保加利亚第一帝国军队，达成为期30年的和平条约，恢复780年的边界。,,,,利奥五世 (拜占庭),Leo V the Armenian,zh:古罗马历史年表
 west_asia,816,巴巴克领导胡拉米教起义,Babak Khorramdin a Persian Zoroastrian revolutionary leader of the Khorram-Dīnân movement defeats successive Arab generals of the Abbasid Caliphate,巴巴克·胡拉姆丁（波斯语：بابکخرمدین，拉丁转写：BābakKhorramdin；795年-838年1月7日），波斯人，是位重要的伊朗革命领袖，曾引导当地人与阿拔斯王朝进行斗争。他被认为是阿塞拜疆的民族英雄之一。,"Bābak Khorramdin was one of the main Iranian revolutionary leaders of the Iranian Khorram-Dinān, which was a local rebellion against the Abbasid Caliphate.",巴巴克·胡拉姆丁,Babak Khorramdin,en:Timeline of Iranian history
 central_asia,819,萨曼王朝,Samanid Empire,波斯萨曼王朝以布哈拉为都。,The Persian Samanids rule from Bukhara.,,Samanid Empire,curated
 china,819,全国节度使服从。藩镇割据局面暂告结束。,All military governors submit; regional separatism briefly ends.,藩镇割据指的是唐朝安史之乱天宝年间以后，外地将领拥兵自重，在军事、财政、人事方面不受中央政府控制的局面。,,藩鎮割據,,zh:中国历史年表
-china,819,韩愈(768-824)上奏《论佛骨表》,,,,韩愈,Han Yu,zh:隋唐五代十国历史年表
-china,819,柳宗元(773-819)逝,,,,柳宗元,Liu Zongyuan,zh:隋唐五代十国历史年表
+china,819,韩愈(768-824)上奏《论佛骨表》,Han Yu submits his Memorial on the Buddha's Bone,,,韩愈,Han Yu,zh:隋唐五代十国历史年表
+china,819,柳宗元(773-819)逝,Death of Liu Zongyuan,,,柳宗元,Liu Zongyuan,zh:隋唐五代十国历史年表
 china,819,吐蕃袭击庆州（今甘肃庆阳）。,,,,庆阳市,"Qingyang, Gansu",zh:吐蕃帝國歷史年表
 china,820,唐穆宗李恒即位,Emperor Muzong of Tang (Li Heng) ascends the throne,,,唐穆宗,Emperor Muzong of Tang,zh:隋唐五代十国历史年表
 europe,820,－ 米海尔二世刺杀利奥五世，成为新皇帝。,,,"Michael II, called the Amorian and the Stammerer, reigned as Byzantine emperor from 25 December 820 to his death on 2 October 829, the first ruler of the Amorian dynasty.",米海尔二世,Michael II,zh:古罗马历史年表
@@ -994,12 +994,12 @@ europe,828,－ 尤菲米奥斯被西西里驻军杀死。,,,,西西里,Sicily,zh
 europe,829,－ 米海尔二世去世，塞奥菲鲁斯继位。,,,"Michael II, called the Amorian and the Stammerer, reigned as Byzantine emperor from 25 December 820 to his death on 2 October 829, the first ruler of the Amorian dynasty.",米海尔二世,Michael II,zh:古罗马历史年表
 europe,830,－ 塞奥菲鲁斯派使团出使阿拔斯王朝。塞奥菲鲁斯入侵阿拔斯王朝，劫掠扎佩特拉。,,,,狄奥斐卢斯,Theophilos (emperor),zh:古罗马历史年表
 west_asia,830,智慧宫,House of Wisdom,巴格达智慧宫翻译希腊科学著作。,Baghdad's House of Wisdom translates Greek science.,智慧之家,House of Wisdom,curated
-china,831,元稹(779-831)逝,,,,元稹,Yuan Zhen,zh:隋唐五代十国历史年表
+china,831,元稹(779-831)逝,Death of the poet Yuan Zhen,,,元稹,Yuan Zhen,zh:隋唐五代十国历史年表
 china,831,吐蕃维州守将悉恒谋率部以城降唐，西川节度使李德裕接纳，唐文宗接受宰相牛僧孺的建议，人与地皆还吐蕃，吐蕃尽诛悉恒谋部，成为牛李党争的一个重要事件。,,,,维州 (唐朝),,zh:吐蕃帝國歷史年表
 europe,831,－ 塞奥菲鲁斯入侵穆斯林占据的奇里乞亚，胜利后举办凯旋式。塞奥菲鲁斯在卡帕多西亚被阿拔斯王朝击败。,,,,狄奥斐卢斯,Theophilos (emperor),zh:古罗马历史年表
 south_asia,831,Dappula III去世,Death of Dappula III after a reign of 16 years,,"Aggabodhi IX was King of Anuradhapura in the 9th century, whose reign lasted from 843 to 846. He succeeded his father Dappula III as King of Anuradhapura and was succeeded by his brother Sena I.",,Aggabodhi IX,en:Timeline of Sri Lankan history
 europe,833,－ 塞奥菲鲁斯再次在卡帕多西亚被阿拔斯王朝击败。塞奥菲鲁斯被迫向阿拔斯王朝求和。,,,,狄奥斐卢斯,Theophilos (emperor),zh:古罗马历史年表
-china,834,薛涛(768?-834?)逝,,,,薛涛,Xue Tao,zh:隋唐五代十国历史年表
+china,834,薛涛(768?-834?)逝,Death of the poet Xue Tao,,,薛涛,Xue Tao,zh:隋唐五代十国历史年表
 south_asia,834,Aggabodhi IX去世,Death of Aggabodhi IX after a reign of 3 years,,Sena I was a Sinhala king of the Anuradhapura Kingdom in Sri Lanka from 833 to 853 A.D. or 846 to 866 A.D. He was the second son of King Dappula III and succeeded his elder brother Aggabodhi IX in 833 A.D.,,Sena I,en:Timeline of Sri Lankan history
 south_asia,834,斯里兰卡南部可见日全食,Total solar eclipse visible over southern Sri Lanka,,,,,en:Timeline of Sri Lankan history
 southeast_asia,835,阇耶跋摩二世去世，阇耶跋摩三世继位,Jayavarman II died. His son Jayavarman III succeeded him,阇耶跋摩二世柬埔寨吴哥王朝首位国王。他使国家脱离爪哇统治，恢复独立。,Jayavarman II was a Khmer prince who founded and became the first ruler of the Khmer Empire.,阇耶跋摩二世,Jayavarman II,en:Timeline of Cambodian history
@@ -1007,7 +1007,7 @@ south_asia,836,米希拉·博贾使瞿折罗-普腊蒂哈腊王朝达到鼎盛,"
 europe,837,－ 塞奥菲鲁斯入侵美索不达米亚和西亚美尼亚，再次举办凯旋式。,,,,狄奥斐卢斯,Theophilos (emperor),zh:古罗马历史年表
 china,838,赤祖德赞去世，其兄朗达玛继位。,,,,朗达玛,Langdarma,zh:吐蕃帝國歷史年表
 europe,838,－ 阿拔斯王朝入侵，塞奥菲鲁斯在达兹蒙被击败。哈里发穆阿台绥姆占领安卡拉和阿莫里乌姆。,,,"The Abbasid Caliphate or Abbasid Empire was the third Islamic caliphate, ruled by the Abbasid dynasty. The dynasty was descended from Muhammad's uncle, Abbas ibn Abd al-Muttalib, after whom it is named.",阿拔斯王朝,Abbasid Caliphate,zh:古罗马历史年表
-china,839,日本最后遣唐使入唐，圆仁随行.,,,,圆仁,Ennin,zh:隋唐五代十国历史年表
+china,839,日本最后遣唐使入唐，圆仁随行.,"The last Japanese embassy to Tang arrives, with Ennin",,,圆仁,Ennin,zh:隋唐五代十国历史年表
 europe,839,－ 塞奥菲鲁斯派使团前往莱茵河畔英格尔海姆，试图与皇帝虔诚者路易结盟。,,,,狄奥斐卢斯,Theophilos (emperor),zh:古罗马历史年表
 central_asia,840,回鹘汗国崩溃,Fall of the Uyghur Khaganate,黠戛斯灭回鹘汗国。,The Kyrgyz destroy the Uyghur Khaganate.,回鹘汗国,Uyghur Khaganate,curated
 central_asia,840,黠戛斯攻灭回鹘汗国,The Tang dynasty surreptitiously encouraged the Yenisei Kirghiz and the Karluks to attack the Uyghurs and the Uyghur Khaganate fell under an invasion of the Yenisei Kirghiz,叶尼塞吉尔吉斯人，又称黠戛斯人，为突厥语民族的一支，是叶尼塞河上游与米努辛斯克南部最早期居民。最早臣服于匈奴，夹于呼揭和丁零部落之间，位于呼揭以东、丁零以西，从六世纪开始先后被突厥、薛延陀、燕然都护府与回纥统治。,The Yenisei Kyrgyz were an ancient Turkic people who dwelled along the upper Yenisei in the southern portion of the Minusinsk Hollow from the 3rd century BCE to the 13th century CE.,叶尼塞吉尔吉斯人,Yenisei Kyrgyz,en:Timeline of Mongolian history
@@ -1015,10 +1015,10 @@ china,840,唐武宗李瀍即位,Emperor Wuzong of Tang (Li Chan) ascends the thr
 europe,840,穆斯林占领巴里和意大利南部的大片地区,,,,巴里酋長國,Emirate of Bari,zh:中世纪年表
 south_asia,840,潘地亚王入侵，夺取阿努拉德普勒北部诸省,Srimara Srivallabha invades the Anuradhapura kingdom and captures the northern provinces from Sena I,,Srimara Srivallabha was a Pandya king of early medieval South India.,,Srimara Srivallabha,en:Timeline of Sri Lankan history
 china,841,唐武宗即位，是为会昌中兴。,Emperor Wuzong accedes; the Huichang restoration.,唐武宗李瀍，临死前12天改名“炎”，唐穆宗的第五子和事实上的至少第九子，母韦贵妃。他是唐朝皇帝，在位时间是840年－846年，在位6年，享年33岁。,,唐武宗,Emperor Wuzong of Tang,zh:中国历史年表
-china,841,会昌废佛(841-845),,会昌灭佛为唐武宗李炎在位的会昌期间推行一系列的灭佛政策，以会昌五年七月颁布的敕令为高峰，而会昌六年唐武宗逝世、唐宣宗即位又重新尊佛，灭佛就此结束。,,會昌毀佛,Huichang persecution of Buddhism,zh:隋唐五代十国历史年表
+china,841,会昌废佛(841-845),The Huichang persecution of Buddhism,会昌灭佛为唐武宗李炎在位的会昌期间推行一系列的灭佛政策，以会昌五年七月颁布的敕令为高峰，而会昌六年唐武宗逝世、唐宣宗即位又重新尊佛，灭佛就此结束。,,會昌毀佛,Huichang persecution of Buddhism,zh:隋唐五代十国历史年表
 china,841,会昌元年，可黎可足被反对佛教的大臣暗杀，其兄朗达玛被扶上赞普之位，不幸的是此年吐蕃发生大饥荒。,,,,会昌 (唐朝),,zh:西藏歷史年表
 south_asia,841,哈巴里王朝开始统治信德,Dynastic rule of Habbaris over Sindh begin under suzerainty of Abbasid Caliphate,,"The Habbari Dynasty were an Arab dynasty that ruled much of Sindh, as a semi-independent emirate from 854 to 1024.",,Habbari Emirate,en:Timeline of Pakistani history
-china,842,刘禹锡(772-842)逝,,,,刘禹锡,Liu Yuxi,zh:隋唐五代十国历史年表
+china,842,刘禹锡(772-842)逝,Death of the poet Liu Yuxi,,,刘禹锡,Liu Yuxi,zh:隋唐五代十国历史年表
 china,842,朗达玛被刺，云丹与俄松争位发生内战，吐蕃进入分裂时期。,,,,伍约之战,,zh:吐蕃帝國歷史年表
 europe,842,－ 穆阿台绥姆派舰队进攻君士坦丁堡，但被风暴摧毁。塞奥菲鲁斯去世，米海尔三世继位。,,,"Abū Isḥāq Muḥammad ibn Hārūn al-Rashīd, better known by his regnal name al-Muʿtaṣim biʾllāh, was the eighth Abbasid caliph, ruling from 833 until his death in 842.",穆阿台绥姆,Al-Mu'tasim,zh:古罗马历史年表
 japan,842,承和之变。伴健岑、橘逸势被惩。,,,,承和之變,Jōwa Incident,zh:日本历史年表
@@ -1031,7 +1031,7 @@ china,845,会昌灭佛,Great Anti-Buddhist Persecution,唐武宗下令拆毁数�
 china,845,唐朝打压佛教，使佛教在唐朝受到严重的打击，史称“武宗灭佛”,,唐朝是中国历史上的一个重要朝代，由唐高祖李渊所建立，国祚289年，历22任皇帝。唐朝首都在不同时期分别是长安和洛阳，陪都先后包括北都太原、洛阳与其他都城。,"The Tang dynasty was an imperial dynasty of China that ruled from 618 to 907, with an interregnum between 690 and 705. It was preceded by the Sui dynasty and followed by the Five Dynasties and Ten Kingdoms period.",唐朝,Tang dynasty,zh:世界史年表 (1世纪-10世纪)
 china,846,唐宣宗即位，是为大中之治。同年李德裕被贬，自此党争渐平。,Emperor Xuanzong accedes (the Dazhong era); Li Deyu is exiled.,唐宣宗李忱，唐朝皇帝，初名怡，登基之前封为光王，在位十三年。,,唐宣宗,Emperor Xuanzong of Tang (9th century),zh:中国历史年表
 china,846,唐宣宗李忱即位,Emperor Xuanzong of Tang (Li Chen) ascends the throne,唐宣宗李忱，唐朝皇帝，初名怡，登基之前封为光王，在位十三年。,,唐宣宗,Emperor Xuanzong of Tang (9th century),zh:隋唐五代十国历史年表
-china,846,白居易(Po Chu-i， 772-846)逝,,,,白居易,Bai Juyi,zh:隋唐五代十国历史年表
+china,846,白居易(Po Chu-i， 772-846)逝,Death of the poet Bai Juyi,,,白居易,Bai Juyi,zh:隋唐五代十国历史年表
 china,846,朗达玛被僧人拉隆·贝吉云丹射死。,,,,,,zh:西藏歷史年表
 china,846,朗达玛的两个儿子维松与云丹在父亲死后又为争夺吐蕃王国赞普之位爆发王伟争夺战，掌握重兵的边防军将领也随即发生混战，长达二十多年。,,,,俄松,,zh:西藏歷史年表
 china,846,维松之子贝考赞死于暴动中。,,,,俄松,,zh:西藏歷史年表
@@ -1052,8 +1052,8 @@ southeast_asia,850,阇耶跋摩二世逝世。其子阇耶跋摩三世继位。,
 southeast_asia,850,古冈伽王国抵御室利佛逝入侵,Gangga Negara defended its sovereignty from a Srivijaya invasion,根据在《马来纪年》中的记载，刚迦王国是过去建立在霹雳的传说古国，它所在的位置涵括现在的木威、天定地区，历史学者的研究相信这个古国的王都定于如今的木威，同时它在注辇国王拉真陀罗在1025年直1026年之间发起的战争中灭亡。,"Gangga Negara was a semi-legendary Malay-Hindu kingdom mentioned in the Malay Annals. Researchers believe that the kingdom was centred at Beruas and it collapsed after an attack by King Rajendra Chola I of Tamilakam, between 1025 and 1026.",刚迦王国,Gangga Negara,en:Timeline of Malaysian history
 china,851,张议潮起义反吐蕃，复十一州归唐。被任命为归义军节度使。,Zhang Yichao revolts against Tibet and returns eleven prefectures to Tang.,张议潮，又作张义潮，唐朝沙州敦煌郡人，首任归义军节度使。,,张议潮,Zhang Yichao,zh:中国历史年表
 china,851,张议潮取高昌及于阗，唐朝封他为沙州防御使。,,,,,,zh:吐蕃帝國歷史年表
-china,853,张彦远着《历代名画记》,,张彦远，字爱宾，蒲州猗氏县人。,,張彥遠,Zhang Yanyuan,zh:隋唐五代十国历史年表
-china,853,杜牧(803-853)逝,,,,杜牧,Du Mu,zh:隋唐五代十国历史年表
+china,853,张彦远着《历代名画记》,Zhang Yanyuan writes the Record of Famous Paintings,张彦远，字爱宾，蒲州猗氏县人。,,張彥遠,Zhang Yanyuan,zh:隋唐五代十国历史年表
+china,853,杜牧(803-853)逝,Death of the poet Du Mu,,,杜牧,Du Mu,zh:隋唐五代十国历史年表
 europe,853,－ 宦官达米安努斯率领舰队突袭杜姆亚特，焚毁了这座城市以及港口之中停泊的所有阿拉伯舰队。,,,,杜姆亚特,Damietta,zh:古罗马历史年表
 europe,853,依纳爵一世迫害锡拉库萨大主教格里高利·阿斯贝斯塔斯，将其革除教籍。,,,,锡拉库萨,"Syracuse, Sicily",zh:古罗马历史年表
 south_asia,853,Sena II兴建米欣特莱医院，世界最古老医院之一,"Sena II starts construction on the Mihintale Hospital Complex, considered one of the oldest hospital ruins in the world and the oldest existing hospital ruins in Sri Lanka",,"Sena II was a king of the Anuradhapura Kingdom who reigned 853–887 CE in Sri Lanka belonging to the Moriya clan of the Lambakanna dynasty, who ascended the throne upon the death of his uncle, Sena I.",,Sena II,en:Timeline of Sri Lankan history
@@ -1062,7 +1062,7 @@ europe,855,－ 米海尔三世被狄奥多拉强迫与欧多西亚·德卡波利
 europe,855,米海尔三世的舅舅巴尔达斯杀死狄奥多拉宠信的大臣狄奥克提斯托斯，狄奥多拉的掌权时期结束。,,,,米海尔三世,Michael III,zh:古罗马历史年表
 europe,856,－ 罗马军队渡过幼发拉底河，一路抵达阿米达。,,,,幼发拉底河,Euphrates,zh:古罗马历史年表
 southeast_asia,856,普兰巴南建成,Prambanan is completed,普兰巴南位于中爪哇，离日惹市约18公里，是印度尼西亚最大的印度教建筑，院内最初有240座庙宇。,"Prambanan is a 9th-century Hindu temple compound in the Special Region of Yogyakarta, in southern Java, Indonesia, dedicated to the Trimūrti, the expression of God as the Creator, the Preserver, and the Destroyer.",普兰巴南,Prambanan,en:Timeline of Indonesian history
-china,858,李商隐(813-858)逝,,,,李商隐,Li Shangyin,zh:隋唐五代十国历史年表
+china,858,李商隐(813-858)逝,Death of the poet Li Shangyin,,,李商隐,Li Shangyin,zh:隋唐五代十国历史年表
 europe,858,－ 依纳爵一世开除与儿媳通奸的巴尔达斯教籍。,,,,巴尔达斯,Bardas,zh:古罗马历史年表
 europe,858,巴尔达斯说服米海尔三世逮捕依纳爵一世，佛提乌成为新君士坦丁堡牧首。,,,,巴尔达斯,Bardas,zh:古罗马历史年表
 japan,858,藤原氏摄关政治,Fujiwara regency,藤原良房担任摄政，藤原氏开始专权。,"Fujiwara no Yoshifusa becomes regent, starting Fujiwara dominance.",藤原良房,Fujiwara no Yoshifusa,curated
@@ -1084,7 +1084,7 @@ europe,863,米海尔三世支持了基里尔和美多德对大摩拉维亚公国
 europe,863,米海尔三世入侵保加利亚第一帝国。,,,,米海尔三世,Michael III,zh:古罗马历史年表
 europe,864,－ 米海尔三世与保加利亚第一帝国可汗鲍里斯一世签订和约，要求鲍里斯一世放弃与法兰克人的同盟，并按照君士坦丁堡教会的方式接受基督教。,,,,米海尔三世,Michael III,zh:古罗马历史年表
 europe,864,鲍里斯一世在864年皈依基督教。保加利亚王国受东罗马帝国的影响而覆灭,,,,鲍里斯一世,Boris I of Bulgaria,zh:中世纪年表
-china,865,柳公权(778-865)逝,,,,柳公權,Liu Gongquan,zh:隋唐五代十国历史年表
+china,865,柳公权(778-865)逝,Death of the calligrapher Liu Gongquan,,,柳公權,Liu Gongquan,zh:隋唐五代十国历史年表
 europe,865,维京雄师入侵英格兰。 [维京传奇]。,,,,,,zh:英國歷史年表
 europe,865,－ 鲍里斯一世在圣索菲亚大教堂接受洗礼。,,,,鲍里斯一世,Boris I of Bulgaria,zh:古罗马历史年表
 europe,865,教宗尼各老一世要求依纳爵一世与佛提乌前往罗马申诉。,,,,尼各老一世,Pope Nicholas I,zh:古罗马历史年表
@@ -1102,13 +1102,13 @@ europe,867,巴西尔一世派出一支拥有139艘战舰的庞大舰队前往亚
 west_asia,867,雅各布·莱斯建立萨法尔王朝,Ya'qub-i Laith Saffari founded the Saffarid dynasty,萨法尔王朝是在861年至1003年统治今伊朗中部和东南部、阿富汗全部及巴基斯坦西部的俾路支斯坦、信德地区的波斯王朝，首都设在位于今阿富汗的扎兰季。,"The Saffarid dynasty was a culturally Persianate dynasty of eastern Iranian origin that ruled over parts of Persia, Khorasan, and eastern Makran from 861 to 1002.",薩法爾王朝,Saffarid dynasty,en:Timeline of Iranian history
 west_asia,867,最早的新波斯语作品之一问世,"One of the earliest works in Early New Persian is composed by Muhammad ibn Wasif (died 909), a poet and secretary of the Saffarids",波斯语属于印欧语系印度-伊朗语族伊朗语支，是一种形成于8至9世纪间的文学语言。是当今伊朗的官方语言，作为其分支的达里语、塔吉克语和塔特语分别是阿富汗、塔吉克斯坦和俄罗斯达吉斯坦的官方语言。,"Persian, also known by its endonym Farsi, is a Western Iranian language belonging to the Iranian branch of the Indo-Iranian subdivision of the Indo-European languages.",波斯语,Persian language,en:Timeline of Iranian history
 china,868,《金刚经》刻印,Diamond Sutra printed,现存最早有确切日期的印刷书籍《金刚经》刻成。,"The oldest dated printed book, a copy of the Diamond Sutra, is made.",金剛經,Diamond Sutra,curated
-china,868,鱼玄机(844?-868?)被杀,,,,魚玄機,Yu Xuanji,zh:隋唐五代十国历史年表
+china,868,鱼玄机(844?-868?)被杀,The poet Yu Xuanji is executed,,,魚玄機,Yu Xuanji,zh:隋唐五代十国历史年表
 china,869,咸通十年，统治集团的混乱引起臣民大反叛，并一路攻城略地，攻陷和摧毁堡垒要塞兵峰直指吐蕃王国都城逻些。,,,,咸通,,zh:西藏歷史年表
 china,869,吐蕃爆发臣民大反叛，陷入长期地方割据。,,,,吐蕃臣民大反叛,,zh:吐蕃帝國歷史年表
 europe,869,－ 巴西尔一世邀请教宗哈德良二世派使团参加第四次君士坦丁堡大公会议，宣布革除佛提乌教籍，依纳爵一世再次成为君士坦丁堡牧首。,,,,巴西尔一世,Basil I,zh:古罗马历史年表
 europe,869,巴西尔一世与路易二世尝试了一次对巴里的进攻。,,,,巴西尔一世,Basil I,zh:古罗马历史年表
 europe,869,巴西尔一世之子君士坦丁（英语：Constantine (son of Basil I)…,,,,巴西尔一世,Basil I,zh:古罗马历史年表
-china,870,温庭筠(812-870)逝,,,,温庭筠,Wen Tingyun,zh:隋唐五代十国历史年表
+china,870,温庭筠(812-870)逝,Death of the poet Wen Tingyun,,,温庭筠,Wen Tingyun,zh:隋唐五代十国历史年表
 europe,870,－ 保加利亚第一帝国可汗鲍里斯一世宣布回归君士坦丁堡牧首区。,,,,保加利亚第一帝国,First Bulgarian Empire,zh:古罗马历史年表
 europe,870,路易二世要求巴西尔一世承认自己为罗马人的皇帝而非法兰克人的国王，遭到拒绝。,,,,巴西尔一世,Basil I,zh:古罗马历史年表
 south_asia,870,印度沙希王朝取代喀布尔沙希,Hindu Shahis captured Kingdom of Kabul Shahi and expanded their rule in Khyber Pukhtunkhwa and Punjab,印度沙希王朝是中世纪早期一个统治印度次大陆喀布里斯坦、犍陀罗和旁遮普地区的王朝，是突厥沙希王朝的后继王朝。11世纪初，印度沙希王朝被加兹尼王朝击败并最终被其征服。,"The Hindu Shahis, also referred to as the Kabul Shahis and Odi Shahis, were a dynasty that ruled Kabulistan, Gandhara and Punjab between 822 CE and 1026 CE, succeeding the Turk Shahis.",印度沙希王朝,Hindu Shahis,en:Timeline of Pakistani history
@@ -1117,11 +1117,11 @@ europe,872,－ 巴西尔一世攻占保罗派的筑垒城市泰夫里卡。,,,,�
 china,873,唐僖宗李儇即位,Emperor Xizong of Tang (Li Xuan) ascends the throne,,"Emperor Xizong of Tang, né Li Yan, later name changed to Li Xuan, was the 21st emperor of the Tang dynasty of China from 873 until his death in 888.",唐僖宗,Emperor Xizong of Tang,zh:隋唐五代十国历史年表
 europe,873,－ 巴西尔一世取得对贝内文托公国的宗主权，并收复奥特朗托。,,,,巴西尔一世,Basil I,zh:古罗马历史年表
 china,874,王仙芝在长垣起兵。,Wang Xianzhi rebels at Changyuan.,王仙芝，濮州人，唐末民变领袖。,,王仙芝,Wang Xianzhi (rebel),zh:中国历史年表
-china,874,王仙芝(-878)乱起,,王仙芝，濮州人，唐末民变领袖。,,王仙芝,Wang Xianzhi (rebel),zh:隋唐五代十国历史年表
+china,874,王仙芝(-878)乱起,Wang Xianzhi's rebellion begins,王仙芝，濮州人，唐末民变领袖。,,王仙芝,Wang Xianzhi (rebel),zh:隋唐五代十国历史年表
 europe,874,冰岛定居,Settlement of Iceland,挪威人定居冰岛。,Norse settlers arrive in Iceland.,定居冰岛,Settlement of Iceland,curated
 china,875,黄巢起义,Huang Chao rebellion,黄巢起义席卷全国，攻占长安。,Huang Chao's rebellion sweeps across China and captures Chang'an.,黃巢之亂,Huang Chao Rebellion,curated
 china,875,黄巢在冤句起兵，响应王仙芝。,Huang Chao rises in support of Wang Xianzhi.,黄巢，曹州冤句人，大齐开国君主。初为盐帮首领，售私盐为业，后成为反抗大唐的民变军首领，并自立为帝，尊号为承天应运启圣睿文宣武皇帝，国号大齐，年号金统。,,黄巢,Huang Chao,zh:中国历史年表
-china,875,黄巢(-884)乱起,,黄巢，曹州冤句人，大齐开国君主。初为盐帮首领，售私盐为业，后成为反抗大唐的民变军首领，并自立为帝，尊号为承天应运启圣睿文宣武皇帝，国号大齐，年号金统。,,黄巢,Huang Chao,zh:隋唐五代十国历史年表
+china,875,黄巢(-884)乱起,Huang Chao's rebellion begins,黄巢，曹州冤句人，大齐开国君主。初为盐帮首领，售私盐为业，后成为反抗大唐的民变军首领，并自立为帝，尊号为承天应运启圣睿文宣武皇帝，国号大齐，年号金统。,,黄巢,Huang Chao,zh:隋唐五代十国历史年表
 north_america,875,帕塔扬人在科罗拉多河谷务农,Patayan people begin farming along the Colorado River valley in western Arizona and eastern California,,"Patayan refers to a group of precontact and historical Native American cultures residing in parts of modern-day Arizona, extending west to Lake Cahuilla in California, and in Baja California.",,Patayan,en:Timeline of North American prehistory
 south_asia,875,哈巴里王朝统治扩及信德全境,"Habbari dynasty rule expanded over whole of Sindh, Southern Balochistan and southern Punjab (Multan)",,,,,en:Timeline of Pakistani history
 europe,876,－ 巴里投靠巴西尔一世。,,,,,,zh:古罗马历史年表
@@ -1185,7 +1185,7 @@ south_asia,900,阿布·扎伊德汇编斯里兰卡海贸见闻,Persian scholar A
 europe,901,－ 皇后欧多西亚·拜亚娜去世。,,,,,,zh:古罗马历史年表
 japan,901,菅原道真左迁大宰权帅。,,,,大宰權帥,,zh:日本历史年表
 china,902,大迭烈府夷离堇（军事首领）领兵40万伐河东代北，下九郡。,Khitan forces raid Hedong and take nine commanderies.,,,,,zh:中国历史年表
-china,902,吴立(902-937),,,,杨吴,Yang Wu,zh:隋唐五代十国历史年表
+china,902,吴立(902-937),The state of Wu is founded,,,杨吴,Yang Wu,zh:隋唐五代十国历史年表
 europe,902,－ 罗马在西西里的最后据点陶尔米纳被西西里酋长国攻陷。穆斯林大军侵入奇里乞亚。塞萨利港口德米特里阿斯被夷为平地。,,,,西西里,Sicily,zh:古罗马历史年表
 japan,902,颁《庄园整治令》,,,,,,zh:日本历史年表
 europe,903,－ 亚历山大试图谋杀利奥六世。,,,"Alexander was briefly sole Byzantine emperor from 912 to 913, and the third emperor of the Macedonian dynasty.",亞歷山大 (拜占庭),Alexander (Byzantine emperor),zh:古罗马历史年表
@@ -1202,20 +1202,20 @@ europe,906,教会拒绝承认此次婚姻。,,,,,,zh:古罗马历史年表
 central_asia,907,耶律阿保机建立契丹国（辽）,"Ambagyan founds the Khitan Liao dynasty which covered a significant portion of what is now Mongolia including the basins of the three rivers Kherlen, Tuul and Orkhon",,,,,en:Timeline of Mongolian history
 china,907,唐朝灭亡,End of Tang,朱温废唐哀帝，五代十国开始。,"Zhu Wen deposes the last Tang emperor, starting the Five Dynasties period.",五代十国,Five Dynasties and Ten Kingdoms period,curated
 china,907,朱温逼迫唐哀宗禅让，建国号“梁”，史称“后梁”。唐亡，进入五代十国时期。高季兴任荆南节度使。后梁封钱镠为吴越王。,Zhu Wen forces the last Tang emperor to abdicate and founds Later Liang; the Five Dynasties begin.,梁太祖朱温，宋州砀山人，五代时期后梁开国皇帝。本名朱温，唐僖宗赐名朱全忠，称帝后改名朱晃。,,朱温,Zhu Wen,zh:中国历史年表
-china,907,唐(618-907)结束,,,,,,zh:隋唐五代十国历史年表
+china,907,唐(618-907)结束,The Tang dynasty ends,,,,,zh:隋唐五代十国历史年表
 china,907,后梁太祖朱全忠即位,Zhu Quanzhong (Emperor Taizu of Later Liang) takes the throne,梁太祖朱温，宋州砀山人，五代时期后梁开国皇帝。本名朱温，唐僖宗赐名朱全忠，称帝后改名朱晃。,,朱温,Zhu Wen,zh:隋唐五代十国历史年表
-china,907,王建(847-918)立前蜀(907-925),,前蜀高祖王建，字光图，五代十国时期前蜀开国皇帝，许州舞阳县人。,,王建 (前蜀),Wang Jian (Former Shu),zh:隋唐五代十国历史年表
-china,907,吴越立(907-978),,,,,,zh:隋唐五代十国历史年表
-china,907,楚立(907-951),,,,马楚,Ma Chu,zh:隋唐五代十国历史年表
-china,907,南汉立(907-971),,南汉是五代十国时期的政权之一，位于现广东、广西、海南、香港、澳门以及越南北部。971年在北宋开国战争时被灭。,,南汉,Southern Han,zh:隋唐五代十国历史年表
-china,907,太祖(耶律阿保机，872-926)即位，国号契丹(Khitan),,,,,,zh:宋辽金夏历史年表
+china,907,王建(847-918)立前蜀(907-925),Wang Jian founds Former Shu,前蜀高祖王建，字光图，五代十国时期前蜀开国皇帝，许州舞阳县人。,,王建 (前蜀),Wang Jian (Former Shu),zh:隋唐五代十国历史年表
+china,907,吴越立(907-978),Wuyue is founded,,,,,zh:隋唐五代十国历史年表
+china,907,楚立(907-951),Ma Yin's state of Chu is founded,,,马楚,Ma Chu,zh:隋唐五代十国历史年表
+china,907,南汉立(907-971),Southern Han is founded,南汉是五代十国时期的政权之一，位于现广东、广西、海南、香港、澳门以及越南北部。971年在北宋开国战争时被灭。,,南汉,Southern Han,zh:隋唐五代十国历史年表
+china,907,太祖(耶律阿保机，872-926)即位，国号契丹(Khitan),Abaoji (Emperor Taizu of Liao) takes the throne and founds the Khitan state,,,,,zh:宋辽金夏历史年表
 europe,907,－ 利奥六世逮捕并罢免君士坦丁堡牧首尼古拉一世。,,,,君士坦丁堡普世牧首,Ecumenical Patriarch of Constantinople,zh:古罗马历史年表
 europe,907,教宗色尔爵三世与新任君士坦丁堡牧首尤锡米乌斯一世同意此次婚姻。,,,,君士坦丁堡普世牧首,Ecumenical Patriarch of Constantinople,zh:古罗马历史年表
 southeast_asia,907,松宾火山喷发,"Sumbing volcano erupted, according to Rukam inscription",,,,,en:Timeline of Indonesian history
 southeast_asia,907,巴利栋王立曼蒂亚西碑，列马打兰诸王,"King Balitung created Mantyasih inscription containing the list of Mataram kings, moved the capital from Mamratipura to Poh Pitu, and expanded Prambanan temple",马打兰王国，是8世纪到10世纪期间，位于今中爪哇的一个印度化王国。这个国家似乎非常仰赖农业和海上贸易，特别是农业。,"The Mataram kingdom, also known as the Medang kingdom, was a Javanese Hindu-Buddhist kingdom that flourished between the 8th and 11th centuries AD. It was based in Central Java, and later in East Java.",马打兰王国,Mataram kingdom,en:Timeline of Indonesian history
 europe,908,－ 利奥六世之子君士坦丁七世成为共治皇帝。,,,,利奥六世 (拜占庭),Leo VI the Wise,zh:古罗马历史年表
 africa,909,法蒂玛王朝,Fatimid Caliphate,什叶派法蒂玛王朝在伊夫里基亚建立。,The Shia Fatimid Caliphate is founded in Ifriqiya.,法蒂玛哈里发国,Fatimid Caliphate,curated
-china,909,闽立(909-945),,,,,,zh:隋唐五代十国历史年表
+china,909,闽立(909-945),Min is founded,,,,,zh:隋唐五代十国历史年表
 europe,910,Tettenhall战役，长者爱德华等大败丹麦敌军。,,,,長者愛德華,Edward the Elder,zh:英國歷史年表
 europe,910,－ 罗马舰队劫掠拉塔基亚。,,,,拉塔基亚,Latakia,zh:古罗马历史年表
 europe,910,长者爱德华成为英格兰国王，在泰滕霍尔之战中打败诺森布里亚王国，,,,,長者愛德華,Edward the Elder,zh:中世纪年表
@@ -1255,13 +1255,13 @@ europe,920,－ 罗曼努斯一世逮捕政敌利奥·福卡斯。,,,,,,zh:古罗
 europe,920,罗曼努斯一世召开宗教会议，颁布《统一之章》，规定男子二婚完全合法，四十岁以下且没有后代的鳏夫也可以三婚，不过婚礼之后要进行合宜的自我惩罚，但四婚者要被革除教籍，直到他们自行彻底否定这一婚姻之后才能恢复教籍。,,,,,,zh:古罗马历史年表
 europe,922,－ 西美昂一世洗劫斯特努姆周边地区。,,,,西美昂一世,Simeon I of Bulgaria,zh:古罗马历史年表
 china,923,李存勗在太原称帝，建国号“唐”，史称“后唐”庄宗。同年唐军攻入汴州，后梁亡。,Li Cunxu founds Later Tang and destroys Later Liang.,唐庄宗李存勖，山西应县人，沙陀族，本姓朱邪，因其父是河东节度使李克用受唐懿宗赐姓而改姓李，讳存勖，亦作存勗，唐光启元年正月生于山西应县，五代时期后唐开国皇帝。小名“亚子”，艺名“李天下”，以勇猛闻名。,"Emperor Zhuangzong of Later Tang, personal name Li Cunxu, nickname Yazi, stage name Li Tianxia, was the second ruling prince of the Former Jin dynasty who later became the founding emperor of the Later Tang dynasty during the Five Dynasties and Ten Kingdoms p…",李存勖,Li Cunxu,zh:中国历史年表
-china,923,后梁(907-923)亡,,,,,,zh:隋唐五代十国历史年表
+china,923,后梁(907-923)亡,The Later Liang falls,,,,,zh:隋唐五代十国历史年表
 china,923,后唐庄宗李存勖即位,Emperor Zhuangzong of Later Tang (Li Cunxu) ascends the throne,唐庄宗李存勖，山西应县人，沙陀族，本姓朱邪，因其父是河东节度使李克用受唐懿宗赐姓而改姓李，讳存勖，亦作存勗，唐光启元年正月生于山西应县，五代时期后唐开国皇帝。小名“亚子”，艺名“李天下”，以勇猛闻名。,"Emperor Zhuangzong of Later Tang, personal name Li Cunxu, nickname Yazi, stage name Li Tianxia, was the second ruling prince of the Former Jin dynasty who later became the founding emperor of the Later Tang dynasty during the Five Dynasties and Ten Kingdoms p…",李存勖,Li Cunxu,zh:隋唐五代十国历史年表
 europe,923,－ 西美昂一世夺取亚得里亚堡。,,,,西美昂一世,Simeon I of Bulgaria,zh:古罗马历史年表
 europe,923,约翰·库尔库阿斯成为帝国陆军的最高指挥官。,,,,约翰·库尔库阿斯,John Kourkouas,zh:古罗马历史年表
 europe,923,约翰·库尔库阿斯彻底击败的黎波里的利奥。,,,,约翰·库尔库阿斯,John Kourkouas,zh:古罗马历史年表
 china,924,高季兴受封为南平王，成立割据政权，以荆州为首府，史称“南平”或“荆南”。,Gao Jixing becomes Prince of Nanping (Jingnan).,荆南，又称南平、北楚，是五代时十国之一。值得注意的是，荆南虽被列为“十国”之一，但始终没有正式立国，始终是一个割据藩镇。,,荆南,Jingnan,zh:中国历史年表
-china,924,南平(荆南)立(924-960),,荆南，又称南平、北楚，是五代时十国之一。值得注意的是，荆南虽被列为“十国”之一，但始终没有正式立国，始终是一个割据藩镇。,,荆南,Jingnan,zh:隋唐五代十国历史年表
+china,924,南平(荆南)立(924-960),Jingnan (Nanping) is founded,荆南，又称南平、北楚，是五代时十国之一。值得注意的是，荆南虽被列为“十国”之一，但始终没有正式立国，始终是一个割据藩镇。,,荆南,Jingnan,zh:隋唐五代十国历史年表
 europe,924,－ 西美昂一世试图与法蒂玛王朝联合，被罗曼努斯一世破坏。,,,,西美昂一世,Simeon I of Bulgaria,zh:古罗马历史年表
 europe,924,西美昂一世入侵色雷斯，与罗曼努斯一世会谈后撤军。,,,,西美昂一世,Simeon I of Bulgaria,zh:古罗马历史年表
 europe,924,罗曼努斯一世与哈里发穆克塔迪尔签订和约。,,穆克塔迪尔是阿拔斯王朝的第十八代哈里发，穆阿台迪德之子，曾两次在位。908年他的兄长穆克塔菲去世，年仅十三岁的穆克塔迪尔即位为哈里发。,,穆克塔迪爾,Al-Muqtadir,zh:古罗马历史年表
@@ -1289,7 +1289,7 @@ china,933,后唐闵帝李从厚即位,Emperor Min of Later Tang (Li Conghou) asc
 central_asia,934,喀喇汗王朝皈依伊斯兰,Kara-Khanid conversion,喀喇汗王朝成为第一个皈依伊斯兰的突厥王朝。,The Kara-Khanids become the first Turkic dynasty to convert to Islam.,喀喇汗国,Kara-Khanid Khanate,curated
 china,934,孟知祥在成都称帝，国号“蜀”，史称“后蜀”。,Meng Zhixiang founds Later Shu at Chengdu.,后蜀是中国历史上的十国之一，其疆域较前蜀而言要小，其中后蜀的疆域东线和北线最为显著。东由襄阳退至重庆一带，北也由甘陕退到广元。,,後蜀,Later Shu,zh:中国历史年表
 china,934,后唐末帝李从珂即位,"Li Congke, last emperor of Later Tang, ascends the throne",,,李從珂,Li Congke,zh:隋唐五代十国历史年表
-china,934,孟知祥立后蜀(934-965),,,,孟知祥,Meng Zhixiang,zh:隋唐五代十国历史年表
+china,934,孟知祥立后蜀(934-965),Meng Zhixiang founds Later Shu,,,孟知祥,Meng Zhixiang,zh:隋唐五代十国历史年表
 europe,934,－ 约翰·库尔库阿斯夺取梅利泰内。,,,,约翰·库尔库阿斯,John Kourkouas,zh:古罗马历史年表
 west_asia,934,萨曼王朝征服锡斯坦,Sistan is conquered by the Samanid Empire,,"The Samanid Empire was a Persianate Sunni Muslim empire, ruled by a dynasty of Iranian dehqan origin, from 819 to 999. The empire was centred in Khorasan and Transoxiana, and at its greatest extent included northeastern Iran and Central Asia.",,Samanid Empire,en:Timeline of Iranian history
 west_asia,934,白益王朝建立,The Buyid dynasty was founded,白益王朝是945年至1055年间统治伊朗西部及伊拉克的一个什叶派王朝，由里海南岸的德莱木人建立，加上这地区其他伊朗王朝的兴起，白益王朝统治的大约一个世纪，代表伊朗历史上的一段时期“伊朗人中兴”，这时期发生在伊斯兰对波斯…,"The Buyid dynasty or Buyid Empire was a Zaydi and later Twelver Shi'a dynasty of Daylamite origin. Founded by Imad al-Dawla, they mainly ruled over central and southern Iran, and Iraq from 934 to 1062.",白益王朝,Buyid dynasty,en:Timeline of Iranian history
@@ -1298,9 +1298,9 @@ japan,935,平将门弑伯父平国香。承平天庆之乱开始。,,,,承平天
 south_asia,935,旃陀罗王朝建立旃陀罗普尔大学,"Chandrapur University established in 935 CE by Srichandra,(Jatin korgaonkar) a ruler of the Chandra dynasty",,"The Chandra dynasty was a Hindu-Buddhist dynasty, originating from the South-east Bengal region of Indian subcontinent, which ruled the Samatata area of Bengal, as well as parts of Arakan Later it was a neighbour to the Pala Empire to the north.",,Chandra dynasty,en:Timeline of Indian history
 china,936,割让燕云十六州,Sixteen Prefectures ceded,石敬瑭将燕云十六州割让给契丹。,Shi Jingtang cedes the Sixteen Prefectures to the Khitans.,燕雲十六州,Sixteen Prefectures,curated
 china,936,契丹与石敬瑭联军攻入洛阳，后唐灭亡。石敬瑭称帝，国号“晋”，史称“后晋”，移都开封。,Khitans and Shi Jingtang destroy Later Tang; Shi founds Later Jin.,后晋是中国历史上五代十国时期的第三个朝代，从后晋高祖石敬瑭936年灭后唐开国到契丹947年灭后晋一共经历了两个皇帝，总计11年。为与司马氏的晋朝相区别，又别称为石晋。,,后晋,Later Jin (Five Dynasties),zh:中国历史年表
-china,936,后唐(923-936)亡,,,,,,zh:隋唐五代十国历史年表
+china,936,后唐(923-936)亡,The Later Tang falls,,,,,zh:隋唐五代十国历史年表
 china,936,后晋高祖石敬瑭即位,Emperor Gaozu of Later Jin (Shi Jingtang) ascends the throne,,,石敬瑭,Shi Jingtang,zh:隋唐五代十国历史年表
-china,937,李璟立南唐(937-975)，都金陵,,,,李璟,Li Jing (Southern Tang),zh:隋唐五代十国历史年表
+china,937,李璟立南唐(937-975)，都金陵,"Southern Tang is founded, with its capital at Jinling",,,李璟,Li Jing (Southern Tang),zh:隋唐五代十国历史年表
 south_asia,937,Dappula V去世,Death of Dappula V after a reign of 12 years,,Udaya II was King of Anuradhapura from 887 to 898. He succeeded his older brother Sena II as King of Anuradhapura and was succeeded by his younger brother Kassapa IV.,,Udaya II,en:Timeline of Sri Lankan history
 southeast_asia,937,辛铎再次迁都,"Mpu Sindok moved the capital again from Tamwlang to Watugaluh, both near bank of Brantas River in modern Jombang in East Java",,"Śrī Mahārāja Rake Halu Dyaḥ Siṇḍok Śrī Īśānawikrama Dharmottuṅgadewawijaya was the last king of the Sanjaya dynasty who ruled the Kingdom of Mataram from Central Java, reigned from around 928 or 929 AD.",,Mpu Sindok,en:Timeline of Indonesian history
 china,938,石敬瑭割让燕云十六州予契丹。,Shi Jingtang cedes the Sixteen Prefectures to the Khitans.,燕云十六州，又称幽云十六州、幽蓟十六州或燕云之地，是中国古代的地理名词，指位于海河以及其桑干、拒马二支流以北、长城东段南侧的燕山和大茂山—恒山周边地区，囊括当今中国北京、天津、河北、山西四个省级行政区的北部。,,燕雲十六州,Sixteen Prefectures,zh:中国历史年表
@@ -1322,7 +1322,7 @@ europe,945,－ 逮捕罗曼努斯一世的两个儿子被君士坦丁七世逮�
 southeast_asia,945,越南发生十二使君之乱,,,,十二使君之亂,Anarchy of the 12 Warlords,zh:世界史年表 (1世纪-10世纪)
 west_asia,945,白益王朝进入巴格达,Buyids take Baghdad,白益王朝控制哈里发政权。,The Buyid dynasty takes control of the caliphate.,白益王朝,Buyid dynasty,curated
 china,946,契丹派张彦泽率兵入开封，石重贵投降，后晋亡。契丹改国号为“大辽”。,The Khitans take Kaifeng and end Later Jin; they rename their state Great Liao.,晋出帝石重贵，942年－946年在位。天福七年，后晋高祖石敬瑭死，重贵继位，沿用高祖天福年号，天福九年七月改元开运。,,石重贵,Shi Chonggui,zh:中国历史年表
-china,946,后晋(936-946)亡,,,,,,zh:隋唐五代十国历史年表
+china,946,后晋(936-946)亡,The Later Jin falls,,,,,zh:隋唐五代十国历史年表
 europe,946,－ 罗曼努斯一世认罪。,,,,羅曼努斯一世,Romanos I Lekapenos,zh:古罗马历史年表
 south_asia,946,Udaya III去世,Death of Udaya III after a reign of 3 years,,"Sena IV was King of Anuradhapura in the 10th century, whose reign lasted from 972 to 975. He succeeded Udaya III as King of Anuradhapura and was succeeded by his brother Mahinda IV.",,Sena IV,en:Timeline of Sri Lankan history
 central_asia,947,契丹灭后晋，改国号为辽,Khitan chieftains had established themselves as emperors of northern China,,,,,en:Timeline of Mongolian history
@@ -1334,7 +1334,7 @@ china,948,后汉隐帝刘承祐即位,Emperor Yin of Later Han (Liu Chengyou) as
 europe,948,－ 罗曼努斯一世去世。,,,,羅曼努斯一世,Romanos I Lekapenos,zh:古罗马历史年表
 europe,949,－ 君士坦丁七世与东法兰克国王奥托一世联合进攻克里特岛，以失败告终。克雷莫纳的利乌特普兰德出使君士坦丁堡。,,,,君士坦丁七世,Constantine VII,zh:古罗马历史年表
 china,950,郭威诛隐帝，建都汴，改国号“周”，史称“后周”。后汉亡。,Guo Wei founds Later Zhou; Later Han ends.,周太祖郭威，字文仲，小名“郭雀儿”，籍贯邢州尧山。五代时期后周开国皇帝。,,郭威,Guo Wei,zh:中国历史年表
-china,950,后汉(947-950)亡,,,,,,zh:隋唐五代十国历史年表
+china,950,后汉(947-950)亡,The Later Han falls,,,,,zh:隋唐五代十国历史年表
 europe,950,威塞克斯王国吞并诺森布里亚王国，英格兰完成统一。,,威塞克斯王国，或意译为西撒克逊王国，是中世纪英格兰七国时代位于大不列颠南部的一个盎格鲁撒克逊王国。于公元519年建国，直到927年国王埃塞尔斯坦统一英格兰地区建立英格兰王国为止。,"The Kingdom of the West Saxons, also known as the Kingdom of Wessex, was an Anglo-Saxon kingdom in the south of Great Britain, from around 519 until around 927.",威塞克斯王國,Wessex,zh:世界史年表 (1世纪-10世纪)
 latin_america,950,托尔特克,Toltec empire,托尔特克人以图拉为中心统治墨西哥中部。,The Toltecs dominate central Mexico from Tula.,托尔特克,Toltec,curated
 oceania,950,汤加首位有名可考的统治者阿霍埃伊图,First named ruler of Tonga: 'Aho'eitu,,,,,en:Timeline of Tongan history
@@ -1342,7 +1342,7 @@ south_asia,950,最古老的孟加拉语文献《恰尔雅之歌》开始写作,"
 central_asia,951,辽世宗被杀，辽穆宗即位,"Emperor Shizong of Liao is murdered by a relative and is succeeded by Yelü Jing, son of Emperor Taizong of Liao, who becomes Emperor Muzong of Liao",辽世宗耶律阮，中国辽朝第三位皇帝，在位4年。契丹迭剌部霞濑益石烈乡耶律里人，姓耶律，汉文名阮，契丹文名兀欲，他是大契丹国皇太子、人皇王、东丹国王、辽义宗文献皇帝耶律倍的长子、太祖耶律阿保机的长孙、太宗耶律德光之侄。,"Emperor Shizong of Liao, personal name Wuyu, sinicised name Yelü Ruan, was the third emperor of the Khitan-led Liao dynasty of China. He was the son of Yelü Bei, the eldest son of Abaoji, the founder of the Liao dynasty.",辽世宗,Emperor Shizong of Liao,en:Timeline of Mongolian history
 china,951,南唐将领边镐率军攻楚，占领长沙，楚灭亡。马殷旧将刘言起兵击败南唐军，继续据有楚地。,Southern Tang conquers Chu.,,,,,zh:中国历史年表
 china,951,后周太祖郭威即位,Emperor Taizu of Later Zhou (Guo Wei) ascends the throne,周太祖郭威，字文仲，小名“郭雀儿”，籍贯邢州尧山。五代时期后周开国皇帝。,,郭威,Guo Wei,zh:隋唐五代十国历史年表
-china,951,北汉立(951-979),,,,北汉,Northern Han,zh:隋唐五代十国历史年表
+china,951,北汉立(951-979),Northern Han is founded,,,北汉,Northern Han,zh:隋唐五代十国历史年表
 china,951,辽穆宗耶律璟即位,Emperor Muzong of Liao (Yelü Jing) ascends the throne,,,,,zh:宋辽金夏历史年表
 china,952,王进逵杀刘言，控制楚地。,Wang Jinkui kills Liu Yan and controls Chu.,王逵，一作王进逵，朗州武陵县人，五代时期曾任武平军节度使。本为静江军士卒，于南楚马希萼在位时任静江军指挥使。,,王逵,,zh:中国历史年表
 europe,952,－ 君士坦丁七世创作《君士坦丁致其子罗曼努斯》，即《论帝国管理》。,,,,君士坦丁七世,Constantine VII,zh:古罗马历史年表
@@ -1354,21 +1354,21 @@ china,955,部将潘叔嗣杀王进逵。潭州军府事周行逢进军朗州杀�
 europe,955,莱希河战役,Battle of Lechfeld,奥托一世击败马扎尔人。,Otto I defeats the Magyars.,莱希菲尔德之战,Battle of Lechfeld,curated
 europe,955,－ 基辅的奥莉加前往君士坦丁堡受洗。,,,"Olga was a regent of Kievan Rus' for her son Sviatoslav from 945 until 957. Following her baptism, Olga took the name Elenа.",基辅的奥莉加,Olga of Kiev,zh:古罗马历史年表
 europe,957,－ 尼基弗鲁斯二世夺取潘菲利亚的阿达塔。,,,,尼基弗鲁斯二世,Nikephoros II Phokas,zh:古罗马历史年表
-china,958,后周行均田法,,,,,,zh:隋唐五代十国历史年表
+china,958,后周行均田法,Later Zhou adopts the equal-field system,,,,,zh:隋唐五代十国历史年表
 europe,958,－ 约翰·库尔库阿斯夺取幼发拉底河河畔的萨姆萨特。,,,,约翰·库尔库阿斯,John Kourkouas,zh:古罗马历史年表
 china,959,后周恭帝柴宗训即位,Emperor Gong of Later Zhou (Chai Zongxun) ascends the throne,,,郭宗训,Guo Zongxun,zh:隋唐五代十国历史年表
 europe,959,－ 君士坦丁七世去世，其子罗曼努斯二世继位。,,,,君士坦丁七世,Constantine VII,zh:古罗马历史年表
 central_asia,960,赵匡胤陈桥兵变，建立宋朝,"Zhao Kuangyin declares himself Emperor Taizu of Song, replacing Later Zhou",宋太祖赵匡胤，祖籍涿郡，中国北宋开国皇帝。父亲为赵弘殷，母亲为杜氏。,"Emperor Taizu of Song, personal name Zhao Kuangyin, courtesy name Yuanlang, was the founding emperor of the Song dynasty of China. He reigned from 960 until his death in 976.",赵匡胤,Emperor Taizu of Song,en:Timeline of Mongolian history
 china,960,北宋建立,Song dynasty founded,赵匡胤发动陈桥兵变，建立宋朝。,Zhao Kuangyin seizes power in the Chenqiao Mutiny and founds the Song.,陈桥兵变,Chenqiao mutiny,curated
-china,960,后周(951-960)亡，五代(907-960)结束,,,,,,zh:隋唐五代十国历史年表
-china,960,南平(荆南)亡,,,,,,zh:隋唐五代十国历史年表
-china,960,建隆 太祖(赵匡胤，927-976)即位,,,,,,zh:宋辽金夏历史年表
+china,960,后周(951-960)亡，五代(907-960)结束,The Later Zhou falls; the Five Dynasties end,,,,,zh:隋唐五代十国历史年表
+china,960,南平(荆南)亡,Jingnan (Nanping) falls,,,,,zh:隋唐五代十国历史年表
+china,960,建隆 太祖(赵匡胤，927-976)即位,Zhao Kuangyin (Emperor Taizu of Song) ascends the throne,,,,,zh:宋辽金夏历史年表
 china,960,北宋和南宋一共统治中国319年,,,,,,zh:中世纪年表
 europe,960,－ 尼基弗鲁斯二世率军登陆克里特岛，在深入内陆时被克里特埃米尔国军队击败。,,,,尼基弗鲁斯二世,Nikephoros II Phokas,zh:古罗马历史年表
 europe,960,尼基弗鲁斯二世之弟小利奥·福卡斯击败阿勒颇埃米尔赛义夫·达夫拉的入侵部队。,,,,尼基弗鲁斯二世,Nikephoros II Phokas,zh:古罗马历史年表
 west_asia,960,推罗王子阿拉卡宣布脱离阿拔斯独立,Prince 'Allaqa of Tyre proclaimed his independence from the Abbasids and coined money in his own name,,,,,en:Timeline of Lebanese history
 china,961,杯酒释兵权,Wine cup reform,宋太祖以杯酒释兵权，收回将领兵权。,Emperor Taizu persuades his generals to give up their commands.,赵匡胤,Emperor Taizu of Song,curated
-china,961,南唐(937-975)|后主(李煜，937-978)即位,,,,李煜,Li Yu (Southern Tang),zh:隋唐五代十国历史年表
+china,961,南唐(937-975)|后主(李煜，937-978)即位,Southern Tang,,,李煜,Li Yu (Southern Tang),zh:隋唐五代十国历史年表
 europe,961,－ 尼基弗鲁斯二世攻克伊拉克利翁，克里特埃米尔国灭亡。,,,,尼基弗鲁斯二世,Nikephoros II Phokas,zh:古罗马历史年表
 west_asia,961,阿肖特三世迁都阿尼，“千教堂之城”,"King Ashot III (953–977) transfers the capital from Kars to Ani, which came to be considered the ""City of a 1001 Churches"" which rivaled other metropolises like Baghdad and Constantinople",,"Ashot III was a king of Armenia, ruling the medieval kingdom of Bagratid Armenia from 952/53–77.",,Ashot III of Armenia,en:Timeline of Armenian history
 china,962,周行逢死，子周保权继位，部将张文表起兵反叛，兵败被杀。宋发兵攻占潭州。,Song takes Tanzhou after unrest in Chu.,周保权，朗州武陵县人，五代十国末期曾任武平军节度使，为周行逢之子，周行逢任武平军节度使时，以其为节度副使。,,周保權,,zh:中国历史年表
@@ -1431,11 +1431,11 @@ south_asia,977,伽色尼的苏布克提金屡败印度沙希的贾亚帕拉,Sabu
 south_asia,977,斯里兰卡南端可见日全食,Total solar eclipse visible over the southern tip of Sri Lanka during the reign of Sena V,,"Sena V was King of Anuradhapura in the 10th century, whose reign lasted from 991 to 1001. He succeeded his father Mahinda IV as King of Anuradhapura and was succeeded by his brother Mahinda V.",,Sena V,en:Timeline of Sri Lankan history
 west_asia,977,法蒂玛哈里发攻占拉姆拉,Fatimid Caliph Abu Mansoor Nizar al-Aziz Billah conquered Ramla,法蒂玛哈里发国或法蒂玛王朝，，中国古代称绿衣大食，是909年至1171年间位于北非的一个什叶派哈里发国，得名于伊斯兰教创立者穆罕默德之女法蒂玛。,"The Fatimid Caliphate, also known as the Fatimid Empire, was a caliphate that existed from the tenth to the twelfth centuries CE under the rule of the Fatimids, an Isma'ili Shi'a dynasty.",法蒂玛哈里发国,Fatimid Caliphate,en:Timeline of Syrian history
 china,978,钱俶降宋，吴越亡。,Qian Chu submits to Song; Wuyue ends.,,,,,zh:中国历史年表
-china,978,吴越王钱俶降宋，吴越亡,,吴越忠懿王钱俶，原名钱弘俶，因犯宋宣祖赵弘殷名讳，入宋后避讳，只称钱俶。字文德，小字虎子，五代十国时期吴越国文穆王钱元瓘第九子，吴越最后一位国王。,,钱俶,Qian Chu,zh:隋唐五代十国历史年表
+china,978,吴越王钱俶降宋，吴越亡,Qian Chu of Wuyue surrenders to Song; Wuyue ends,吴越忠懿王钱俶，原名钱弘俶，因犯宋宣祖赵弘殷名讳，入宋后避讳，只称钱俶。字文德，小字虎子，五代十国时期吴越国文穆王钱元瓘第九子，吴越最后一位国王。,,钱俶,Qian Chu,zh:隋唐五代十国历史年表
 central_asia,979,宋灭北汉，辽军援救失败,Liao dynasty attempts to assist Northern Han in repelling Song dynasty but is defeated at the Battle of Gaoliang River,辽朝，国号大辽，契丹文又称大契丹国，是中国历史上由契丹人在中国北方建立的王朝，国祚210年。后蒙古语用“契丹”一词泛称中国北方，时至今日，一些语言犹称中国为“契丹”。,"The Liao dynasty, also known as the Khitan State, officially the Great Liao, was a Khitan-led imperial dynasty of China and empire ruled by the Yelü clan that existed between 916 and 1125.",辽朝,Liao dynasty,en:Timeline of Mongolian history
 china,979,北宋统一,Song reunifies China proper,宋灭北汉，完成统一。,"Song conquers Northern Han, completing reunification.",北汉,Northern Han,curated
 china,979,宋灭北汉。宋太宗起兵伐辽，败于高梁河之战。,Song conquers Northern Han but is defeated by Liao at the Gaoliang River.,,,,,zh:中国历史年表
-china,979,十国(902-979)结束,,,,,,zh:隋唐五代十国历史年表
+china,979,十国(902-979)结束,The Ten Kingdoms period ends,,,,,zh:隋唐五代十国历史年表
 europe,979,－ 小巴尔达斯·福卡斯在决斗中重伤巴尔达斯·斯科莱鲁。,,,,,,zh:古罗马历史年表
 europe,979,巴尔达斯·斯科莱鲁逃往巴格达。,,,,,,zh:古罗马历史年表
 southeast_asia,979,丁部领与太子丁琏遇刺,Emperor Đinh Bộ Lĩnh of Đại Cồ Việt was assassinated along with his crown prince Đinh Liễn by a minor palace official,丁先皇是越南朝代丁朝的缔造者，968年至979年在位。名丁部领，一说名为丁桓，又作丁环，部领二字本为其官爵。,"Đinh Bộ Lĩnh, real name allegedly Đinh Hoàn, was the founding emperor of the short-lived Đinh dynasty of Vietnam, after unifying the country. He was a significant figure in the establishment of Vietnamese independence and political unity in the 10th century.",丁部領,Đinh Bộ Lĩnh,en:Timeline of Vietnamese history
@@ -1452,8 +1452,8 @@ southeast_asia,981,《南国山河》诗宣示越南主权,"Nam quốc sơn hà,
 southeast_asia,982,大瞿越攻陷占婆都城因陀罗补罗,Đại Cồ Việt forces sacked the Champa capital Indrapura,占婆，又称占波，是占族人于今越南中部地区建立的古国。该地在中国东汉时期属交州。,Champa was a collection of independent Cham polities that extended across the coast of what is present-day central and southern Vietnam from approximately 2nd century CE until 1832.,占婆,Champa,en:Timeline of Vietnamese history
 central_asia,983,辽改国号为契丹,The Liao dynasty reverts to calling itself the Khitans,辽朝，国号大辽，契丹文又称大契丹国，是中国历史上由契丹人在中国北方建立的王朝，国祚210年。后蒙古语用“契丹”一词泛称中国北方，时至今日，一些语言犹称中国为“契丹”。,"The Liao dynasty, also known as the Khitan State, officially the Great Liao, was a Khitan-led imperial dynasty of China and empire ruled by the Yelü clan that existed between 916 and 1125.",辽朝,Liao dynasty,en:Timeline of Mongolian history
 china,983,大辽改国号回“契丹”。,Liao reverts to the name Khitan.,,,,,zh:中国历史年表
-china,983,统和 复改国号契丹,,,,,,zh:宋辽金夏历史年表
-china,984,王延德(939- 1006)着《高昌行记》,,,,王延德,,zh:宋辽金夏历史年表
+china,983,统和 复改国号契丹,The Liao readopt the dynastic name Khitan,,,,,zh:宋辽金夏历史年表
+china,984,王延德(939- 1006)着《高昌行记》,Wang Yande writes his Record of a Journey to Gaochang,,,王延德,,zh:宋辽金夏历史年表
 europe,984,－ 对立教宗波尼法爵七世在罗马帝国的帮助下推翻教宗若望十四世重新掌控教宗之位。,,,,波尼法爵七世,Antipope Boniface VII,zh:古罗马历史年表
 southeast_asia,984,缅文最早证据（据18世纪重刻碑文）,Earliest evidence of Burmese alphabet (according to an 18th-century recast stone inscription),缅文是一种婆罗米系文字，主要用来书写缅甸语。由孟文或骠文改造而成。,"The Burmese alphabet is an abugida used for writing Burmese, based on the Mon–Burmese script. It is ultimately adapted from a Brahmic script, either the Kadamba or Pallava alphabet of South India.",缅文,Burmese alphabet,en:Timeline of Burmese history
 europe,985,－ 巴西尔二世逮捕内廷总管巴西尔·拉卡潘努斯并将其流放。,,,"Basil II Porphyrogenitus, given the epithet The Bulgar-Slayer, was the senior Byzantine emperor from 976 to 1025. He and his brother Constantine VIII were crowned before their father Romanos II died in 963, but they were too young to rule.",巴西尔二世,Basil II,zh:古罗马历史年表
@@ -1474,7 +1474,7 @@ europe,988,罗斯受洗,Christianisation of Kievan Rus',弗拉基米尔大公使
 europe,988,－ 瓦兰吉卫队正式组建。,,,,瓦良格卫队,Varangian Guard,zh:古罗马历史年表
 europe,988,基辅大公弗拉基米尔一世受洗，基督教（东正教）传入基辅罗斯大公国（现今的乌俄与白俄）。,,,,,,zh:世界史年表 (1世纪-10世纪)
 japan,988,尾张国郡司及农民等控诉国司藤原无命违法。,,,,尾張國,Owari Province,zh:日本历史年表
-china,989,隐士陈抟(-989)逝，主儒道融合,,,,陈抟,Chen Tuan,zh:宋辽金夏历史年表
+china,989,隐士陈抟(-989)逝，主儒道融合,"Death of the hermit Chen Tuan, who blended Confucianism and Daoism",,,陈抟,Chen Tuan,zh:宋辽金夏历史年表
 europe,989,天主教会第一次采取手段制止私下战争，也是中世纪欧洲第一次用非暴力手段控制欧洲社会,,天主教会的正式名称为公教会，宗派称为公教，通称天主教，是基督教信仰人数最多的宗派或教会，与东正教、新教并列为基督教三大分支。该教会以罗马主教——教宗为领袖，故又称罗马天主教、罗马公教。,,天主教,Catholicism,zh:中世纪年表
 europe,989,－ 巴西尔二世与君士坦丁八世出征，小巴尔达斯·福卡斯战死。,,,"Basil II Porphyrogenitus, given the epithet The Bulgar-Slayer, was the senior Byzantine emperor from 976 to 1025. He and his brother Constantine VIII were crowned before their father Romanos II died in 963, but they were too young to rule.",巴西尔二世,Basil II,zh:古罗马历史年表
 europe,989,巴尔达斯·斯科莱鲁向巴西尔二世臣服。,,,"Basil II Porphyrogenitus, given the epithet The Bulgar-Slayer, was the senior Byzantine emperor from 976 to 1025. He and his brother Constantine VIII were crowned before their father Romanos II died in 963, but they were too young to rule.",巴西尔二世,Basil II,zh:古罗马历史年表
@@ -1491,7 +1491,7 @@ south_asia,993,朱罗王朝入侵斯里兰卡,Coļas invade Sri Lanka,,,,,en:Tim
 europe,994,－ 阿勒颇附近的罗马军队被法蒂玛王朝歼灭。,,,,,,zh:古罗马历史年表
 west_asia,994,哈姆丹王朝统治叙利亚,The Hamdanid dynasty came to power over Syria,哈姆丹王朝是上美索不达米亚地区历史上的一个朝代，属于伊斯兰教什叶派的政权，存在于890年至1004年。是阿拔斯王朝的从属国。,The Hamdanid dynasty was a Shia Muslim Arab dynasty that ruled Upper Mesopotamia and Syria. They descended from the ancient Banu Taghlib tribe of Mesopotamia and Arabia.,哈姆丹王朝,Hamdanid dynasty,en:Timeline of Syrian history
 europe,995,－ 巴西尔二世出征叙利亚，解救阿勒颇。,,,"Basil II Porphyrogenitus, given the epithet The Bulgar-Slayer, was the senior Byzantine emperor from 976 to 1025. He and his brother Constantine VIII were crowned before their father Romanos II died in 963, but they were too young to rule.",巴西尔二世,Basil II,zh:古罗马历史年表
-china,996,《太平御览》问世,,,,太平御览,Taiping Yulan,zh:宋辽金夏历史年表
+china,996,《太平御览》问世,The Taiping Yulan encyclopedia is completed,,,太平御览,Taiping Yulan,zh:宋辽金夏历史年表
 europe,996,－ 巴西尔二世颁布法令，要求一切地产的所有权回归罗曼努斯一世执政时的情况。,,,"Basil II Porphyrogenitus, given the epithet The Bulgar-Slayer, was the senior Byzantine emperor from 976 to 1025. He and his brother Constantine VIII were crowned before their father Romanos II died in 963, but they were too young to rule.",巴西尔二世,Basil II,zh:古罗马历史年表
 europe,996,奥托三世派使团前往君士坦丁堡求婚。,,,,,,zh:古罗马历史年表
 europe,996,保加利亚的萨缪尔伏击并杀死了塞萨洛尼基的主官，一路向南劫掠直到科林斯。,,,,保加利亚的萨穆伊尔,Samuel of Bulgaria,zh:古罗马历史年表

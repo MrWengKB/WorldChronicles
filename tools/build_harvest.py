@@ -11,7 +11,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 R = lambda p: json.load(open(f'{here}/{p}', encoding='utf8'))
 
 # ---- translations
-tr_en, tr_zh, tr_region, tr_year = {}, {}, {}, {}
+tr_en, tr_zh, tr_region, tr_year, tr_year_zh = {}, {}, {}, {}, {}
 for f in sorted(glob.glob(f'{here}/tr/*.txt')):
     for line in open(f, encoding='utf8'):
         line = line.rstrip('\n')
@@ -24,6 +24,8 @@ for f in sorted(glob.glob(f'{here}/tr/*.txt')):
         elif p[0].isdigit():
             if len(p) >= 3 and re.fullmatch(r'[a-z_]+', p[1]):
                 tr_region[int(p[0])] = p[1]
+            if len(p) >= 3 and re.fullmatch(r'@-?\d+', p[1]):
+                tr_year_zh[int(p[0])] = int(p[1][1:])
             tr_en[int(p[0])] = p[-1].strip()
 
 def first_sents(text, n, cap, zh):
@@ -114,6 +116,7 @@ def tidy_zh(t):
     t = re.sub(r'^[，、；。]+', '', t)
     return t.strip()
 junk_count = 0
+need_en = []
 
 rows = []
 # ---- zh timelines
@@ -130,7 +133,7 @@ for e in E:
         region = tr_region.get(e['i']) or classify(e['t'], (o or {}).get('zd', ''), (o or {}).get('ed', ''), (o or {}).get('ex', '')[:300])
         if not region:
             skipped['world_unclassified'] += 1; continue
-    y = e['y']
+    y = tr_year_zh.get(e['i'], e['y'])
     k = (region, y, e['t'])
     if k in seen or (wzh and near(cur_zh, (region, wzh), y)) or name_dup(region, y, e['t']):
         skipped['dup'] += 1; continue
@@ -146,6 +149,7 @@ for e in E:
         ny, nz, ne = EMP[(y, m.group(1).lstrip('元'))]
         if ny: y = ny
     rows.append([region, y, nz, ne, dz, de, wzh, wen, 'zh:' + e['src']])
+    if not ne: need_en.append((e['i'], e['r'], y, nz))
 
 # ---- en timelines
 EN = R('raw/en_clean.json'); LE = R('raw/en_links.json') if os.path.exists(f'{here}/raw/en_links.json') else {}
@@ -184,3 +188,8 @@ with open(f'{here}/harvest/harvest.tsv', 'w', encoding='utf8') as fh:
         fh.write('\t'.join(str(x).replace('\t', ' ').replace('\n', ' ') for x in r) + '\n')
 print('junk zh rows dropped', junk_count); print(len(rows), 'harvested rows', skipped, 'zh->en translated', sum(1 for r in rows if r[3] and r[8].startswith('zh')),
       'en->zh translated', sum(1 for r in rows if r[2] and r[8].startswith('en')))
+
+import os
+if os.environ.get('NEED_EN'):
+    with open(os.environ['NEED_EN'], 'w', encoding='utf-8') as fh:
+        for i, r, y, t in need_en: fh.write(f'{i}|{r}|{y}|{t}\n')
