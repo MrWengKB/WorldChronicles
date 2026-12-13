@@ -93,6 +93,27 @@ def clean_zh(t):
 
 PLACE_EN = re.compile(r'^[^.]{0,200}?\b(is|was) (a|an|the)( \w+){0,4} (country|city|town|village|state|province|region|island|archipelago|river|lake|mountain|district|municipality|county|capital|port|peninsula|sea|ocean|continent|nation|territory|prefecture|commune|suburb|neighbourhood|neighborhood)\b')
 PLACE_ZH = re.compile(r'^[^。]{0,80}?(是[^。]{0,30}(国家|城市|首都|首府|省份|行政区|岛屿|群岛|河流|湖泊|山脉|地区|半岛|大洲|海域|港口|县|市|省|州|邦|区)[，。、]|位于[^。]{0,40}(国家|城市|岛))')
+BROAD_EN = re.compile(r'^[^.]{0,200}?\b(is|was|were|are) (a|an|the) (?:(?!of\b|in\b|for\b|and\b)[\w-]+ ){0,3}(civili[sz]ation|empire|kingdom|dynasty|period|era|culture|republic|polity|caliphate|sultanate|khanate|confederation|confederacy|people|ethnic group|state|region|monarchy|principality|duchy|realm)\b')
+BROAD_ZH = re.compile(r'^[^。]{0,60}?是[^。，、]{0,16}(文明|帝国|王国|王朝|朝代|时期|时代|文化|共和国|政权|哈里发国|苏丹国|汗国|民族|国家|地区|公国)[，。）]')
+POLITY_EVT_ZH = re.compile(r'兴盛|出现|形成|称帝|国号|史称|即位|建立|建国|灭亡|成立|统一|分裂|灭|亡|开始|结束|时期|时代|兴起|衰落|独立|崩溃|瓦解|改国号|定都|迁都')
+POLITY_EVT_EN = re.compile(r'\b(flourish\w*|emerge\w*|develop\w*|arriv\w*|migrat\w*|found|founds|foundation|founded|establish\w*|fall|falls|fell|collapse\w*|ends?|ended|begins?|beginning|began|starts?|started|rises?|rose|declines?|unif\w+|splits?|independen\w+|dynasty|era|period|culture|civili[sz]ation)\b', re.I)
+ROLE_ZH = re.compile(r'^[一-鿿·]{1,8}?(数学家|哲学家|思想家|科学家|历史学家|史学家|剧作家|诗人|作家|画家|艺术家|雕刻家|学者|医生|医学家|天文学家|僧人|高僧|政治家|将领|将军|统治者|国王|皇帝|女王|王子|公主|苏丹|哈里发|商人|探险家|传教士|音乐家|作曲家|建筑师|发明家|教育家|军事家|旅行家)')
+def broad_off_topic(text, ex, zx, zh, title='', anchor=''):
+    # the first link points at a whole polity/civilisation/era while the event is about something more specific
+    if not ((ex and BROAD_EN.search(ex[:300])) or (zx and BROAD_ZH.search(zx[:120]))): return False
+    core = re.sub(r'[（(][^）)]*[）)]', '', text).lstrip('－— ')
+    t0 = re.sub(r'\s*[（(].*', '', title)
+    if re.search(r'(之战|之戰|战役|戰役|之乱|之亂|事件|条约|條約|运动|運動|会议|會議|起义|起義|革命|战争|戰爭|政变|政變)$', t0): return False
+    if re.search(r'\b(War|Battle|Revolt|Rebellion|Treaty|Massacre|Uprising|Revolution|Crisis|Incident|Siege|Conquest|Invasion|Movement)s?\b', t0): return False
+    if not zh and t0 and t0.lower() in core.lower(): return False
+    if zh:
+        if ROLE_ZH.match(core): return True          # "古希腊数学家毕达哥拉斯…" – the polity only qualifies the subject
+        starts = core[:1] and core[:1] in (title[:1], anchor[:1])
+        return len(core) > 14 and not starts and not POLITY_EVT_ZH.search(core)
+    tw = re.sub(r'\s*\(.*', '', title).split()
+    starts = bool(tw) and tw[0].lower() in [w.lower() for w in core.split()[:3]]
+    return len(core) > 45 and not starts and not POLITY_EVT_EN.search(core)
+
 def is_place(ex, zx):
     return bool((ex and PLACE_EN.search(ex)) or (zx and PLACE_ZH.search(zx)))
 
@@ -122,6 +143,8 @@ def tidy_zh(t):
     t = re.sub(r'^[（(][^）)]{0,30}年[^）)]{0,20}[）)][：:]\s*', '', t)   # leading era label "（清康熙32年）："
     return t.strip()
 junk_count = 0
+broad_count = 0
+BROAD_LOG = []
 need_en = []
 
 rows = []
@@ -132,6 +155,8 @@ skipped = {'world_unclassified': 0, 'dup': 0}
 for e in E:
     o = L.get(e['z']) if e.get('z') else None
     ok = o and o.get('c') and not o.get('dis') and not is_place(o.get('ex', ''), o.get('zx', ''))
+    if ok and broad_off_topic(e['t'], o.get('ex', ''), o.get('zx', ''), True, o['c'], e.get('z') or ''):
+        ok = False; broad_count += 1; BROAD_LOG.append(e['t'][:60] + ' -> ' + o['c'])
     wzh = o['c'] if ok else ''
     wen = (o.get('en') or '') if ok and not o.get('endis') else ''
     region = e['r']
@@ -176,6 +201,8 @@ for e in EN:
         if m and 0 < abs(int(m.group(1)) - e['y']) <= 10 and e['y'] > 0:
             e['y'] = int(m.group(1)); break
     ok = o and o.get('c') and not o.get('dis') and not is_place(o.get('ex', ''), ((o.get('zx') or {}).get('zx', '')))
+    if ok and broad_off_topic(e['t'], o.get('ex', ''), (o.get('zx') or {}).get('zx', ''), False, o['c']):
+        ok = False; broad_count += 1; BROAD_LOG.append(e['t'][:60] + ' -> ' + o['c'])
     wen = o['c'] if ok else ''
     z = (o.get('zh') or '') if ok else ''
     zo = (o.get('zx') or {}) if ok else {}
@@ -193,6 +220,7 @@ os.makedirs(f'{here}/harvest', exist_ok=True)
 with open(f'{here}/harvest/harvest.tsv', 'w', encoding='utf8') as fh:
     for r in rows:
         fh.write('\t'.join(str(x).replace('\t', ' ').replace('\n', ' ') for x in r) + '\n')
+print('off-topic broad links removed', broad_count); open('/tmp/broad.txt','w').write('\n'.join(BROAD_LOG))
 print('junk zh rows dropped', junk_count); print(len(rows), 'harvested rows', skipped, 'zh->en translated', sum(1 for r in rows if r[3] and r[8].startswith('zh')),
       'en->zh translated', sum(1 for r in rows if r[2] and r[8].startswith('en')))
 

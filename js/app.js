@@ -257,7 +257,7 @@
     $('popTitle').textContent = ev.name[L] || ev.name[O];
     const yr = (ev.year < -1000 ? t('approx') + (L === 'en' ? ' ' : '') : '') + fmtYear(ev.year);
     $('popMeta').textContent = `${yr} · ${rName(ev.region)}`;
-    $('popDesc').textContent = ev.desc[L] || ev.desc[O];
+    $('popDesc').textContent = ev.desc[L] || '';   // never show a summary in the other language
     const link = $('popLink');
     if (ev.wiki[L]) { link.href = wikiUrl(L, ev.wiki[L]); link.textContent = t('wiki'); link.hidden = false; }
     else if (ev.wiki[O]) { link.href = wikiUrl(O, ev.wiki[O]); link.textContent = t('wikiOther'); link.hidden = false; }
