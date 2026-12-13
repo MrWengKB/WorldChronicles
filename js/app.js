@@ -41,16 +41,28 @@
   };
 
   // ---------- state ----------
+  // Column order: all regions, the first N are shown (N depends on screen width).
+  const DEFAULT_ORDER = ['china', 'europe', 'west_asia', 'japan', 'south_asia', 'north_america',
+    'africa', 'latin_america', 'southeast_asia', 'central_asia', 'oceania'];
+  function makeOrder(pref) {
+    const first = Array.isArray(pref) ? pref.filter((c, i) => REGION_BY_ID[c] && pref.indexOf(c) === i) : [];
+    return first.concat(DEFAULT_ORDER.filter(c => !first.includes(c)));
+  }
+  function colCount() {
+    const w = window.innerWidth;
+    return w >= 1500 ? 7 : w >= 1250 ? 6 : w >= 1000 ? 5 : w >= 700 ? 4 : 3;
+  }
   const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } })();
   const state = {
     lang: saved.lang === 'en' ? 'en' : 'zh',
-    cols: Array.isArray(saved.cols) && saved.cols.length === 3 && saved.cols.every(c => REGION_BY_ID[c]) &&
-      new Set(saved.cols).size === 3 ? saved.cols : ['china', 'europe', 'west_asia'],
+    order: makeOrder(saved.order || saved.cols),
     start: saved.start ?? null,
     end: saved.end ?? null,
     page: 1,
   };
-  const save = () => localStorage.setItem(STORE, JSON.stringify({ lang: state.lang, cols: state.cols, start: state.start, end: state.end }));
+  let nCols = colCount();
+  const visCols = () => state.order.slice(0, nCols);
+  const save = () => localStorage.setItem(STORE, JSON.stringify({ lang: state.lang, order: state.order, start: state.start, end: state.end }));
 
   let rows = [];        // [{key, from, to, approx, cells:{region:[ev]}}]
   let totalEvents = 0;
@@ -167,19 +179,19 @@
 
   function renderRegionBar() {
     const bar = $('regionBar');
-    bar.innerHTML = state.cols.map(id => `<button type="button" class="chip on" data-col="${id}">${esc(rName(id))}</button>`).join('') +
+    bar.innerHTML = visCols().map(id => `<button type="button" class="chip on" data-col="${id}">${esc(rName(id))}</button>`).join('') +
       `<button type="button" class="chip more" id="moreBtn">${esc(t('more'))}</button>`;
   }
 
   function renderTable() {
     $('headRow').innerHTML = `<th class="ycol">${esc(t('year'))}</th>` +
-      state.cols.map(id => `<th>${esc(rName(id))}</th>`).join('');
+      visCols().map(id => `<th>${esc(rName(id))}</th>`).join('');
     const vis = visibleRows();
     const pages = Math.max(1, Math.ceil(vis.length / PAGE_SIZE));
     state.page = Math.min(Math.max(1, state.page), pages);
     const slice = vis.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
     $('body').innerHTML = slice.map(r => {
-      const cells = state.cols.map(id => {
+      const cells = visCols().map(id => {
         const evs = r.cells[id] || [];
         return `<td>${evs.map(ev => `<button type="button" class="ev" data-k="${r.key}" data-r="${id}" data-i="${evs.indexOf(ev)}">${esc(ev.name[state.lang] || ev.name.zh || ev.name.en)}</button>`).join('')}</td>`;
       }).join('');
@@ -229,12 +241,12 @@
     const body = $('moreBody');
     $('moreTitle').textContent = t('moreTitle');
     if (!pending) {
-      const others = REGIONS.filter(r => !state.cols.includes(r.id));
+      const others = REGIONS.filter(r => !visCols().includes(r.id));
       body.innerHTML = `<p class="more-hint">${esc(t('pickHint'))}</p><div class="more-list">` +
         others.map(r => `<button type="button" class="chip" data-pick="${r.id}">${esc(r[state.lang])}</button>`).join('') + '</div>';
     } else {
       body.innerHTML = `<p class="more-hint">${esc(t('replaceHint', rName(pending)))}</p><div class="more-list">` +
-        state.cols.map((id, i) => `<button type="button" class="chip on" data-replace="${i}" data-with="${pending}">${esc(rName(id))}</button>`).join('') + '</div>';
+        visCols().map((id, i) => `<button type="button" class="chip on" data-replace="${i}" data-with="${pending}">${esc(rName(id))}</button>`).join('') + '</div>';
     }
     openSheet($('moreMenu'));
   }
@@ -254,7 +266,8 @@
       if (pick) { showMore(pick.dataset.pick); return; }
       const rep = e.target.closest('[data-replace]');
       if (rep) {
-        state.cols[+rep.dataset.replace] = rep.dataset.with;
+        const o = state.order, a = +rep.dataset.replace, b = o.indexOf(rep.dataset.with);
+        [o[a], o[b]] = [o[b], o[a]];
         save(); closeSheets(); renderRegionBar(); renderTable();
       }
     });
@@ -273,6 +286,10 @@
     document.querySelectorAll('.sheet').forEach(s => s.addEventListener('click', e => {
       if (e.target === s || e.target.closest('[data-close]')) closeSheets();
     }));
+    window.addEventListener('resize', () => {
+      const n = colCount();
+      if (n !== nCols) { nCols = n; renderRegionBar(); if (rows.length) renderTable(); }
+    });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheets(); });
   }
   function scrollTop() { document.querySelector('.table-wrap').scrollIntoView({ block: 'start', behavior: 'smooth' }); }

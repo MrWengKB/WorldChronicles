@@ -38,6 +38,17 @@ for region, names in PAGES.items():
             links = [l for l in e['l'] if l and not re.match(r'^\d', l)]
             prim = next((l for l in links if STRONG.search(l)), links[0] if links else None)
             out.append({'r': region, 'y': y, 't': s, 'p': prim, 'src': page})
+# sign fix: a positive year sandwiched between BCE years in the same page is BCE
+k = 1
+while k < len(out) - 1:
+    if out[k]['y'] > 0 and out[k - 1]['y'] < 0:
+        j = k
+        while j < len(out) and out[j]['y'] > 0 and out[j]['src'] == out[k]['src'] and j - k < 4: j += 1
+        if j < len(out) and j - k <= 3 and out[j]['y'] < 0 and out[j]['src'] == out[k - 1]['src'] == out[k]['src']:
+            for m in range(k, j): out[m]['y'] = -out[m]['y']
+        k = j if j > k else k + 1
+    else:
+        k += 1
 # dedupe same region/year/text
 seen = set(); res = []
 for e in out:

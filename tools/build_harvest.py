@@ -1,0 +1,150 @@
+"""Turn raw harvested timeline entries into harvest/*.tsv rows for build.py.
+
+Inputs: raw/zh_entries.json + raw/zh_links.json (Chinese Wikipedia timelines),
+        raw/en_clean.json + raw/en_links.json (English Wikipedia timelines),
+        tr/*.txt translations ("i|text" for zh->en, "e<i>|text" for en->zh,
+        optional "i|region|text" to set the region of a world-history entry).
+"""
+import json, glob, os, re, csv
+here = os.path.dirname(os.path.abspath(__file__))
+R = lambda p: json.load(open(f'{here}/{p}', encoding='utf8'))
+
+# ---- translations
+tr_en, tr_zh, tr_region = {}, {}, {}
+for f in sorted(glob.glob(f'{here}/tr/*.txt')):
+    for line in open(f, encoding='utf8'):
+        line = line.rstrip('\n')
+        if '|' not in line: continue
+        p = line.split('|')
+        if p[0].startswith('e'):
+            tr_zh[int(p[0][1:])] = p[-1].strip()
+        elif p[0].isdigit():
+            if len(p) >= 3 and re.fullmatch(r'[a-z_]+', p[1]):
+                tr_region[int(p[0])] = p[1]
+            tr_en[int(p[0])] = p[-1].strip()
+
+def first_sents(text, n, cap, zh):
+    text = re.sub(r'\s+', ' ' if not zh else '', (text or '').strip()) if zh else re.sub(r'\s+', ' ', (text or '').strip())
+    text = re.sub(r'（[^（）]*）|\([^()]*\)', '', text) if zh else re.sub(r' ?\([^()]*\)', '', text)
+    parts = re.split(r'(?<=[。！？])' if zh else r'(?<=[.!?])\s+(?=[A-Z])', text)
+    out = ''
+    for s in parts[:n]:
+        if out and len(out) + len(s) > cap: break
+        out += s if zh else (' ' if out else '') + s
+    if len(out) > cap:
+        out = out[:cap - 1] + '…'
+    return out.strip()
+
+# ---- curated rows (for dedupe)
+cur = []
+with open(f'{here}/../data/events.csv', encoding='utf8') as fh:
+    for r in csv.DictReader(fh):
+        if r['source'] == 'curated': cur.append(r)
+cur_zh = {}; cur_en = {}
+for r in cur:
+    y = int(r['year'])
+    if r['wiki_zh']: cur_zh.setdefault((r['region'], r['wiki_zh']), []).append(y)
+    if r['wiki_en']: cur_en.setdefault((r['region'], r['wiki_en']), []).append(y)
+cur_names = {}
+for r in cur:
+    if len(r['name_zh']) >= 3: cur_names.setdefault(r['region'], []).append((int(r['year']), r['name_zh'].rstrip('。')))
+def band(y): return y // 500 * 500 if y < -3000 else (y // 100 * 100 if y < -1000 else y)
+def name_dup(region, y, text):
+    return any(n in text and (abs(y - cy) <= 1 or band(y) == band(cy)) for cy, n in cur_names.get(region, []))
+near = lambda d, k, y: any(abs(y - x) <= 1 for x in d.get(k, []))
+
+# ---- region classifier for world-history entries
+KW = {
+ 'china': 'China|Chinese|清廷|清政府|清军|中华民国|民国|Qing|Ming dynasty|Tang dynasty|Song dynasty|Han dynasty|Mongol Yuan|Beijing|Taiwan|Hong Kong|中国|清朝|明朝|唐朝|宋朝|汉朝|元朝|北京|台湾|香港',
+ 'japan': 'Japan|Japanese|Tokyo|Edo|Kyoto|日本|江户|东京|京都',
+ 'south_asia': 'India|Indian|Pakistan|Bangladesh|Sri Lanka|Nepal|Mughal|Delhi|Bengal|印度|巴基斯坦|孟加拉|斯里兰卡|尼泊尔|莫卧儿',
+ 'southeast_asia': 'Vietnam|Thailand|Siam|Burma|Myanmar|Cambodia|Khmer|Laos|Malaysia|Malacca|Indonesia|Java|Philippines|Singapore|越南|泰国|暹罗|缅甸|柬埔寨|老挝|马来|印尼|印度尼西亚|爪哇|菲律宾|新加坡',
+ 'central_asia': 'Mongolia|Kazakh|Uzbek|Turkmen|Kyrgyz|Tajik|Afghanistan|Samarkand|Timur|蒙古|哈萨克|乌兹别克|土库曼|吉尔吉斯|塔吉克|阿富汗|撒马尔罕|帖木儿',
+ 'west_asia': 'Ottoman|Persia|Iran|Iraq|Syria|Israel|Palestin|Jerusalem|Arab|Caliphate|Turkey|Anatolia|Lebanon|Jordan|Saudi|Yemen|Babylon|Assyria|Mesopotamia|Baghdad|奥斯曼|波斯|伊朗|伊拉克|叙利亚|以色列|巴勒斯坦|耶路撒冷|阿拉伯|哈里发|土耳其|黎巴嫩|约旦|沙特|也门|巴比伦|亚述|美索不达米亚|巴格达',
+ 'africa': 'Africa|Egypt|Ethiopia|Nigeria|Congo|Kenya|Morocco|Algeria|Tunisia|Carthage|Sudan|Ghana|Mali|Zulu|Libya|非洲|埃及|埃塞俄比亚|尼日利亚|刚果|肯尼亚|摩洛哥|阿尔及利亚|突尼斯|迦太基|苏丹|加纳|马里|利比亚|南非',
+ 'north_america': 'United States|American|Canada|Washington|New York|美国|加拿大|华盛顿|纽约',
+ 'latin_america': 'Mexico|Brazil|Argentina|Peru|Chile|Colombia|Cuba|Haiti|Venezuela|Aztec|Inca|Maya|Bolivia|墨西哥|巴西|阿根廷|秘鲁|智利|哥伦比亚|古巴|海地|委内瑞拉|阿兹特克|印加|玛雅|玻利维亚',
+ 'oceania': 'Australia|New Zealand|Fiji|Tonga|Samoa|Hawaii|Papua|澳大利亚|澳洲|新西兰|斐济|汤加|萨摩亚|夏威夷',
+ 'europe': 'Europe|England|English|Britain|British|France|French|Germany|German|Italy|Italian|Spain|Spanish|Portugal|Russia|Russian|Poland|Austria|Habsburg|Holy Roman|Netherlands|Dutch|Sweden|Denmark|Norway|Greece|Greek|Rome|Roman|Byzantine|Pope|Papal|Hungary|Bohemia|Prussia|Soviet|Ireland|Scotland|欧洲|英格兰|英国|法国|法兰西|德国|德意志|意大利|西班牙|葡萄牙|俄罗斯|俄国|波兰|奥地利|哈布斯堡|神圣罗马|荷兰|瑞典|丹麦|挪威|希腊|罗马|拜占庭|教宗|教皇|匈牙利|波希米亚|普鲁士|苏联|爱尔兰|苏格兰',
+}
+KWR = {k: re.compile(v) for k, v in KW.items()}
+def classify(*texts):
+    best, score = None, 0
+    for i, t in enumerate(texts):
+        if not t: continue
+        w = 3 if i == 0 else 1
+        for k, rx in KWR.items():
+            n = len(rx.findall(t)) * w
+            if n > score: best, score = k, n
+        if best and i == 0: return best
+    return best
+
+def clean_zh(t):
+    t = re.sub(r'（(?:英语|英語|拉丁语|拉丁語|法语|法語|德语|德語|希腊语|希臘語|意大利语|西班牙语|葡萄牙语|俄语|阿拉伯语|波斯语|土耳其语|日语|日語|荷兰语)[：:][^（）]*）', '', t)
+    t = re.sub(r'\[\d+\]|\[注 ?\d+\]', '', t)
+    return t.strip()
+
+PLACE_EN = re.compile(r'^[^.]{0,200}?\b(is|was) (a|an|the)( \w+){0,4} (country|city|town|village|state|province|region|island|archipelago|river|lake|mountain|district|municipality|county|capital|port|peninsula|sea|ocean|continent|nation|territory|prefecture|commune|suburb|neighbourhood|neighborhood)\b')
+PLACE_ZH = re.compile(r'^[^。]{0,80}?(是[^。]{0,30}(国家|城市|首都|首府|省份|行政区|岛屿|群岛|河流|湖泊|山脉|地区|半岛|大洲|海域|港口|县|市|省|州|邦|区)[，。、]|位于[^。]{0,40}(国家|城市|岛))')
+def is_place(ex, zx):
+    return bool((ex and PLACE_EN.search(ex)) or (zx and PLACE_ZH.search(zx)))
+
+rows = []
+# ---- zh timelines
+E = R('raw/zh_entries.json'); L = R('raw/zh_links.json')
+seen = set()
+skipped = {'world_unclassified': 0, 'dup': 0}
+for e in E:
+    o = L.get(e['z']) if e.get('z') else None
+    ok = o and o.get('c') and not o.get('dis') and not is_place(o.get('ex', ''), o.get('zx', ''))
+    wzh = o['c'] if ok else ''
+    wen = (o.get('en') or '') if ok and not o.get('endis') else ''
+    region = e['r']
+    if region == 'world':
+        region = tr_region.get(e['i']) or classify(e['t'], (o or {}).get('zd', ''), (o or {}).get('ed', ''), (o or {}).get('ex', '')[:300])
+        if not region:
+            skipped['world_unclassified'] += 1; continue
+    y = e['y']
+    k = (region, y, e['t'])
+    if k in seen or (wzh and near(cur_zh, (region, wzh), y)) or name_dup(region, y, e['t']):
+        skipped['dup'] += 1; continue
+    seen.add(k)
+    dz = first_sents(o.get('zx', ''), 2, 110, True) if ok else ''
+    de = first_sents(o.get('ex', ''), 2, 260, False) if ok and wen else ''
+    rows.append([region, y, clean_zh(e['t']), tr_en.get(e['i'], ''), dz, de, wzh, wen, 'zh:' + e['src']])
+
+# ---- en timelines
+EN = R('raw/en_clean.json'); LE = R('raw/en_links.json') if os.path.exists(f'{here}/raw/en_links.json') else {}
+have_en = {}
+for r in rows:
+    if r[7]: have_en.setdefault((r[0], r[7]), []).append(r[1])
+MONTHS = r'(January|February|March|April|May|June|July|August|September|October|November|December)'
+for e in EN:
+    if re.match(r'\d{1,2} .*(century|millennium|BCE)', e['t']) and len(e['t']) < 40: continue
+    if re.fullmatch(r'\d{1,2} ' + MONTHS + r'.{0,6}|' + MONTHS + r' \d{1,2}.{0,6}', e['t']): continue
+    if re.match(r'(\d{1,2} ' + MONTHS + r'|' + MONTHS + r' \d{1,2})\b', e['t']): continue
+    e = dict(e); e['t'] = re.sub(r'^\d{2,4}: ?', '', e['t'])
+    o = LE.get(e['p']) if e.get('p') else None
+    # trust an explicit year in the text or link title when it is close to the parsed one
+    for src_t in (e['t'], e.get('p') or ''):
+        m = re.match(r'^(\d{4}) ', src_t) or re.search(r'\((\d{4})\)', src_t)
+        if m and 0 < abs(int(m.group(1)) - e['y']) <= 10 and e['y'] > 0:
+            e['y'] = int(m.group(1)); break
+    ok = o and o.get('c') and not o.get('dis') and not is_place(o.get('ex', ''), ((o.get('zx') or {}).get('zx', '')))
+    wen = o['c'] if ok else ''
+    z = (o.get('zh') or '') if ok else ''
+    zo = (o.get('zx') or {}) if ok else {}
+    wzh = (zo.get('c') or '') if z and zo else (z if z else '')
+    region, y = e['r'], e['y']
+    if wen and (near(cur_en, (region, wen), y) or near(have_en, (region, wen), y)):
+        skipped['dup'] += 1; continue
+    de = first_sents(o.get('ex', ''), 2, 260, False) if ok else ''
+    dz = first_sents(zo.get('zx', ''), 2, 110, True) if wzh else ''
+    rows.append([region, y, tr_zh.get(e['i'], ''), e['t'], dz, de, wzh, wen, 'en:' + e['src']])
+
+os.makedirs(f'{here}/harvest', exist_ok=True)
+with open(f'{here}/harvest/harvest.tsv', 'w', encoding='utf8') as fh:
+    for r in rows:
+        fh.write('\t'.join(str(x).replace('\t', ' ').replace('\n', ' ') for x in r) + '\n')
+print(len(rows), 'harvested rows', skipped, 'zh->en translated', sum(1 for r in rows if r[3] and r[8].startswith('zh')),
+      'en->zh translated', sum(1 for r in rows if r[2] and r[8].startswith('en')))
