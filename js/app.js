@@ -75,7 +75,7 @@
     if (!r.approx) return esc(fmtYear(r.from));
     const a = -r.from, b = -r.to;
     return state.lang === 'zh'
-      ? `公元前${a}–<wbr>前${b}年<span class="approx">（约）</span>`
+      ? `前${a}–<wbr>前${b}年<span class="approx">（约）</span>`
       : `${a}–<wbr>${b} BCE<span class="approx">approx.</span>`;
   }
 
