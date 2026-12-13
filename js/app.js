@@ -2,6 +2,9 @@
   'use strict';
 
   const PAGE_SIZE = 20;
+  // Years that have a historical-basemaps map (negative = BCE). Viewer: github.com/MrWengKB/historical-basemaps-Chinese
+  const MAP_URL = 'https://mrwengkb.github.io/historical-basemaps-Chinese/';
+  const MAP_YEARS = [-123000, -10000, -8000, -5000, -4000, -3000, -2000, -1500, -1000, -700, -500, -400, -323, -300, -200, -100, -1, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1279, 1300, 1400, 1492, 1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1871, 1872, 1873, 1878, 1879, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010, 2012];
   const STORE = 'worldchronicles.v1';
 
   const REGIONS = [
@@ -27,7 +30,7 @@
       page: (p, n) => `第 ${p} / ${n} 页`, empty: '这个年份范围内没有事件。',
       stats: (rows, ev) => `共 ${rows} 行 · 全库 ${ev} 个事件`, loading: '正在加载…',
       wiki: '在维基百科阅读 ↗', wikiOther: '在英文维基百科阅读 ↗', approx: '约',
-      foot: '点击事件查看简介。数据持续扩充中。', req: '功能建议', loadErr: '数据加载失败，请刷新重试。',
+      foot: '点击事件查看简介，点击带下划线的年份查看当年地图。数据持续扩充中。', mapTitle: (y) => `${y}世界地图`, mapOpen: '在新窗口打开 ↗', req: '功能建议', loadErr: '数据加载失败，请刷新重试。',
     },
     en: {
       title: 'WorldChronicles', from: 'From', to: 'To', year: 'Year', more: 'More…',
@@ -36,7 +39,7 @@
       page: (p, n) => `Page ${p} of ${n}`, empty: 'No events in this range.',
       stats: (rows, ev) => `${rows} rows · ${ev} events in total`, loading: 'Loading…',
       wiki: 'Read on Wikipedia ↗', wikiOther: 'Read on Chinese Wikipedia ↗', approx: 'c.',
-      foot: 'Tap an event for a short summary. The dataset keeps growing.', req: 'Feature request', loadErr: 'Could not load data. Please refresh.',
+      foot: 'Tap an event for a short summary, or an underlined year to see that year’s map. The dataset keeps growing.', mapTitle: (y) => `World map, ${y}`, mapOpen: 'Open in new tab ↗', req: 'Feature request', loadErr: 'Could not load data. Please refresh.',
     },
   };
 
@@ -83,7 +86,16 @@
     if (y < 0) return lang === 'zh' ? `公元前${-y}年` : `${-y} BCE`;
     return lang === 'zh' ? `${y}年` : `${y}`;
   }
+  // The map year for a row: exact match, or a map year inside an approximate band.
+  function mapYearOf(r) {
+    return MAP_YEARS.find(y => r.approx ? (y >= r.from && y < r.to) : y === r.from);
+  }
   function rowLabelHTML(r) {
+    const my = mapYearOf(r);
+    const inner = rowLabelText(r);
+    return my === undefined ? inner : `<button type="button" class="maplink" data-map="${my}">${inner}</button>`;
+  }
+  function rowLabelText(r) {
     if (!r.approx) return esc(fmtYear(r.from));
     const a = -r.from, b = -r.to;
     return state.lang === 'zh'
@@ -248,7 +260,10 @@
 
   // ---------- popups ----------
   function openSheet(el) { el.hidden = false; el.querySelector('.x').focus(); }
-  function closeSheets() { document.querySelectorAll('.sheet').forEach(s => { s.hidden = true; }); }
+  function closeSheets() {
+    document.querySelectorAll('.sheet').forEach(s => { s.hidden = true; });
+    $('mapFrame').removeAttribute('src');
+  }
 
   function wikiUrl(lang, title) { return `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`; }
 
@@ -264,6 +279,15 @@
     else { link.hidden = true; link.removeAttribute('href'); }
     openSheet($('popup'));
     if (window.gtag) gtag('event', 'view_event', { event_label: ev.name.en || ev.name.zh });
+  }
+
+  function showMap(y) {
+    const url = `${MAP_URL}?year=${y}&lang=${state.lang}`;
+    $('mapTitle').textContent = t('mapTitle', fmtYear(y));
+    $('mapFrame').src = url + '&embed=1';
+    $('mapOpen').href = url; $('mapOpen').textContent = t('mapOpen');
+    openSheet($('mapPop'));
+    if (window.gtag) gtag('event', 'view_map', { event_label: String(y) });
   }
 
   function showMore(pending) {
@@ -306,6 +330,8 @@
     });
     $('pager').addEventListener('change', e => { if (e.target.id === 'pageSel') { state.page = +e.target.value; renderTable(); scrollTop(); } });
     $('body').addEventListener('click', e => {
+      const m = e.target.closest('.maplink');
+      if (m) { showMap(+m.dataset.map); return; }
       const b = e.target.closest('.ev');
       if (!b) return;
       const r = rowByKey.get(+b.dataset.k);

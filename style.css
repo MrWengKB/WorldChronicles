@@ -60,7 +60,14 @@ tbody tr:last-child td{border-bottom:0}
 .wiki[hidden]{display:none}
 .more-list{display:flex;flex-wrap:wrap;gap:8px}
 .more-hint{color:var(--muted);font-size:13px;margin:10px 0 8px}
+td.ycol .maplink{all:unset;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px;display:block}
+td.ycol .maplink:hover,td.ycol .maplink:focus-visible{text-decoration-style:solid;outline:none}
+.sheet-card.map-card{max-width:1100px;height:min(88vh,760px);max-height:none;display:flex;flex-direction:column;overflow:hidden}
+.map-card iframe{flex:1;width:100%;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#cfe3ea}
+.map-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 16px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.map-foot a{color:var(--accent);font-weight:600;text-decoration:none}
 @media (max-width:560px){
+  .sheet-card.map-card{height:92vh}
   .brand h1{font-size:17px}
   .range select{min-width:0;width:44vw;max-width:170px}
   th.ycol,td.ycol{width:66px}
