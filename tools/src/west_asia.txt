@@ -78,7 +78,7 @@
 691|Dome of the Rock|圆顶清真寺|The Dome of the Rock is completed in Jerusalem.|耶路撒冷圆顶清真寺竣工。|Dome of the Rock
 715|Umayyad Mosque|倭马亚大清真寺|The Great Mosque of Damascus is completed.|大马士革大清真寺竣工。|Umayyad Mosque
 750|Abbasid Caliphate|阿拔斯王朝|The Abbasids overthrow the Umayyads.|阿拔斯人推翻倭马亚王朝。|Abbasid Caliphate
-762|Founding of Baghdad|巴格达建城|Caliph al-Mansur founds Baghdad.|哈里发曼苏尔建立巴格达。|Founding of Baghdad
+762|Founding of Baghdad|巴格达建城|Caliph al-Mansur founds Baghdad.|哈里发曼苏尔建立巴格达。|Round City of Baghdad
 786|Harun al-Rashid|哈伦·拉希德|The caliph of One Thousand and One Nights fame begins his reign.|《一千零一夜》中著名的哈里发开始统治。|Harun al-Rashid
 830|House of Wisdom|智慧宫|Baghdad's House of Wisdom translates Greek science.|巴格达智慧宫翻译希腊科学著作。|House of Wisdom
 820|Al-Khwarizmi's algebra|花拉子米的代数学|Al-Khwarizmi writes the book that gives algebra its name.|花拉子米写下使代数学得名的著作。|Al-Khwarizmi
@@ -134,7 +134,7 @@
 1958|14 July Revolution|七一四革命|Iraq's monarchy is overthrown.|伊拉克君主制被推翻。|14 July Revolution
 1960|OPEC founded|欧佩克成立|The Organization of the Petroleum Exporting Countries is founded in Baghdad.|石油输出国组织在巴格达成立。|OPEC
 1967|Six-Day War|六日战争|Israel defeats Egypt, Jordan and Syria.|以色列击败埃及、约旦和叙利亚。|Six-Day War
-1971|United Arab Emirates|阿联酋成立|The UAE is formed by Gulf emirates.|海湾酋长国组成阿拉伯联合酋长国。|Formation of the United Arab Emirates
+1971|United Arab Emirates|阿联酋成立|The UAE is formed by Gulf emirates.|海湾酋长国组成阿拉伯联合酋长国。|United Arab Emirates
 1973|Yom Kippur War|赎罪日战争|Egypt and Syria attack Israel; an oil crisis follows.|埃及和叙利亚进攻以色列，随后爆发石油危机。|Yom Kippur War
 1975|Lebanese Civil War|黎巴嫩内战|A civil war begins in Lebanon, lasting until 1990.|黎巴嫩爆发内战，持续至1990年。|Lebanese Civil War
 1979|Iranian Revolution|伊朗伊斯兰革命|The Shah is overthrown; Khomeini founds the Islamic Republic.|国王被推翻，霍梅尼建立伊斯兰共和国。|Iranian Revolution
@@ -156,4 +156,4 @@
 2023|Turkey–Syria earthquakes|土耳其-叙利亚地震|Earthquakes kill over 55,000 people.|地震造成超过5.5万人死亡。|2023 Turkey–Syria earthquakes
 2023|October 7 attack and Gaza war|十月七日袭击与加沙战争|Hamas attacks Israel; Israel launches a war in Gaza.|哈马斯袭击以色列，以色列在加沙发动战争。|Gaza war
 2024|Fall of the Assad regime|阿萨德政权倒台|Rebel forces take Damascus; Bashar al-Assad flees to Russia.|反对派武装攻占大马士革，巴沙尔·阿萨德出逃俄罗斯。|Fall of the Assad regime
-2025|Iran–Israel war|伊以战争|Israel and the United States strike Iran's nuclear sites in a 12-day war.|以色列与美国在为期12天的战争中打击伊朗核设施。|Iran–Israel war
+2025|Iran–Israel war|伊以战争|Israel and the United States strike Iran's nuclear sites in a 12-day war.|以色列与美国在为期12天的战争中打击伊朗核设施。|Twelve-Day War

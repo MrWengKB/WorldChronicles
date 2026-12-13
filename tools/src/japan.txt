@@ -82,8 +82,8 @@
 1853|Perry Expedition|黑船来航|Commodore Perry's "black ships" arrive at Uraga.|美国佩里率“黑船”抵达浦贺。|Perry Expedition
 1854|Convention of Kanagawa|《日美和亲条约》|Japan opens ports to American ships.|日本向美国船只开放港口。|Convention of Kanagawa
 1858|Harris Treaty|《日美修好通商条约》|An unequal trade treaty with the United States.|与美国签订不平等通商条约。|Treaty of Amity and Commerce (United States–Japan)
-1860|Sakuradamon Incident|樱田门外之变|Chief minister Ii Naosuke is assassinated.|大老井伊直弼被刺杀。|Sakuradamon Incident
-1867|Restoration of imperial rule|大政奉还|Shōgun Tokugawa Yoshinobu returns power to the emperor.|将军德川庆喜将政权奉还天皇。|Taisei Hōkan
+1860|Sakuradamon Incident|樱田门外之变|Chief minister Ii Naosuke is assassinated.|大老井伊直弼被刺杀。|Sakuradamon Incident (1860)
+1867|Restoration of imperial rule|大政奉还|Shōgun Tokugawa Yoshinobu returns power to the emperor.|将军德川庆喜将政权奉还天皇。|Tokugawa Yoshinobu
 1868|Meiji Restoration|明治维新|Imperial rule is restored; the capital moves to Tokyo.|天皇亲政，迁都东京。|Meiji Restoration
 1868|Boshin War|戊辰战争|Imperial forces defeat the shogunate's supporters.|新政府军击败旧幕府势力。|Boshin War
 1871|Abolition of the han system|废藩置县|Feudal domains are replaced by prefectures.|废除藩国，设置府县。|Abolition of the han system
@@ -118,7 +118,7 @@
 1964|Tokyo Olympics and Shinkansen|东京奥运会与新干线|Tokyo hosts the Olympics; the Tōkaidō Shinkansen opens.|东京举办奥运会，东海道新干线开通。|1964 Summer Olympics
 1968|Second-largest economy|成为世界第二大经济体|Japan becomes the world's second-largest economy.|日本成为世界第二大经济体。|Japanese economic miracle
 1970|Expo '70|大阪世博会|Osaka hosts the World Exposition.|大阪举办世界博览会。|Expo '70
-1972|Okinawa returned|冲绳回归|The US returns Okinawa to Japan.|美国将冲绳归还日本。|Okinawa reversion agreement
+1972|Okinawa returned|冲绳回归|The US returns Okinawa to Japan.|美国将冲绳归还日本。|1971 Okinawa Reversion Agreement
 1972|China–Japan relations normalised|中日邦交正常化|Japan and the PRC establish diplomatic relations.|日本与中华人民共和国建交。|Japan–China Joint Communiqué
 1983|Famicom|任天堂红白机|Nintendo releases the Family Computer.|任天堂推出家用游戏机Family Computer。|Nintendo Entertainment System
 1989|Heisei period|平成时代|Emperor Akihito accedes; the asset bubble peaks.|明仁天皇即位，资产泡沫达到顶峰。|Heisei era

@@ -9,7 +9,7 @@
 40|Trưng Sisters' rebellion|征氏姐妹起义|The Trưng sisters lead a revolt against Han rule.|征氏姐妹领导起义反抗汉朝统治。|Trưng sisters
 68|Funan|扶南|The kingdom of Funan rises in the Mekong Delta (1st century).|扶南王国在湄公河三角洲兴起。|Funan
 192|Champa|占婆|The Cham kingdom of Lâm Ấp (Champa) is founded.|占族建立林邑（占婆）。|Champa
-400|Kutai inscriptions|古戴碑铭|The oldest inscriptions in Indonesia are made in Borneo.|印尼最古老的碑铭在婆罗洲刻成。|Kutai Martadipura
+400|Kutai inscriptions|古戴碑铭|The oldest inscriptions in Indonesia are made in Borneo.|印尼最古老的碑铭在婆罗洲刻成。|Kutai
 550|Chenla|真腊|Chenla replaces Funan in Cambodia.|真腊取代扶南统治柬埔寨。|Chenla
 650|Srivijaya|室利佛逝|The maritime empire of Srivijaya rises in Sumatra.|海上帝国室利佛逝在苏门答腊兴起。|Srivijaya
 671|Yijing in Srivijaya|义净访问室利佛逝|Chinese monk Yijing studies Buddhism in Srivijaya.|唐朝僧人义净在室利佛逝学习佛法。|Yijing (monk)
@@ -93,4 +93,4 @@
 2017|Rohingya genocide|罗兴亚危机|Over 700,000 Rohingya flee Myanmar.|七十多万罗兴亚人逃离缅甸。|Rohingya genocide
 2021|Myanmar coup d'état|缅甸政变|The military seizes power and detains Aung San Suu Kyi.|军方夺权并拘押昂山素季。|2021 Myanmar coup d'état
 2024|Nusantara capital|努山塔拉新首都|Indonesia holds its first Independence Day ceremony in the new capital.|印尼首次在新首都举行独立日庆典。|Nusantara (city)
-2025|Timor-Leste joins ASEAN|东帝汶加入东盟|Timor-Leste becomes ASEAN's 11th member.|东帝汶成为东盟第11个成员国。|Timor-Leste and ASEAN
+2025|Timor-Leste joins ASEAN|东帝汶加入东盟|Timor-Leste becomes ASEAN's 11th member.|东帝汶成为东盟第11个成员国。|Accession of Timor-Leste to ASEAN

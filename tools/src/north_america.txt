@@ -28,7 +28,7 @@
 1585|Roanoke Colony|罗阿诺克殖民地|England's first colony attempt later vanishes.|英格兰首次殖民尝试，后来神秘消失。|Roanoke Colony
 1607|Jamestown|詹姆斯敦|The first permanent English settlement in America.|英国在美洲的第一个永久定居点。|Jamestown, Virginia
 1608|Quebec City founded|魁北克城建立|Samuel de Champlain founds Quebec.|萨缪尔·德·尚普兰建立魁北克。|Quebec City
-1619|First enslaved Africans in Virginia|首批非洲奴隶抵达弗吉尼亚|Enslaved Africans are brought to Virginia.|被奴役的非洲人被运到弗吉尼亚。|1619 in the Colony of Virginia
+1619|First enslaved Africans in Virginia|首批非洲奴隶抵达弗吉尼亚|Enslaved Africans are brought to Virginia.|被奴役的非洲人被运到弗吉尼亚。|Slavery in the colonial history of the United States
 1620|Mayflower|五月花号|Pilgrims found Plymouth Colony after signing the Mayflower Compact.|清教徒签署《五月花号公约》后建立普利茅斯殖民地。|Mayflower
 1626|New Amsterdam|新阿姆斯特丹|The Dutch buy Manhattan; the town later becomes New York.|荷兰人购买曼哈顿，此地后来成为纽约。|New Amsterdam
 1636|Harvard College|哈佛学院|The oldest institution of higher learning in the US is founded.|美国最古老的高等学府创立。|Harvard University

@@ -157,7 +157,7 @@
 1521|Diet of Worms|沃尔姆斯会议|Luther refuses to recant and is declared an outlaw.|路德拒绝认错，被宣布为法外之人。|Diet of Worms
 1526|Battle of Mohács|莫哈奇战役|The Ottomans crush Hungary.|奥斯曼帝国击溃匈牙利。|Battle of Mohács
 1527|Sack of Rome|罗马之劫|Imperial troops of Charles V sack Rome.|查理五世的军队洗劫罗马。|Sack of Rome (1527)
-1529|Siege of Vienna|维也纳之围|The Ottomans fail to take Vienna.|奥斯曼帝国围攻维也纳失败。|Siege of Vienna
+1529|Siege of Vienna|维也纳之围|The Ottomans fail to take Vienna.|奥斯曼帝国围攻维也纳失败。|Siege of Vienna (1529)
 1534|Act of Supremacy|至尊法案|Henry VIII breaks with Rome and heads the Church of England.|亨利八世与罗马决裂，成为英格兰教会领袖。|Acts of Supremacy
 1543|Copernican heliocentrism|哥白尼日心说|Copernicus publishes On the Revolutions of the Heavenly Spheres.|哥白尼出版《天体运行论》。|De revolutionibus orbium coelestium
 1545|Council of Trent|特伦托会议|The Catholic Counter-Reformation begins.|天主教反宗教改革开始。|Council of Trent
@@ -280,7 +280,7 @@
 1948|Berlin Blockade|柏林封锁|The Soviets blockade West Berlin; the Allies respond with an airlift.|苏联封锁西柏林，盟国以空运回应。|Berlin Blockade
 1949|NATO founded|北约成立|The North Atlantic Treaty Organization is formed.|北大西洋公约组织成立。|NATO
 1949|Division of Germany|德国分裂|West and East Germany are founded.|西德和东德成立。|West Germany
-1953|Discovery of DNA structure|DNA双螺旋结构|Watson and Crick describe the double helix.|沃森和克里克描述双螺旋结构。|Molecular structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid
+1953|Discovery of DNA structure|DNA双螺旋结构|Watson and Crick describe the double helix.|沃森和克里克描述双螺旋结构。|Nucleic acid double helix
 1955|Warsaw Pact|华沙条约组织|The Soviet bloc forms a military alliance.|苏联集团组建军事同盟。|Warsaw Pact
 1956|Hungarian Revolution|匈牙利革命|A Hungarian uprising is crushed by Soviet tanks.|匈牙利起义被苏联坦克镇压。|Hungarian Revolution of 1956
 1957|Treaty of Rome|罗马条约|The European Economic Community is founded.|欧洲经济共同体成立。|Treaty of Rome
@@ -314,5 +314,5 @@
 2022|Death of Elizabeth II|伊丽莎白二世去世|Queen Elizabeth II dies after 70 years on the throne.|伊丽莎白二世在位70年后去世。|Death and state funeral of Elizabeth II
 2023|Finland joins NATO|芬兰加入北约|Finland becomes NATO's 31st member; Sweden follows in 2024.|芬兰成为北约第31个成员国，瑞典于2024年加入。|Finland–NATO relations
 2024|Paris Olympics|巴黎奥运会|Paris hosts the Summer Olympic Games.|巴黎举办夏季奥运会。|2024 Summer Olympics
-2024|Notre-Dame reopens|巴黎圣母院重新开放|Notre-Dame de Paris reopens after restoration.|巴黎圣母院修复后重新开放。|Restoration of Notre-Dame de Paris
+2024|Notre-Dame reopens|巴黎圣母院重新开放|Notre-Dame de Paris reopens after restoration.|巴黎圣母院修复后重新开放。|Notre-Dame de Paris
 2025|Pope Leo XIV|教皇利奥十四世|Robert Prevost is elected the first American pope, taking the name Leo XIV.|罗伯特·普雷沃斯特当选首位美国籍教皇，名号利奥十四世。|Pope Leo XIV

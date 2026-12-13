@@ -9,7 +9,7 @@
 -1800|Tarim mummies|塔里木木乃伊|Well-preserved mummies are buried in the Tarim Basin.|塔里木盆地埋葬了保存完好的干尸。|Tarim mummies
 -1000|Zoroaster|琐罗亚斯德|The prophet Zoroaster probably lives in eastern Iran or Central Asia (date uncertain).|先知琐罗亚斯德可能生活在伊朗东部或中亚（年代不确定）。|Zoroaster
 -900|Scythians|斯基泰人|Scythian nomads dominate the Eurasian steppe.|斯基泰游牧民族主宰欧亚草原。|Scythians
--800|Arzhan kurgan|阿尔赞古墓|Early Scythian royal burial mounds are built in Tuva.|图瓦修建早期斯基泰王家墓冢。|Arzhan
+-800|Arzhan kurgan|阿尔赞古墓|Early Scythian royal burial mounds are built in Tuva.|图瓦修建早期斯基泰王家墓冢。|Arzhan culture
 -550|Achaemenid Bactria and Sogdia|波斯统治巴克特里亚和粟特|Cyrus the Great conquers Bactria and Sogdia.|居鲁士大帝征服巴克特里亚和粟特。|Bactria
 -530|Death of Cyrus the Great|居鲁士大帝之死|Cyrus dies fighting the Massagetae, by tradition under Queen Tomyris.|据传居鲁士在与托米丽司女王的马萨革泰人作战时阵亡。|Tomyris
 -500|Pazyryk culture|巴泽雷克文化|Frozen tombs in the Altai preserve the world's oldest pile carpet.|阿尔泰冰冻墓葬保存了世界最古老的绒毛地毯。|Pazyryk culture
@@ -70,7 +70,7 @@
 1867|Russian Turkestan|俄属突厥斯坦|Russia creates the Governorate-General of Turkestan.|俄国设立突厥斯坦总督区。|Russian Turkestan
 1873|Khiva conquered|希瓦汗国被征服|The Khanate of Khiva becomes a Russian protectorate.|希瓦汗国成为俄国保护国。|Khiva campaign of 1873
 1878|Second Anglo-Afghan War|第二次英阿战争|Britain fights Afghanistan again.|英国再次与阿富汗交战。|Second Anglo-Afghan War
-1881|Battle of Geok Tepe|格奥克捷佩战役|Russia conquers the Turkmen.|俄国征服土库曼人。|Battle of Geok Tepe (1881)
+1881|Battle of Geok Tepe|格奥克捷佩战役|Russia conquers the Turkmen.|俄国征服土库曼人。|Battle of Geok Tepe
 1893|Durand Line|杜兰德线|The Afghanistan–British India border is drawn.|划定阿富汗与英属印度边界。|Durand Line
 1911|Mongolian independence|蒙古独立|Outer Mongolia declares independence from the Qing.|外蒙古宣布脱离清朝独立。|Mongolian Revolution of 1911
 1916|Central Asian revolt of 1916|1916年中亚起义|Kazakhs and Kyrgyz rise against Russian conscription.|哈萨克人和吉尔吉斯人起义反抗俄国征兵。|Central Asian revolt of 1916

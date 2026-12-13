@@ -108,7 +108,7 @@
 1960|Year of Africa|非洲独立年|Seventeen African countries become independent.|十七个非洲国家获得独立。|Year of Africa
 1960|Sharpeville massacre|沙佩维尔惨案|South African police kill 69 protesters.|南非警察杀害69名抗议者。|Sharpeville massacre
 1960|Congo Crisis|刚果危机|Turmoil follows Congo's independence; Lumumba is killed in 1961.|刚果独立后陷入动荡，卢蒙巴于1961年被杀。|Congo Crisis
-1962|Algerian independence|阿尔及利亚独立|Algeria becomes independent from France.|阿尔及利亚脱离法国独立。|Algerian independence referendum
+1962|Algerian independence|阿尔及利亚独立|Algeria becomes independent from France.|阿尔及利亚脱离法国独立。|Évian Accords
 1963|Organisation of African Unity|非洲统一组织|The OAU is founded in Addis Ababa.|非洲统一组织在亚的斯亚贝巴成立。|Organisation of African Unity
 1964|Nelson Mandela imprisoned|曼德拉入狱|Mandela is sentenced to life imprisonment.|曼德拉被判终身监禁。|Rivonia Trial
 1967|Nigerian Civil War|尼日利亚内战|Biafra secedes; the war causes a devastating famine.|比夫拉宣布分离，战争导致严重饥荒。|Nigerian Civil War
