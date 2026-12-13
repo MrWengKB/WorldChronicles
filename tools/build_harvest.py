@@ -3,20 +3,23 @@
 Inputs: raw/zh_entries.json + raw/zh_links.json (Chinese Wikipedia timelines),
         raw/en_clean.json + raw/en_links.json (English Wikipedia timelines),
         tr/*.txt translations ("i|text" for zh->en, "e<i>|text" for en->zh,
-        optional "i|region|text" to set the region of a world-history entry).
+        optional "i|region|text" to set the region of a world-history entry,
+        optional "e<i>|@year|text" to fix a misparsed year; negative = BCE).
 """
 import json, glob, os, re, csv
 here = os.path.dirname(os.path.abspath(__file__))
 R = lambda p: json.load(open(f'{here}/{p}', encoding='utf8'))
 
 # ---- translations
-tr_en, tr_zh, tr_region = {}, {}, {}
+tr_en, tr_zh, tr_region, tr_year = {}, {}, {}, {}
 for f in sorted(glob.glob(f'{here}/tr/*.txt')):
     for line in open(f, encoding='utf8'):
         line = line.rstrip('\n')
         if '|' not in line: continue
         p = line.split('|')
         if p[0].startswith('e'):
+            if len(p) >= 3 and re.fullmatch(r'@-?\d+', p[1]):
+                tr_year[int(p[0][1:])] = int(p[1][1:])
             tr_zh[int(p[0][1:])] = p[-1].strip()
         elif p[0].isdigit():
             if len(p) >= 3 and re.fullmatch(r'[a-z_]+', p[1]):
@@ -111,6 +114,7 @@ for e in E:
     seen.add(k)
     dz = first_sents(o.get('zx', ''), 2, 110, True) if ok else ''
     de = first_sents(o.get('ex', ''), 2, 260, False) if ok and wen else ''
+    if tr_en.get(e['i']) == '-': continue
     rows.append([region, y, clean_zh(e['t']), tr_en.get(e['i'], ''), dz, de, wzh, wen, 'zh:' + e['src']])
 
 # ---- en timelines
@@ -123,7 +127,7 @@ for e in EN:
     if re.match(r'\d{1,2} .*(century|millennium|BCE)', e['t']) and len(e['t']) < 40: continue
     if re.fullmatch(r'\d{1,2} ' + MONTHS + r'.{0,6}|' + MONTHS + r' \d{1,2}.{0,6}', e['t']): continue
     if re.match(r'(\d{1,2} ' + MONTHS + r'|' + MONTHS + r' \d{1,2})\b', e['t']): continue
-    e = dict(e); e['t'] = re.sub(r'^\d{2,4}: ?', '', e['t'])
+    e = dict(e); e['t'] = re.sub(r'^\d{2,4}: ?', '', e['t']); e['t'] = re.sub(r'\.?\s*\[[^\]]*\]', '', e['t']).strip()
     o = LE.get(e['p']) if e.get('p') else None
     # trust an explicit year in the text or link title when it is close to the parsed one
     for src_t in (e['t'], e.get('p') or ''):
@@ -135,11 +139,13 @@ for e in EN:
     z = (o.get('zh') or '') if ok else ''
     zo = (o.get('zx') or {}) if ok else {}
     wzh = (zo.get('c') or '') if z and zo else (z if z else '')
+    if e['i'] in tr_year: e['y'] = tr_year[e['i']]
     region, y = e['r'], e['y']
     if wen and (near(cur_en, (region, wen), y) or near(have_en, (region, wen), y)):
         skipped['dup'] += 1; continue
     de = first_sents(o.get('ex', ''), 2, 260, False) if ok else ''
     dz = first_sents(zo.get('zx', ''), 2, 110, True) if wzh else ''
+    if tr_zh.get(e['i']) == '-': continue
     rows.append([region, y, tr_zh.get(e['i'], ''), e['t'], dz, de, wzh, wen, 'en:' + e['src']])
 
 os.makedirs(f'{here}/harvest', exist_ok=True)
