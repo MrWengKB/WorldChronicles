@@ -1,0 +1,200 @@
+6217|England founds the Popham Colony
+6218|France founds Quebec
+6219|England founds Cuper's Cove in Newfoundland
+6220|England founds Kecoughtan, Virginia
+6221|Spain founds Santa Fe
+6222|The Dutch build Fort Nassau
+6223|England founds Renews, Newfoundland
+6224|England founds Bristol's Hope
+6225|England settles St. John's, Newfoundland
+6226|England founds Plymouth Colony
+6227|Scotland founds Nova Scotia
+6228|England founds the Province of Maine
+6229|England founds Portsmouth
+6230|England founds Gloucester
+6231|England founds Dover
+6232|England founds Pannaway
+6233|England founds New Castle
+6234|The Dutch settle Governors Island
+6235|Scotland settles Cape Breton Island
+6237|The Dutch build Fort Nassau
+6238|England founds Salem
+6239|England founds the Massachusetts Bay Colony
+6240|England founds Saint John, New Brunswick
+6241|England founds Williamsburg
+6242|England founds Windsor, Connecticut
+6243|England founds the Province of Maryland
+6244|England founds Wethersfield
+6245|England creates the Territory of Sagadahock
+6246|England founds Providence Plantations
+6247|England founds the Connecticut Colony
+6248|England founds the New Haven Colony
+6249|Sweden founds New Sweden
+6250|England founds Exeter, New Hampshire
+6251|England founds Bridgeport
+6252|England founds Newport
+6253|Spain founds San Marcos
+6254|Sweden founds New Stockholm
+6255|Sweden founds Swedesboro
+6256|The Dutch build Fort Casimir
+6257|England founds Charleston
+6258|French Huguenots found New Paltz, New York
+6259|England founds Pennsylvania
+6260|Scotland founds East New Jersey
+6261|Scotland founds Stuarts Town, Carolina
+6262|France builds Fort Saint Louis in Illinois
+6263|Spain founds Pensacola
+6264|France founds Louisiana
+6265|France founds New Orleans
+6266|Spain founds San Antonio
+6267|Denmark colonises Greenland
+6268|England founds Baltimore
+6269|England founds the Province of Georgia
+6270|Russia settles Kodiak Island
+6271|Spain founds Santa Cruz
+6272|Nomes form in Egypt and hieroglyphs appear
+6273|Menes unifies Egypt
+6274|Construction of mastabas begins
+6276|Work begins on the Karnak temple
+6277|The Hyksos invade Egypt
+6278|Thutmose III conquers western Asia
+6280|The Battle of Kadesh
+6281|Assyria conquers Egypt
+6282|Work begins on a canal between the Nile and the Red Sea
+6284|Egypt breaks free of Persia
+6285|Alexander the Great conquers Egypt
+6286|The Oyo Empire invades Dahomey
+6287|British slave traders carry out a massacre on the Calabar River
+6288|The Sokoto Caliphate conquers neighbouring states in a jihad
+6289|Igbo slaves take over a slave ship in Georgia (Igbo Landing)
+6290|Britain passes the Slave Trade Act of 1807
+6291|The Oyo Empire collapses
+6292|Christian missionaries explore the Niger region
+6293|Missionaries are sent to Abeokuta
+6294|Britain makes Lagos a crown colony
+6295|Samuel Ajayi Crowther becomes the first African Anglican bishop
+6296|George Taubman Goldie organises expeditions on the Niger
+6297|The British conquest of southern Nigeria begins
+6299|King Jaja of Opobo is exiled to the West Indies by the British
+6300|John Payne Jackson becomes publisher of the Lagos Weekly Record
+6301|The British defeat the Ijebu Kingdom with Maxim guns
+6302|The British unite the southwestern Yoruba lands as a protectorate
+6303|The Brassmen revolt against the Royal Niger Company
+6304|King Koko attacks the Royal Niger Company headquarters at Akassa
+6305|The British punitive expedition against Benin City
+6306|The Ekumeku movement against British rule begins
+6307|All of Nigeria comes under British rule
+6308|The Anglo-Aro War begins
+6309|The Anglo-Aro War ends and the Aro Confederacy is destroyed
+6311|The British conquest of Southern Nigeria is completed
+6312|The Colony of Lagos merges with the Southern Nigeria Protectorate
+6313|A German company searches for bitumen on the Nigerian coast
+6314|Sir Frederick Lugard proposes merging Northern and Southern Nigeria
+6315|Northern and Southern Nigeria are merged into one colony
+6316|The Adubi revolt against the British in Egbaland
+6317|The National Congress of British West Africa is founded in Accra
+6318|The Clifford Constitution is introduced
+6319|The West African Students' Union is founded
+6320|Britain begins direct taxation in Nigeria
+6321|A new governor plans tax rises (leading to the Aba women's war)
+6322|The Nigerian Youth Movement is founded
+6323|Shell is granted an oil exploration licence in Nigeria
+6324|Nnamdi Azikiwe founds the National Council of Nigeria and the Cameroons
+6325|A nationwide general strike
+6326|Nigeria's decolonisation movement begins
+6327|A conference of northern and southern delegates meets in Ibadan
+6328|The Macpherson Constitution is introduced
+6329|The Kano riot
+6330|Shell first strikes oil at Oloibiri and Afam
+6331|Nigeria holds an election for its post-independence government
+6332|Nigeria becomes independent
+6333|Nigeria cuts its last ties with Britain and becomes a republic
+6334|National parliamentary elections
+6335|Elections in the Western Region
+6336|A coup overthrows the First Republic
+6337|The Asaba massacre
+6338|Nigeria joins OPEC
+6339|The Kano air disaster kills 176
+6340|Yakubu Gowon is overthrown in a bloodless coup; Murtala Mohammed takes power
+6341|Murtala Mohammed is assassinated; Olusegun Obasanjo takes over
+6342|Shehu Shagari becomes president of the Second Republic
+6343|Shagari is re-elected
+6344|Buhari's government issues Decree No. 4 against false reporting
+6345|Buhari is overthrown in a palace coup by Ibrahim Babangida
+6346|A failed coup led by Gideon Orkar
+6347|Moshood Abiola wins the presidential election but Babangida annuls it
+6348|Abacha arrests Obasanjo over an alleged coup plot
+6349|Abacha dies; Abdulsalami Abubakar takes over
+6350|Obasanjo is elected president
+6351|Sharia law is introduced in Zamfara State
+6352|Miss World riots in Nigeria
+6353|Obasanjo is re-elected
+6354|Obasanjo declares a state of emergency in Plateau State
+6355|The National Assembly votes against removing term limits
+6356|The electoral commission announces 24 presidential candidates
+6357|Yar'Adua goes to Saudi Arabia for heart treatment
+6358|Yar'Adua dies; Goodluck Jonathan becomes president
+6360|Jayavarman II dies; Jayavarman III succeeds
+6361|Jayavarman III dies; Indravarman I succeeds
+6362|Indravarman I dies; Yasovarman I succeeds
+6363|Jayavarman V succeeds Rajendravarman II
+6364|Jayavarman V dies; Udayadityavarman I succeeds
+6365|Udayadityavarman I dies; Jayaviravarman and Suryavarman I contest the throne
+6366|Suryavarman I becomes undisputed king of the Khmer Empire
+6367|Suryavarman I dies; Udayadityavarman II succeeds
+6368|Udayadityavarman II dies; Harshavarman III succeeds
+6369|Jayavarman VI dies; Dharanindravarman I succeeds
+6370|Dharanindravarman I dies, possibly killed by Suryavarman II
+6371|A Khmer invasion of Lý dynasty Vietnam fails
+6372|Death of Suryavarman II
+6373|Dharanindravarman II dies; Yasovarman II succeeds
+6374|Cham invaders sack the Khmer capital Yasodharapura
+6375|Jayavarman VII annexes southern Champa
+6376|Jayavarman VII dies; Indravarman II succeeds
+6378|Indravarman II dies; Jayavarman VIII succeeds
+6379|Jayavarman VIII agrees to pay tribute to the Mongols
+6380|Jayavarman VIII is deposed by his son-in-law Indravarman III
+6382|The Khmer retake Angkor from the Siamese
+6383|Ayutthaya sacks Angkor; the Khmer move their capital
+6385|The Cambodian court moves to Oudong
+6386|The Cambodian court moves to Longvek
+6387|King Satha I asks the Spanish in the Philippines for help
+6388|Ayutthaya takes Longvek
+6389|Spain installs a son of Satha I as king
+6390|Spanish soldiers in Cambodia are massacred
+6391|Chey Chettha II lets Vietnamese refugees settle in Prey Nokor
+6392|Civil war breaks out in Cambodia amid Vietnamese intervention
+6393|Vietnam takes control of the Mekong Delta area around Prey Nokor
+6394|A Nguyễn envoy arrives to establish Vietnamese rule at Prey Nokor
+6395|The Nguyễn lords conquer the Mekong Delta
+6396|Ang Eng is installed as Khmer king under Siamese protection
+6397|The Khmer revolt against Nguyễn rule
+6398|Ang Duong becomes king
+6399|Cambodia throws off Vietnamese occupation
+6400|Ang Duong dies; Norodom succeeds
+6401|Norodom accepts a French protectorate
+6403|The French Résident-Supérieur gains wide powers
+6404|Japan occupies Cambodia
+6405|Japan hands back control after its defeat
+6406|Cambodia becomes independent from France
+6407|Sihanouk abdicates in favour of his father Suramarit
+6408|Cambodia breaks relations with South Vietnam
+6409|Lon Nol overthrows Sihanouk; the Cambodian Civil War escalates
+6412|Cambodia breaks relations with Vietnam
+6414|The last Vietnamese troops leave Cambodia
+6415|The UN Transitional Authority in Cambodia (UNTAC) begins
+6416|Cambodia holds free elections; the Khmer Rouge boycott
+6417|A special tribunal for the Khmer Rouge is set up
+6418|Pol Pot dies
+6419|A report about a Thai actress sparks riots in Phnom Penh
+6420|King Sihanouk abdicates; Norodom Sihamoni succeeds
+6421|The 2008 Cambodian–Thai border dispute over Preah Vihear
+6422|Former King Sihanouk dies in Beijing
+6423|Security forces fire on opposition protesters
+6424|Raja Ganji Sarjuna founds the Gangga Negara kingdom
+6425|The Hindu kingdom of Pan Pan begins
+6426|Maharaja Derbar Raja founds the old Kedah kingdom
+6427|Srivijaya dominates the Strait of Malacca
+6428|The Gangga Negara kingdom falls
+6429|The Hindu king of Kedah converts to Islam
+6430|Srivijaya is driven out of Java by Majapahit

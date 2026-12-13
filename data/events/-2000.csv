@@ -1,5 +1,5 @@
 region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source
-africa,-2000,爱琴海地区迈锡尼文明出现。古代埃及出现图书馆，制作木乃伊。,,,"Mycenaean Greece, also called Mycenaean civilization, was the last phase of the Bronze Age in ancient Greece, spanning the period from approximately 1750 to 1050 BC.",迈锡尼文明,Mycenaean Greece,zh:世界史年表 (公元前)
+africa,-2000,爱琴海地区迈锡尼文明出现。古代埃及出现图书馆，制作木乃伊。,The Mycenaean civilisation arises in the Aegean; Egypt has libraries and mummification,,"Mycenaean Greece, also called Mycenaean civilization, was the last phase of the Bronze Age in ancient Greece, spanning the period from approximately 1750 to 1050 BC.",迈锡尼文明,Mycenaean Greece,zh:世界史年表 (公元前)
 central_asia,-2000,安德罗诺沃文化,Andronovo culture,青铜时代牧民遍布中亚草原。,Bronze Age herders spread across the Central Asian steppe.,安德罗诺沃文化,Andronovo culture,curated
 europe,-2000,凯尔特人出现在布列塔尼半岛。,Celts appear in Brittany,,,前2千纪,2nd millennium BC,zh:英國歷史年表
 japan,-2000,绳文维纳斯,Jōmon Venus,绳文中期制作了“绳文维纳斯”等土偶。,Clay dogū figurines such as the Jōmon Venus are made in the Middle Jōmon period.,繩文維納斯,Jōmon Venus,curated
@@ -14,7 +14,7 @@ southeast_asia,-1913,（传说）雄王震支结束统治,The last Hùng king of
 southeast_asia,-1912,（传说）雄王巽支开始统治,The first Hùng king of the Tốn line came to power in Văn Lang,鸿庞氏，是越南传说时期中最古老的王朝，也被视为越南国家的开端。传说鸿庞氏存在于公元前2879年至前258年，君主的称号为“雄王”、“雒王”或“碓王”，曾使用“赤鬼国”、“文郎国”等国号。,"Hùng king (2879 BC – 258 BC; Chữ Hán: 雄王; Vietnamese: Hùng Vương or vua Hùng; Vương means king and vua means monarch, also commonly translated as emperor or king) is the title given to the ancient Vietnamese rulers of the Hồng Bàng period.",鴻龐氏,Hùng king,en:Timeline of Vietnamese history
 china,-1900,二里头文化,Erlitou culture,河南早期青铜时代城市文化，常被视为夏文化。,"Early Bronze Age urban culture in Henan, often linked to the Xia dynasty.",二里頭文化,Erlitou culture,curated
 europe,-1900,克诺索斯王宫,Palace of Knossos,克诺索斯第一座王宫建成。,The first palace at Knossos is built.,克诺索斯,Knossos,curated
-europe,-1900,古希腊出现线形文字，青铜器广泛使用。,,,"Ancient Greece was an ancient civilization existing from the Greek Dark Ages of the 12th–9th centuries BC to the end of classical antiquity, comprising a loose collection of culturally and linguistically related but independent city-states and regions, primar…",古希腊,Ancient Greece,zh:世界史年表 (公元前)
+europe,-1900,古希腊出现线形文字，青铜器广泛使用。,Linear script and widespread bronze use appear in Greece,,"Ancient Greece was an ancient civilization existing from the Greek Dark Ages of the 12th–9th centuries BC to the end of classical antiquity, comprising a loose collection of culturally and linguistically related but independent city-states and regions, primar…",古希腊,Ancient Greece,zh:世界史年表 (公元前)
 south_asia,-1900,印度河城市衰落,Decline of the Indus cities,印度河流域城市衰落。,The Indus cities decline (c. 1900–1300 BCE).,印度河流域文明,Indus Valley Civilisation,curated
 south_asia,-1900,成熟期印度河流域文明结束，晚期开始,"End of Mature Indus Valley Civilization culture, late Indus Valley Civilization period starts",,,,,en:Timeline of Indian history
 south_asia,-1900,晚期哈拉帕阶段（H墓地文化）,Late Harappan Phase (Cemetery H Culture),,,,,en:Timeline of Pakistani history
@@ -23,9 +23,9 @@ china,-1889,杼攻东夷。,King Zhu attacks the Dongyi.,杼，姒姓，夏后�
 central_asia,-1800,塔里木木乃伊,Tarim mummies,塔里木盆地埋葬了保存完好的干尸。,Well-preserved mummies are buried in the Tarim Basin.,新疆木乃伊,Tarim mummies,curated
 latin_america,-1800,卡拉尔文明消失，库比斯尼克文化兴起,"The Caral people disappear, but the Cupisnique culture starts to develop",,,,,en:Timeline of Peruvian history
 south_asia,-1800,泰米尔纳德邦阿迪恰纳卢尔瓮葬遗址,Adichanallur urn-burial site in Tirunelveli district in Tamil Nadu,,,,,en:Timeline of Indian history
-west_asia,-1792,古代两河流域古巴比伦第6代国王汉摩拉比在位，定《汉摩拉比法典》。,,,,,,zh:世界史年表 (公元前)
-africa,-1786,修建卡纳克神庙。,,,,前18世纪,18th century BC,zh:古埃及历史年表
-africa,-1786,古埃及第二中间期。喜克索斯人入侵，统治埃及百余年。,,,,喜克索斯人,Hyksos,zh:世界史年表 (公元前)
+west_asia,-1792,古代两河流域古巴比伦第6代国王汉摩拉比在位，定《汉摩拉比法典》。,"Hammurabi, sixth king of Babylon, issues the Code of Hammurabi",,,,,zh:世界史年表 (公元前)
+africa,-1786,修建卡纳克神庙。,Work begins on the Karnak temple,,,前18世纪,18th century BC,zh:古埃及历史年表
+africa,-1786,古埃及第二中间期。喜克索斯人入侵，统治埃及百余年。,Egypt's Second Intermediate Period: the Hyksos invade and rule for over a century,,,喜克索斯人,Hyksos,zh:世界史年表 (公元前)
 west_asia,-1754,汉谟拉比法典,Code of Hammurabi,巴比伦国王汉谟拉比颁布法典。,Hammurabi of Babylon issues his law code.,汉谟拉比法典,Code of Hammurabi,curated
 china,-1747,不降西征。,King Bu Jiang campaigns westward.,不降，姒姓，名不降，一作降或江成，是中国上古夏朝第十一任君主。泄之子，孔甲的父亲，扃的哥哥。,,不降,Bu Jiang,zh:中国历史年表
 southeast_asia,-1712,（传说）雄王离支开始统治,The first Hùng king of the Ly line came to power in Văn Lang,鸿庞氏，是越南传说时期中最古老的王朝，也被视为越南国家的开端。传说鸿庞氏存在于公元前2879年至前258年，君主的称号为“雄王”、“雒王”或“碓王”，曾使用“赤鬼国”、“文郎国”等国号。,"Hùng king (2879 BC – 258 BC; Chữ Hán: 雄王; Vietnamese: Hùng Vương or vua Hùng; Vương means king and vua means monarch, also commonly translated as emperor or king) is the title given to the ancient Vietnamese rulers of the Hồng Bàng period.",鴻龐氏,Hùng king,en:Timeline of Vietnamese history
@@ -43,7 +43,7 @@ china,-1617,鸣条之战，夏亡。,Battle of Mingtiao; the Xia dynasty falls.,
 south_asia,-1603,斯鲁塔斯拉瓦斯继位为布里哈德拉塔王朝第5代君主,Srutasravas became the 5th ruler of the Barhadratha dynasty of Magadha succeeding Somadhi,,,,,en:Timeline of Indian history
 china,-1600,商朝建立,Shang dynasty founded,商汤灭夏，建立商朝。,Tang of Shang overthrows the Xia and founds the Shang dynasty.,商朝,Shang dynasty,curated
 china,-1600,成汤之治。,Reign of Tang of Shang.,汤，商朝开国之君，子姓，名履，今人多称商汤、殷汤，又称武汤、天乙、成汤、成唐，商代金文和甲骨文称为唐、成、大乙，原商部落首领，与有莘氏通婚后，任贤臣伊尹和仲虺为左右相，以亳为前进据点，积极治国，准备灭夏朝。,,商汤,Tang of Shang,zh:中国历史年表
-china,-1600,中国商汤灭夏，建立商朝。,,汤，商朝开国之君，子姓，名履，今人多称商汤、殷汤，又称武汤、天乙、成汤、成唐，商代金文和甲骨文称为唐、成、大乙，原商部落首领，与有莘氏通婚后，任贤臣伊尹和仲虺为左右相，以亳为前进据点，积极治国，准备灭夏朝。,,商汤,Tang of Shang,zh:世界史年表 (公元前)
+china,-1600,中国商汤灭夏，建立商朝。,Tang of Shang overthrows the Xia and founds the Shang dynasty,汤，商朝开国之君，子姓，名履，今人多称商汤、殷汤，又称武汤、天乙、成汤、成唐，商代金文和甲骨文称为唐、成、大乙，原商部落首领，与有莘氏通婚后，任贤臣伊尹和仲虺为左右相，以亳为前进据点，积极治国，准备灭夏朝。,,商汤,Tang of Shang,zh:世界史年表 (公元前)
 europe,-1600,迈锡尼文明,Mycenaean Greece,迈锡尼文明在希腊本土兴起。,Mycenaean civilisation rises in mainland Greece.,迈锡尼文明,Mycenaean Greece,curated
 europe,-1600,锡拉火山爆发,Minoan eruption of Thera,巨大的火山喷发摧毁圣托里尼岛。,A massive eruption devastates Santorini.,米诺斯火山爆发,Minoan eruption,curated
 latin_america,-1600,莫罗德尔图尔坎金字塔修建,The Morro del Tulcán pyramid is built,,"El Morro del Tulcán is an Indigenous pyramid in Popayán, Colombia. The pyramid was constructed in the pre-Columbian period, approximately between 1600–500 BCE; the period which is now known as ""Late Chieftain Societies"".",,Morro del Tulcán,en:Timeline of Colombian history
@@ -52,7 +52,7 @@ west_asia,-1600,赫梯帝国,Hittite Empire,赫梯人在安纳托利亚建立帝
 west_asia,-1600,盖哈坦人迁往帖哈麦沿海,The Qahtanis began to move to the Tihama coasts and the lowlands,帖哈麦是红海东岸西阿拉伯半岛北方的亚喀巴湾直至南方曼德海峡间沿海平原之名称。,Tihamah is the Red Sea coastal plain of the Arabian Peninsula from the Gulf of Aqaba to the Bab el Mandeb.,帖哈麥,Tihamah,en:Timeline of Yemeni history
 west_asia,-1595,加喜特巴比伦,Kassite Babylon,加喜特人控制巴比伦。,The Kassites take control of Babylon.,加喜特人,Kassites,curated
 latin_america,-1590,伊拉马文化在卡利马河附近兴起,The Ilama culture develops near the Calima River in the Valle del Cauca,,"Calima culture is a series of pre-Columbian cultures from the Valle del Cauca in Colombia. The four societies that successively occupied the valley and make up Calima culture are the Ilama, Yotoco, Sonso, and Malagana cultures.",,Calima culture,en:Timeline of Colombian history
-africa,-1567,西克索斯人入侵。,,,,前1560年代,1560s BC,zh:古埃及历史年表
+africa,-1567,西克索斯人入侵。,The Hyksos invade Egypt,,,前1560年代,1560s BC,zh:古埃及历史年表
 china,-1559,商汤在鸣条打败夏军，史称鸣条之战。,,汤，商朝开国之君，子姓，名履，今人多称商汤、殷汤，又称武汤、天乙、成汤、成唐，商代金文和甲骨文称为唐、成、大乙，原商部落首领，与有莘氏通婚后，任贤臣伊尹和仲虺为左右相，以亳为前进据点，积极治国，准备灭夏朝。,,商汤,Tang of Shang,zh:商朝历史年表
 africa,-1550,埃及新王国,New Kingdom of Egypt,雅赫摩斯一世驱逐喜克索斯人。,Ahmose I expels the Hyksos.,新王國時期,New Kingdom of Egypt,curated
 south_asia,-1539,阿尤塔尤斯继位为布里哈德拉塔王朝第6代君主,Ayutayus became the 6th ruler of the Barhadratha dynasty of Magadha succeeding Srutasravas,,,,,en:Timeline of Indian history

@@ -1,15 +1,15 @@
 region,year,name_zh,name_en,desc_zh,desc_en,wiki_zh,wiki_en,source
 africa,-3500,撒哈拉沙漠化,Desertification of the Sahara,撒哈拉变干，人们迁入尼罗河谷。,"The Sahara dries, pushing people into the Nile valley.",撒哈拉沙漠,Sahara,curated
-africa,-3500,诺姆形成，出现象形文字。,,,,前35世纪,35th century BC,zh:古埃及历史年表
-africa,-3500,古埃及进入前王朝时期，并发展国家（诺姆）形成。出现了象形文字。,,,,前王朝時期,Predynastic Egypt,zh:世界史年表 (公元前)
-africa,-3500,古代两河流域居民开始使用轮式运输工具。古埃及人已在农业中使用犁、耙和施肥。,,,,,,zh:世界史年表 (公元前)
+africa,-3500,诺姆形成，出现象形文字。,Nomes form in Egypt and hieroglyphs appear,,,前35世纪,35th century BC,zh:古埃及历史年表
+africa,-3500,古埃及进入前王朝时期，并发展国家（诺姆）形成。出现了象形文字。,Egypt's Predynastic period: nomes form and hieroglyphs appear,,,前王朝時期,Predynastic Egypt,zh:世界史年表 (公元前)
+africa,-3500,古代两河流域居民开始使用轮式运输工具。古埃及人已在农业中使用犁、耙和施肥。,Wheeled transport appears in Mesopotamia; Egyptian farmers use ploughs and fertiliser,,,,,zh:世界史年表 (公元前)
 latin_america,-3500,巴尔迪维亚文化,Valdivia culture,厄瓜多尔的美洲最早制陶文化之一。,"One of the earliest pottery-making cultures in the Americas, in Ecuador.",,Valdivia culture,curated
 north_america,-3500,沃森布雷克土墩,Watson Brake,路易斯安那建起北美最古老的土墩群。,The oldest earthwork mound complex in North America is built in Louisiana.,,Watson Brake,curated
 south_asia,-3500,成熟期印度河流域文明开始,Mature phases of the Indus Valley Civilization begins,,Several periodisations are employed for the periodisation of the Indus Valley Civilisation.,,Periodisation of the Indus Valley Civilisation,en:Timeline of Pakistani history
 southeast_asia,-3500,红河三角洲种植水稻,Wet rice was cultivated in the Red River Delta,红河三角洲，又称红河平原、北部平原，是位于越南北部、由红河及其支流太平江汇合冲积而形成的平坦低洼平原。“Hồng”是一个汉越词，意为“红”或“深红”。,"The Red River Delta, or Hong River Delta, is the flat low-lying plain formed by the Red River and its distributaries that merges with the Thái Bình River in northern Vietnam. Hồng is a Sino-Vietnamese word for ""red"" or ""crimson"".",红河三角洲,Red River Delta,en:Timeline of Vietnamese history
 west_asia,-3500,车轮,The wheel,美索不达米亚出现带轮的车辆。,Wheeled vehicles appear in Mesopotamia.,輪,Wheel,curated
 west_asia,-3400,楔形文字,Invention of cuneiform,苏美尔人发明文字。,Writing is invented in Sumer (c. 3400–3100 BCE).,楔形文字,Cuneiform,curated
-latin_america,-3372,古代南美玛雅年表中最早的日期。,,,,,,zh:世界史年表 (公元前)
+latin_america,-3372,古代南美玛雅年表中最早的日期。,The earliest date in the Maya calendar,,,,,zh:世界史年表 (公元前)
 central_asia,-3300,颜那亚文化,Yamnaya culture,草原牧民传播轮式马车，可能还有印欧语。,Steppe herders spread wheeled wagons and possibly Indo-European languages.,颜那亚文化,Yamnaya culture,curated
 china,-3300,良渚文化,Liangzhu culture,长江下游文化，拥有大型城址、水利系统和精美玉礼器。,"Lower Yangtze culture with large walled city, waterworks and fine jade ritual objects.",良渚文化,Liangzhu culture,curated
 europe,-3300,冰人奥茨,Ötzi the Iceman,一名男子死于阿尔卑斯山，遗体保存在冰中直至1991年被发现。,A man dies in the Alps; his body is preserved in ice until 1991.,冰人奧茨,Ötzi,curated
@@ -18,6 +18,6 @@ africa,-3200,埃及象形文字,Egyptian hieroglyphs,埃及出现文字。,Writi
 europe,-3200,纽格兰奇,Newgrange,爱尔兰建造与冬至日出对齐的通道墓。,A passage tomb aligned with the winter solstice sunrise is built in Ireland.,纽格莱奇墓,Newgrange,curated
 west_asia,-3200,埃兰文明兴起,"The Elamite civilisation, one of the four oldest civilisations (along with Mesopotamia, the Indus Valley, and Egypt), begins in the far west and southwest of modern-day Iran",印度河流域文明，又称哈拉帕文明，是南亚西北部的一个青铜时代文明，存在于公元前3300年至公元前1300年之间，其成熟时期则在公元前2600年至公元前1900年之间。,"The Indus Valley Civilisation, also known as the Indus Civilisation was a Bronze Age civilisation in the northwestern regions of South Asia, lasting from 3300 BCE to 1300 BCE, and in its mature form from 2600 BCE to 1900 BCE.",印度河流域文明,Indus Valley Civilisation,en:Timeline of Iranian history
 africa,-3100,埃及统一,Unification of Egypt,那尔迈统一上下埃及，第一王朝开始。,Narmer unites Upper and Lower Egypt; the First Dynasty begins.,那尔迈,Narmer,curated
-africa,-3100,美尼斯统一埃及。,,,,前31世纪,31st century BC,zh:古埃及历史年表
-africa,-3100,古代埃及上埃及统治者美尼斯征服下埃及，初步形成统一国家。埃及早王朝时期开始。,,,,上埃及,Upper Egypt,zh:世界史年表 (公元前)
+africa,-3100,美尼斯统一埃及。,Menes unifies Egypt,,,前31世纪,31st century BC,zh:古埃及历史年表
+africa,-3100,古代埃及上埃及统治者美尼斯征服下埃及，初步形成统一国家。埃及早王朝时期开始。,"Menes of Upper Egypt conquers Lower Egypt, unifying the country; the Early Dynastic period begins",,,上埃及,Upper Egypt,zh:世界史年表 (公元前)
 europe,-3100,斯卡拉布雷,Skara Brae,苏格兰奥克尼群岛建起新石器时代村落。,"A Neolithic village is built in Orkney, Scotland.",斯卡拉布雷新石器时代遗迹,Skara Brae,curated

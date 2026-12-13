@@ -11,7 +11,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 R = lambda p: json.load(open(f'{here}/{p}', encoding='utf8'))
 
 # ---- translations
-tr_en, tr_zh, tr_region, tr_year, tr_year_zh = {}, {}, {}, {}, {}
+tr_en, tr_zh, tr_region, tr_year, tr_year_zh, tr_zhfix = {}, {}, {}, {}, {}, {}
 for f in sorted(glob.glob(f'{here}/tr/*.txt')):
     for line in open(f, encoding='utf8'):
         line = line.rstrip('\n')
@@ -26,6 +26,8 @@ for f in sorted(glob.glob(f'{here}/tr/*.txt')):
                 tr_region[int(p[0])] = p[1]
             if len(p) >= 3 and re.fullmatch(r'@-?\d+', p[1]):
                 tr_year_zh[int(p[0])] = int(p[1][1:])
+            if len(p) >= 3 and p[1].startswith('='):
+                tr_zhfix[int(p[0])] = p[1][1:].strip()
             tr_en[int(p[0])] = p[-1].strip()
 
 def first_sents(text, n, cap, zh):
@@ -146,6 +148,7 @@ for e in E:
     de = first_sents(o.get('ex', ''), 2, 260, False) if ok and wen else ''
     if tr_en.get(e['i']) == '-': continue
     nz, ne = tidy_zh(clean_zh(e['t'])), tr_en.get(e['i'], '')
+    nz = tr_zhfix.get(e['i'], nz)
     if junk_zh(nz):
         junk_count += 1; continue
     m = EMP_RE.match(nz) if region == 'china' else None
@@ -153,7 +156,7 @@ for e in E:
         ny, nz, ne = EMP[(y, m.group(1).lstrip('元'))]
         if ny: y = ny
     rows.append([region, y, nz, ne, dz, de, wzh, wen, 'zh:' + e['src']])
-    if not ne: need_en.append((e['i'], e['r'], y, nz))
+    if not ne: need_en.append((e['i'], e['r'], y, nz, wzh or ''))
 
 # ---- en timelines
 EN = R('raw/en_clean.json'); LE = R('raw/en_links.json') if os.path.exists(f'{here}/raw/en_links.json') else {}
@@ -196,4 +199,4 @@ print('junk zh rows dropped', junk_count); print(len(rows), 'harvested rows', sk
 import os
 if os.environ.get('NEED_EN'):
     with open(os.environ['NEED_EN'], 'w', encoding='utf-8') as fh:
-        for i, r, y, t in need_en: fh.write(f'{i}|{r}|{y}|{t}\n')
+        for i, r, y, t, w in need_en: fh.write(f'{i}|{r}|{y}|{t}|{w}\n')
