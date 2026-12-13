@@ -40,7 +40,7 @@ def first_sents(text, n, cap, zh):
 
 # ---- curated rows (for dedupe)
 cur = []
-with open(f'{here}/../data/events.csv', encoding='utf8') as fh:
+with open(f'{here}/events_all.csv', encoding='utf8') as fh:
     for r in csv.DictReader(fh):
         if r['source'] == 'curated': cur.append(r)
 cur_zh = {}; cur_en = {}

@@ -27,8 +27,37 @@ for f in sorted(glob.glob(f'{here}/harvest/*.tsv')):
         rows.append([p[0], int(p[1])] + p[2:9])
 rows.sort(key=lambda r: (r[1], r[0]))
 os.makedirs(f'{here}/../data', exist_ok=True)
-with open(f'{here}/../data/events.csv', 'w', newline='', encoding='utf8') as fh:
-    w = csv.writer(fh, lineterminator='\n')
-    w.writerow(['region', 'year', 'name_zh', 'name_en', 'desc_zh', 'desc_en', 'wiki_zh', 'wiki_en', 'source'])
-    w.writerows(rows)
-print(len(rows), 'events')
+HEAD = ['region', 'year', 'name_zh', 'name_en', 'desc_zh', 'desc_en', 'wiki_zh', 'wiki_en', 'source']
+def write(path, rs):
+    with open(path, 'w', newline='', encoding='utf8') as fh:
+        w = csv.writer(fh, lineterminator='\n'); w.writerow(HEAD); w.writerows(rs)
+# master copy (used by build_harvest.py for dedupe; not loaded by the site)
+write(f'{here}/events_all.csv', rows)
+
+# ---- the site loads one file per 500 years: data/events/<start>.csv, start = floor(year/500)*500
+# Row keys follow js/app.js: before 3000 BCE 500-year bands, 3000-1001 BCE 100-year bands, then single years.
+def band(y):
+    if y < -3000: return (y // 500) * 500
+    if y < -1000: return (y // 100) * 100
+    return y
+out = f'{here}/../data/events'
+os.makedirs(out, exist_ok=True)
+for f in glob.glob(f'{out}/*.csv'): os.remove(f)
+chunks = {}
+for r in rows:
+    if r[1] == 0: continue
+    chunks.setdefault((r[1] // 500) * 500, []).append(r)
+for c, rs in chunks.items(): write(f'{out}/{c}.csv', rs)
+# empty-row index: every row key between the first and last event that has no event in any region
+keys = sorted({band(r[1]) for r in rows if r[1] != 0})
+lo, hi = keys[0], keys[-1]
+allk, y = [], lo
+while y <= hi:
+    allk.append(y)
+    y = y + 500 if y < -3000 else y + 100 if y < -1000 else (1 if y == -1 else y + 1)
+have = set(keys)
+idx = {'min': lo, 'max': hi, 'total': sum(len(v) for v in chunks.values()),
+       'chunks': {str(c): len(v) for c, v in sorted(chunks.items())},
+       'empty': [k for k in allk if k not in have]}
+json.dump(idx, open(f'{here}/../data/index.json', 'w'), separators=(',', ':'))
+print(len(rows), 'events,', len(chunks), 'files,', len(idx['empty']), 'empty rows')

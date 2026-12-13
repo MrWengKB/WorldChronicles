@@ -25,7 +25,7 @@
       moreTitle: '选择地区', replaceHint: (name) => `用「${name}」替换哪一列？`,
       pickHint: '点选一个地区来显示。', first: '首页', prev: '上一页', next: '下一页', last: '末页',
       page: (p, n) => `第 ${p} / ${n} 页`, empty: '这个年份范围内没有事件。',
-      stats: (rows, ev) => `共 ${rows} 行 · ${ev} 个事件`, loading: '正在加载…',
+      stats: (rows, ev) => `共 ${rows} 行 · 全库 ${ev} 个事件`, loading: '正在加载…',
       wiki: '在维基百科阅读 ↗', wikiOther: '在英文维基百科阅读 ↗', approx: '约',
       foot: '点击事件查看简介。数据持续扩充中。', loadErr: '数据加载失败，请刷新重试。',
     },
@@ -34,7 +34,7 @@
       moreTitle: 'Choose a region', replaceHint: (name) => `Replace which column with “${name}”?`,
       pickHint: 'Tap a region to show it.', first: 'First', prev: 'Prev', next: 'Next', last: 'Last',
       page: (p, n) => `Page ${p} of ${n}`, empty: 'No events in this range.',
-      stats: (rows, ev) => `${rows} rows · ${ev} events`, loading: 'Loading…',
+      stats: (rows, ev) => `${rows} rows · ${ev} events in total`, loading: 'Loading…',
       wiki: 'Read on Wikipedia ↗', wikiOther: 'Read on Chinese Wikipedia ↗', approx: 'c.',
       foot: 'Tap an event for a short summary. The dataset keeps growing.', loadErr: 'Could not load data. Please refresh.',
     },
@@ -108,31 +108,53 @@
     return out;
   }
 
-  function buildRows(records) {
+  // ---------- data loading ----------
+  // data/index.json lists the 500-year files and every empty row key, so the full row list
+  // (and pagination) is known up front; event files are fetched only for the page shown.
+  const chunkOf = (y) => Math.floor(y / 500) * 500;
+  const loaded = new Map(); // chunk start -> Promise
+  let rowByKey = new Map();
+  function buildSkeleton(ix) {
+    const empty = new Set(ix.empty);
+    rows = [];
+    for (let y = ix.min; y <= ix.max; y = y < -3000 ? y + 500 : y < -1000 ? y + 100 : (y === -1 ? 1 : y + 1)) {
+      if (!empty.has(y)) rows.push({ key: y, ...bandOf(y), cells: {} });
+    }
+    rowByKey = new Map(rows.map(r => [r.key, r]));
+    totalEvents = ix.total;
+    availChunks = new Set(Object.keys(ix.chunks).map(Number));
+  }
+  let availChunks = new Set();
+  function addRecords(records) {
     const head = records.shift();
     const idx = Object.fromEntries(head.map((h, i) => [h.trim(), i]));
-    const map = new Map();
-    totalEvents = 0;
+    const touched = new Set();
     for (const rec of records) {
       if (rec.length < head.length) continue;
       const region = rec[idx.region];
       const year = parseInt(rec[idx.year], 10);
       if (!REGION_BY_ID[region] || !Number.isFinite(year) || year === 0) continue;
-      const ev = {
+      const r = rowByKey.get(bandOf(year).from);
+      if (!r) continue;
+      (r.cells[region] ||= []).push({
         year, region,
         name: { zh: rec[idx.name_zh], en: rec[idx.name_en] },
         desc: { zh: rec[idx.desc_zh], en: rec[idx.desc_en] },
         wiki: { zh: rec[idx.wiki_zh], en: rec[idx.wiki_en] },
-      };
-      const b = bandOf(year);
-      const key = b.from;
-      let r = map.get(key);
-      if (!r) { r = { key, ...b, cells: {} }; map.set(key, r); }
-      (r.cells[region] ||= []).push(ev);
-      totalEvents++;
+      });
+      touched.add(r);
     }
-    rows = [...map.values()].sort((a, b) => a.key - b.key);
-    for (const r of rows) for (const k in r.cells) r.cells[k].sort((a, b) => a.year - b.year);
+    for (const r of touched) for (const k in r.cells) r.cells[k].sort((a, b) => a.year - b.year);
+  }
+  function loadChunk(c) {
+    if (!availChunks.has(c)) return Promise.resolve();
+    if (!loaded.has(c)) {
+      loaded.set(c, fetch(`data/events/${c}.csv`, { cache: 'no-cache' })
+        .then(res => { if (!res.ok) throw new Error(res.status); return res.text(); })
+        .then(txt => addRecords(parseCSV(txt)))
+        .catch(err => { loaded.delete(c); throw err; }));
+    }
+    return loaded.get(c);
   }
 
   // ---------- range options ----------
@@ -190,6 +212,14 @@
     const pages = Math.max(1, Math.ceil(vis.length / PAGE_SIZE));
     state.page = Math.min(Math.max(1, state.page), pages);
     const slice = vis.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
+    const need = [...new Set(slice.flatMap(r => [chunkOf(r.from), chunkOf(r.to)]))];
+    const pending = need.filter(c => availChunks.has(c) && !loaded.has(c));
+    const settle = Promise.all(need.map(loadChunk));
+    if (pending.length) {
+      const myPage = state.page;
+      settle.then(() => { if (state.page === myPage) renderTable(); })
+        .catch(err => { console.error(err); $('empty').hidden = false; $('empty').textContent = t('loadErr'); });
+    }
     $('body').innerHTML = slice.map(r => {
       const cells = visCols().map(id => {
         const evs = r.cells[id] || [];
@@ -200,8 +230,7 @@
     $('empty').hidden = vis.length > 0;
     $('empty').textContent = t('empty');
     renderPager(pages);
-    const evCount = vis.reduce((n, r) => n + Object.values(r.cells).reduce((m, a) => m + a.length, 0), 0);
-    $('stats').textContent = t('stats', vis.length, evCount);
+    $('stats').textContent = t('stats', vis.length, totalEvents);
   }
 
   function renderPager(pages) {
@@ -279,7 +308,7 @@
     $('body').addEventListener('click', e => {
       const b = e.target.closest('.ev');
       if (!b) return;
-      const r = rows.find(x => x.key === +b.dataset.k);
+      const r = rowByKey.get(+b.dataset.k);
       const ev = r && r.cells[b.dataset.r][+b.dataset.i];
       if (ev) showEvent(ev);
     });
@@ -300,9 +329,9 @@
     $('empty').hidden = false; $('empty').textContent = t('loading');
     bind();
     try {
-      const res = await fetch('data/events.csv', { cache: 'no-cache' });
+      const res = await fetch('data/index.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(res.status);
-      buildRows(parseCSV(await res.text()));
+      buildSkeleton(await res.json());
       renderAll();
     } catch (err) {
       console.error(err);
