@@ -38,8 +38,22 @@ for line in open(f'{here}/ja_links.tsv', encoding='utf8'):
     if line.startswith('#') or not line.strip(): continue
     y, nz, ja, wz, we = (line.rstrip('\n').split('\t') + ['', ''])[:5]
     ja_links[(int(y), nz)] = (ja, wz, we)
+ja_fix = {}
+for line in open(f'{here}/ja_fix.tsv', encoding='utf8'):
+    if line.startswith('#') or not line.strip(): continue
+    f = (line.rstrip('\n').split('\t') + [''] * 7)[:7]
+    ja_fix[(int(f[0]), f[1])] = f[2:]
+fixed = 0
+for r in rows:
+    hit = r[0] == 'japan' and ja_fix.get((r[1], r[6]))
+    if hit:
+        r.append('')
+        r[6], r[7], r[9], r[4], r[5] = hit
+        fixed += 1
+print('Japan links corrected from ja_fix.tsv:', fixed)
 ja_n = 0
 for r in rows:
+    if len(r) > 9: continue
     r.append('')
     if r[0] != 'japan' or r[6] or r[7]: continue
     hit = ja_links.get((r[1], r[2]))
