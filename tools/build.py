@@ -61,3 +61,24 @@ idx = {'min': lo, 'max': hi, 'total': sum(len(v) for v in chunks.values()),
        'empty': [k for k in allk if k not in have]}
 json.dump(idx, open(f'{here}/../data/index.json', 'w'), separators=(',', ':'))
 print(len(rows), 'events,', len(chunks), 'files,', len(idx['empty']), 'empty rows')
+
+# ---- search indexes (loaded lazily the first time the search box is used): one per language,
+# each entry [year, region index, title, aliases]. Aliases come from aliases.tsv and are matched
+# by a substring of the Chinese title.
+REG = ['china', 'japan', 'europe', 'west_asia', 'central_asia', 'north_america', 'latin_america',
+       'africa', 'southeast_asia', 'south_asia', 'oceania']
+ali = []
+for line in open(f'{here}/aliases.tsv', encoding='utf8'):
+    if line.startswith('#') or '\t' not in line: continue
+    k, v = line.rstrip('\n').split('\t', 1); ali.append((k, v))
+srows = [r for r in rows if r[1] != 0 and r[0] in REG]
+for lang, col, other in (('zh', 2, 3), ('en', 3, 2)):
+    ents = []
+    for r in srows:
+        a = '|'.join(v for k, v in ali if k in r[2])
+        e = [r[1], REG.index(r[0]), r[col] or r[other]]
+        if a: e.append(a)
+        ents.append(e)
+    json.dump({'regions': REG, 'e': ents}, open(f'{here}/../data/search-{lang}.json', 'w', encoding='utf8'),
+              ensure_ascii=False, separators=(',', ':'))
+print('search index:', len(srows), 'entries,', sum(1 for r in srows if any(k in r[2] for k, _ in ali)), 'with aliases')

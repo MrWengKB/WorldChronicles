@@ -30,7 +30,7 @@
       page: (p, n) => `第 ${p} / ${n} 页`, empty: '这个年份范围内没有事件。',
       stats: (rows, ev) => `共 ${rows} 行 · 全库 ${ev} 个事件`, loading: '正在加载…',
       wiki: '在维基百科阅读 ↗', wikiOther: '在英文维基百科阅读 ↗', approx: '约',
-      foot: '点击事件查看简介，点击带下划线的年份查看当年地图。数据持续扩充中。', mapTitle: (y) => `${y}世界地图`, mapOpen: '在新窗口打开 ↗', req: '功能建议', loadErr: '数据加载失败，请刷新重试。',
+      foot: '点击事件查看简介，点击带下划线的年份查看当年地图。数据持续扩充中。', mapTitle: (y) => `${y}世界地图`, mapOpen: '在新窗口打开 ↗', req: '功能建议', searchPh: '搜索事件、人物、地名…', searchLoading: '正在加载搜索索引…', searchNone: '没有找到相关事件。', searchCount: (n, shown) => n > shown ? `找到 ${n} 条，显示前 ${shown} 条` : `找到 ${n} 条`, loadErr: '数据加载失败，请刷新重试。',
     },
     en: {
       title: 'WorldChronicles', from: 'From', to: 'To', year: 'Year', more: 'More…',
@@ -39,7 +39,7 @@
       page: (p, n) => `Page ${p} of ${n}`, empty: 'No events in this range.',
       stats: (rows, ev) => `${rows} rows · ${ev} events in total`, loading: 'Loading…',
       wiki: 'Read on Wikipedia ↗', wikiOther: 'Read on Chinese Wikipedia ↗', approx: 'c.',
-      foot: 'Tap an event for a short summary, or an underlined year to see that year’s map. The dataset keeps growing.', mapTitle: (y) => `World map, ${y}`, mapOpen: 'Open in new tab ↗', req: 'Feature request', loadErr: 'Could not load data. Please refresh.',
+      foot: 'Tap an event for a short summary, or an underlined year to see that year’s map. The dataset keeps growing.', mapTitle: (y) => `World map, ${y}`, mapOpen: 'Open in new tab ↗', req: 'Feature request', searchPh: 'Search events, people, places…', searchLoading: 'Loading search index…', searchNone: 'No matching events.', searchCount: (n, shown) => n > shown ? `${n} found, showing the first ${shown}` : `${n} found`, loadErr: 'Could not load data. Please refresh.',
     },
   };
 
@@ -209,6 +209,7 @@
     document.title = state.lang === 'zh' ? '世界编年史 · WorldChronicles' : 'WorldChronicles · 世界编年史';
     document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
     $('langBtn').textContent = state.lang === 'zh' ? 'EN' : '中文';
+    $('searchBox').placeholder = t('searchPh');
   }
 
   function renderRegionBar() {
@@ -304,9 +305,77 @@
     openSheet($('moreMenu'));
   }
 
+  // ---------- search ----------
+  // data/search-<lang>.json holds [year, region index, title, aliases?] for every event; it is fetched
+  // the first time the search box is used, so the page itself never has to load all event files.
+  const MAX_RESULTS = 100;
+  const searchIdx = {}; // lang -> Promise<{regions, e}>
+  const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
+  function loadSearch(lang = state.lang) {
+    if (!searchIdx[lang]) {
+      searchIdx[lang] = fetch(`data/search-${lang}.json`, { cache: 'no-cache' })
+        .then(res => { if (!res.ok) throw new Error(res.status); return res.json(); })
+        .then(ix => { ix.e.forEach(e => { e.n = norm(e[2]) + (e[3] ? '|' + norm(e[3]) : ''); }); return ix; })
+        .catch(err => { delete searchIdx[lang]; throw err; });
+    }
+    return searchIdx[lang];
+  }
+  let searchSeq = 0;
+  async function runSearch() {
+    const q = norm($('searchBox').value), box = $('searchResults'), my = ++searchSeq;
+    if (!q) { box.hidden = true; box.innerHTML = ''; return; }
+    box.hidden = false;
+    if (!searchIdx[state.lang]) box.innerHTML = `<p class="sr-note">${esc(t('searchLoading'))}</p>`;
+    let ix;
+    try { ix = await loadSearch(); } catch (err) { console.error(err); box.innerHTML = `<p class="sr-note">${esc(t('loadErr'))}</p>`; return; }
+    if (my !== searchSeq) return;
+    const terms = q.split(' ');
+    const hits = ix.e.filter(e => terms.every(w => e.n.includes(w)));
+    if (!hits.length) { box.innerHTML = `<p class="sr-note">${esc(t('searchNone'))}</p>`; return; }
+    const shown = hits.slice(0, MAX_RESULTS);
+    box.innerHTML = `<p class="sr-note">${esc(t('searchCount', hits.length, shown.length))}</p><ul>` + shown.map(e => {
+      const reg = ix.regions[e[1]];
+      return `<li><button type="button" class="sr" data-y="${e[0]}" data-reg="${reg}" data-title="${esc(e[2])}">` +
+        `<span class="sr-meta">${esc(fmtYear(e[0]))} · ${esc(rName(reg))}</span><span class="sr-title">${esc(e[2])}</span></button></li>`;
+    }).join('') + '</ul>';
+  }
+  // Jump to the page holding an event, make its region visible, then open its popup.
+  async function jumpTo(year, region, title) {
+    const r = rowByKey.get(bandOf(year).from);
+    if (!r) return;
+    if (!visibleRows().includes(r)) { state.start = rows[0].from; state.end = rows[rows.length - 1].to; fillRangeSelects(); }
+    if (!visCols().includes(region)) {
+      const o = state.order, a = nCols - 1, b = o.indexOf(region);
+      [o[a], o[b]] = [o[b], o[a]];
+      renderRegionBar();
+    }
+    save();
+    state.page = Math.floor(visibleRows().indexOf(r) / PAGE_SIZE) + 1;
+    renderTable();
+    try { await loadChunk(chunkOf(year)); } catch (err) { console.error(err); return; }
+    renderTable();
+    const evs = r.cells[region] || [];
+    const i = Math.max(0, evs.findIndex(ev => ev.year === year && (ev.name[state.lang] || ev.name.zh || ev.name.en) === title));
+    const btn = document.querySelector(`#body .ev[data-k="${r.key}"][data-r="${region}"][data-i="${i}"]`);
+    if (btn) { btn.scrollIntoView({ block: 'center' }); btn.classList.add('hit'); setTimeout(() => btn.classList.remove('hit'), 2500); }
+    if (evs[i]) showEvent(evs[i]);
+  }
+
   // ---------- events ----------
   function bind() {
-    $('langBtn').addEventListener('click', () => { state.lang = state.lang === 'zh' ? 'en' : 'zh'; save(); renderAll(); });
+    $('langBtn').addEventListener('click', () => { state.lang = state.lang === 'zh' ? 'en' : 'zh'; save(); renderAll(); if ($('searchBox').value) runSearch(); });
+    let searchTimer;
+    $('searchBox').addEventListener('focus', () => { loadSearch().catch(() => {}); if ($('searchBox').value) $('searchResults').hidden = false; });
+    $('searchBox').addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(runSearch, 150); });
+    $('searchBox').addEventListener('keydown', e => { if (e.key === 'Escape') { $('searchBox').value = ''; runSearch(); } });
+    $('searchResults').addEventListener('click', e => {
+      const b = e.target.closest('.sr');
+      if (!b) return;
+      $('searchResults').hidden = true;
+      jumpTo(+b.dataset.y, b.dataset.reg, b.dataset.title);
+      if (window.gtag) gtag('event', 'search_jump', { event_label: $('searchBox').value });
+    });
+    document.addEventListener('click', e => { if (!e.target.closest('.search')) $('searchResults').hidden = true; });
     $('startSel').addEventListener('change', e => { state.start = +e.target.value; state.page = 1; save(); renderTable(); });
     $('endSel').addEventListener('change', e => { state.end = +e.target.value; state.page = 1; save(); renderTable(); });
     $('regionBar').addEventListener('click', e => {
