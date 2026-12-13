@@ -366,8 +366,15 @@
     $('langBtn').addEventListener('click', () => { state.lang = state.lang === 'zh' ? 'en' : 'zh'; save(); renderAll(); if ($('searchBox').value) runSearch(); });
     let searchTimer;
     $('searchBox').addEventListener('focus', () => { loadSearch().catch(() => {}); if ($('searchBox').value) $('searchResults').hidden = false; });
-    $('searchBox').addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(runSearch, 150); });
-    $('searchBox').addEventListener('keydown', e => { if (e.key === 'Escape') { $('searchBox').value = ''; runSearch(); } });
+    // Safari (esp. with a Chinese IME) does not always fire 'input' for the committed text,
+    // so listen to every event that can change the box and search only when the value really changed.
+    let lastQ = '';
+    const onType = () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => { const v = $('searchBox').value; if (v !== lastQ) { lastQ = v; runSearch(); } }, 150);
+    };
+    ['input', 'keyup', 'compositionend', 'search', 'change', 'paste', 'cut'].forEach(ev => $('searchBox').addEventListener(ev, onType));
+    $('searchBox').addEventListener('keydown', e => { if (e.key === 'Escape') { $('searchBox').value = ''; lastQ = ''; runSearch(); } });
     $('searchResults').addEventListener('click', e => {
       const b = e.target.closest('.sr');
       if (!b) return;
@@ -375,7 +382,7 @@
       jumpTo(+b.dataset.y, b.dataset.reg, b.dataset.title);
       if (window.gtag) gtag('event', 'search_jump', { event_label: $('searchBox').value });
     });
-    document.addEventListener('click', e => { if (!e.target.closest('.search')) $('searchResults').hidden = true; });
+    document.addEventListener('click', e => { if (!(e.target.closest && e.target.closest('.search'))) $('searchResults').hidden = true; });
     $('startSel').addEventListener('change', e => { state.start = +e.target.value; state.page = 1; save(); renderTable(); });
     $('endSel').addEventListener('change', e => { state.end = +e.target.value; state.page = 1; save(); renderTable(); });
     $('regionBar').addEventListener('click', e => {

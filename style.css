@@ -80,10 +80,11 @@ td.ycol .maplink:hover,td.ycol .maplink:focus-visible{text-decoration-style:soli
 }
 
 /* ---------- search ---------- */
-.search{position:relative;flex:1 1 260px;min-width:220px;max-width:520px}
+.search{position:relative;z-index:16;flex:1 1 260px;min-width:220px;max-width:520px}
+.search input{-webkit-appearance:none;appearance:none}
 .search input{width:100%;box-sizing:border-box;font:inherit;padding:7px 12px;border:1px solid var(--line,#d8c9b4);border-radius:999px;background:var(--card,#fff);color:inherit}
 .search input:focus{outline:2px solid var(--accent);outline-offset:1px}
-.search-results{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:15;background:var(--card,#fff);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.22);max-height:min(60vh,480px);overflow:auto}
+.search-results{display:block;-webkit-transform:translateZ(0);transform:translateZ(0);-webkit-overflow-scrolling:touch;position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:15;background:var(--card,#fff);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.22);max-height:min(60vh,480px);overflow:auto}
 .search-results[hidden]{display:none}
 .search-results ul{list-style:none;margin:0;padding:0 0 6px}
 .sr-note{margin:0;padding:10px 14px 6px;font-size:13px;opacity:.7}
